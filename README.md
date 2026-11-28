@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Mixture-of-Loops Transformer | Lianghui Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34923v1) |
-| Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models | Simon Baur et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34830v1) |
-| Design and Experimental Evaluation of a Low-Cost Immersion Cooling System | Pramukto Mandal et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.17361v1) |
-| Is Chaotic Dynamics Enhancing Particle Swarm Optimization? An Anytime Performance Assessment | Hendrik Richter | 2026 | [📄 Read](http://arxiv.org/abs/2611.34692v1) |
 | Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
-| ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation | Jiajun Hou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34366v1) |
-| The cost of being seen as AI in group bargaining | Tahmineh Godazgar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34322v1) |
-| Geometry, masking and selection in Differential Evolution and SOMA on quantum state manifolds | Vojtěch Novák et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34217v1) |
-| Decoupling the clocks of learning and computing in spiking neural networks | Michalis Pagkalos et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34381v1) |
 | A gene informed benchmark for BioScoring of pathology foundation models | Paul Vilars et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34930v1) |
+| ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation | Jiajun Hou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34366v1) |
+| Enhancing Maritime Domain Awareness using Latent Space Representations | Rikard Vinge et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34899v1) |
+| The cost of being seen as AI in group bargaining | Tahmineh Godazgar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34322v1) |
+| Enforcing Ellipsoidal Constraints in Neural Networks with a Polynomial Safety Layer | Rolf Findeisen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.19366v1) |
+| Mixture-of-Loops Transformer | Lianghui Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34923v1) |
+| SkySearcher: High-Altitude Onboard VLM Reasoning for Aerial Semantic Search | Giacomo Vianello et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34485v1) |
+| Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models | Simon Baur et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34830v1) |
+| MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References | Michael Baumgartner et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34932v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 29 November 2026, 00:13 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 29 November 2026, 01:36 WIB</sub>

@@ -1,33 +1,15 @@
 [
   {
-    "title": "Mixture-of-Loops Transformer",
-    "author": "Lianghui Zhu et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.34923v1"
-  },
-  {
-    "title": "Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models",
-    "author": "Simon Baur et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.34830v1"
-  },
-  {
-    "title": "Design and Experimental Evaluation of a Low-Cost Immersion Cooling System",
-    "author": "Pramukto Mandal et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.17361v1"
-  },
-  {
-    "title": "Is Chaotic Dynamics Enhancing Particle Swarm Optimization? An Anytime Performance Assessment",
-    "author": "Hendrik Richter",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.34692v1"
-  },
-  {
     "title": "Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot",
     "author": "Marya Sabouri Dodaran et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2611.18855v1"
+  },
+  {
+    "title": "A gene informed benchmark for BioScoring of pathology foundation models",
+    "author": "Paul Vilars et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.34930v1"
   },
   {
     "title": "ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation",
@@ -36,27 +18,45 @@
     "url": "http://arxiv.org/abs/2611.34366v1"
   },
   {
+    "title": "Enhancing Maritime Domain Awareness using Latent Space Representations",
+    "author": "Rikard Vinge et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.34899v1"
+  },
+  {
     "title": "The cost of being seen as AI in group bargaining",
     "author": "Tahmineh Godazgar et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2611.34322v1"
   },
   {
-    "title": "Geometry, masking and selection in Differential Evolution and SOMA on quantum state manifolds",
-    "author": "Vojtěch Novák et al.",
+    "title": "Enforcing Ellipsoidal Constraints in Neural Networks with a Polynomial Safety Layer",
+    "author": "Rolf Findeisen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.34217v1"
+    "url": "http://arxiv.org/abs/2611.19366v1"
   },
   {
-    "title": "Decoupling the clocks of learning and computing in spiking neural networks",
-    "author": "Michalis Pagkalos et al.",
+    "title": "Mixture-of-Loops Transformer",
+    "author": "Lianghui Zhu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.34381v1"
+    "url": "http://arxiv.org/abs/2611.34923v1"
   },
   {
-    "title": "A gene informed benchmark for BioScoring of pathology foundation models",
-    "author": "Paul Vilars et al.",
+    "title": "SkySearcher: High-Altitude Onboard VLM Reasoning for Aerial Semantic Search",
+    "author": "Giacomo Vianello et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.34930v1"
+    "url": "http://arxiv.org/abs/2611.34485v1"
+  },
+  {
+    "title": "Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models",
+    "author": "Simon Baur et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.34830v1"
+  },
+  {
+    "title": "MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References",
+    "author": "Michael Baumgartner et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.34932v1"
   }
 ]
