@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Saturday, 28 November 2026
+## 🗓️ Sunday, 29 November 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Deep Behaviour Cloning of Model Predictive Control for Real-Time Operation of a Hydrogen-Diesel Dual-Fuel Engine | Alexander Winkler et al. | 2026 | [📄 Read](http://arxiv.org/abs/2609.33795v2) |
 | Mixture-of-Loops Transformer | Lianghui Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34923v1) |
-| AI-Native Industrial Control Systems: An Agent Architecture for the Control System Lifecycle | Lisi Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.25411v1) |
-| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
-| Enforcing Ellipsoidal Constraints in Neural Networks with a Polynomial Safety Layer | Rolf Findeisen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.19366v1) |
+| Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models | Simon Baur et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34830v1) |
+| Design and Experimental Evaluation of a Low-Cost Immersion Cooling System | Pramukto Mandal et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.17361v1) |
+| Is Chaotic Dynamics Enhancing Particle Swarm Optimization? An Anytime Performance Assessment | Hendrik Richter | 2026 | [📄 Read](http://arxiv.org/abs/2611.34692v1) |
+| Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
+| ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation | Jiajun Hou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34366v1) |
+| The cost of being seen as AI in group bargaining | Tahmineh Godazgar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34322v1) |
+| Geometry, masking and selection in Differential Evolution and SOMA on quantum state manifolds | Vojtěch Novák et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34217v1) |
+| Decoupling the clocks of learning and computing in spiking neural networks | Michalis Pagkalos et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34381v1) |
 | A gene informed benchmark for BioScoring of pathology foundation models | Paul Vilars et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34930v1) |
-| $μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation | Devesh Nath et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34597v1) |
-| Boundary Stabilization of Mixed Traffic Flow With Connected Automated Vehicles | Yihuai Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.30548v1) |
-| Passivity-Based Decentralized Stability Criterion and Active-Damping Design for DC Microgrids | Zelin Sun et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.30503v1) |
-| Enhancing Maritime Domain Awareness using Latent Space Representations | Rikard Vinge et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34899v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 28 November 2026, 00:11 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 29 November 2026, 00:13 WIB</sub>
