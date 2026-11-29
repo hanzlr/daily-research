@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Sunday, 29 November 2026
+## 🗓️ Monday, 30 November 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
+| Pluggable Subband-Decoupled Fusion and Unlabeled Capture Prototype Calibration: Bridging High-SNR Null-Subcarrier Regrowth and Low-SNR Coherent Preambles for Cross-Domain IoT RF Fingerprinting | Fengchong Yao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22812v1) |
+| Tokenisation is not in APX | Violeta Kastreva et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34938v1) |
+| When Learned IDS Model Selection Collapses to a Static Choice: A Measurement Study at the Edge | Nuonan Ouyang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.29968v1) |
 | A gene informed benchmark for BioScoring of pathology foundation models | Paul Vilars et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34930v1) |
-| ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation | Jiajun Hou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34366v1) |
-| Enhancing Maritime Domain Awareness using Latent Space Representations | Rikard Vinge et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34899v1) |
-| The cost of being seen as AI in group bargaining | Tahmineh Godazgar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34322v1) |
-| Enforcing Ellipsoidal Constraints in Neural Networks with a Polynomial Safety Layer | Rolf Findeisen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.19366v1) |
-| Mixture-of-Loops Transformer | Lianghui Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34923v1) |
-| SkySearcher: High-Altitude Onboard VLM Reasoning for Aerial Semantic Search | Giacomo Vianello et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34485v1) |
-| Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models | Simon Baur et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34830v1) |
-| MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References | Michael Baumgartner et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34932v1) |
+| Geometry, masking and selection in Differential Evolution and SOMA on quantum state manifolds | Vojtěch Novák et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34217v1) |
+| Can image generation help visual reasoning? An empirical study | Xueyang Yu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34935v1) |
+| Compressing probabilistic almost-linear recurrent networks without refitting | F. Olivia Fan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34203v1) |
+| Attack Policy Selection can Mislead Monitor Evaluators | Charlie Griffin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34934v1) |
+| Passivity-Based Decentralized Stability Criterion and Active-Damping Design for DC Microgrids | Zelin Sun et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.30503v1) |
+| Boundary Stabilization of Mixed Traffic Flow With Connected Automated Vehicles | Yihuai Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.30548v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 29 November 2026, 01:36 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 30 November 2026, 00:14 WIB</sub>
