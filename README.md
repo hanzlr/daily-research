@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Pluggable Subband-Decoupled Fusion and Unlabeled Capture Prototype Calibration: Bridging High-SNR Null-Subcarrier Regrowth and Low-SNR Coherent Preambles for Cross-Domain IoT RF Fingerprinting | Fengchong Yao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22812v1) |
-| Tokenisation is not in APX | Violeta Kastreva et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34938v1) |
-| When Learned IDS Model Selection Collapses to a Static Choice: A Measurement Study at the Edge | Nuonan Ouyang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.29968v1) |
 | A gene informed benchmark for BioScoring of pathology foundation models | Paul Vilars et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34930v1) |
-| Geometry, masking and selection in Differential Evolution and SOMA on quantum state manifolds | Vojtěch Novák et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34217v1) |
-| Can image generation help visual reasoning? An empirical study | Xueyang Yu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34935v1) |
-| Compressing probabilistic almost-linear recurrent networks without refitting | F. Olivia Fan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34203v1) |
-| Attack Policy Selection can Mislead Monitor Evaluators | Charlie Griffin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34934v1) |
-| Passivity-Based Decentralized Stability Criterion and Active-Damping Design for DC Microgrids | Zelin Sun et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.30503v1) |
-| Boundary Stabilization of Mixed Traffic Flow With Connected Automated Vehicles | Yihuai Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.30548v1) |
+| The cost of being seen as AI in group bargaining | Tahmineh Godazgar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34322v1) |
+| ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation | Jiajun Hou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34366v1) |
+| Implementation of Dynamic Microsegmentation for a Multi-Robot Network | Vishwam Raval et al. | 2026 | [📄 Read](http://arxiv.org/abs/2610.30102v1) |
+| Delay-Tolerant Formation Tracking for Multi-AGV Systems via Reference-Shift Coupling | Yunfei Bi | 2026 | [📄 Read](http://arxiv.org/abs/2611.32409v1) |
+| Adaptive Guidance for 3GPP Ambient IoT Contention-Based Random Access | Amirhossein Azarbahram et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.24067v1) |
+| Coordinated and Uncoordinated Channel Tracking for High-Rate IoT in Distributed Massive MIMO With Low-Resolution ADCs | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2610.37508v1) |
+| Enhancing Maritime Domain Awareness using Latent Space Representations | Rikard Vinge et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34899v1) |
+| Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models | Simon Baur et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34830v1) |
+| LSRP*-LA: Scalable and Anytime Multi-Agent Path Finding for Large Agents with Asynchronous Actions | Dachuan Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.33793v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 30 November 2026, 00:14 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 30 November 2026, 01:57 WIB</sub>

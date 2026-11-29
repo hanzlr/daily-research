@@ -1,62 +1,62 @@
 [
   {
-    "title": "Pluggable Subband-Decoupled Fusion and Unlabeled Capture Prototype Calibration: Bridging High-SNR Null-Subcarrier Regrowth and Low-SNR Coherent Preambles for Cross-Domain IoT RF Fingerprinting",
-    "author": "Fengchong Yao et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.22812v1"
-  },
-  {
-    "title": "Tokenisation is not in APX",
-    "author": "Violeta Kastreva et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.34938v1"
-  },
-  {
-    "title": "When Learned IDS Model Selection Collapses to a Static Choice: A Measurement Study at the Edge",
-    "author": "Nuonan Ouyang et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.29968v1"
-  },
-  {
     "title": "A gene informed benchmark for BioScoring of pathology foundation models",
     "author": "Paul Vilars et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2611.34930v1"
   },
   {
-    "title": "Geometry, masking and selection in Differential Evolution and SOMA on quantum state manifolds",
-    "author": "Vojtěch Novák et al.",
+    "title": "The cost of being seen as AI in group bargaining",
+    "author": "Tahmineh Godazgar et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.34217v1"
+    "url": "http://arxiv.org/abs/2611.34322v1"
   },
   {
-    "title": "Can image generation help visual reasoning? An empirical study",
-    "author": "Xueyang Yu et al.",
+    "title": "ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation",
+    "author": "Jiajun Hou et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.34935v1"
+    "url": "http://arxiv.org/abs/2611.34366v1"
   },
   {
-    "title": "Compressing probabilistic almost-linear recurrent networks without refitting",
-    "author": "F. Olivia Fan et al.",
+    "title": "Implementation of Dynamic Microsegmentation for a Multi-Robot Network",
+    "author": "Vishwam Raval et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.34203v1"
+    "url": "http://arxiv.org/abs/2610.30102v1"
   },
   {
-    "title": "Attack Policy Selection can Mislead Monitor Evaluators",
-    "author": "Charlie Griffin et al.",
+    "title": "Delay-Tolerant Formation Tracking for Multi-AGV Systems via Reference-Shift Coupling",
+    "author": "Yunfei Bi",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.34934v1"
+    "url": "http://arxiv.org/abs/2611.32409v1"
   },
   {
-    "title": "Passivity-Based Decentralized Stability Criterion and Active-Damping Design for DC Microgrids",
-    "author": "Zelin Sun et al.",
+    "title": "Adaptive Guidance for 3GPP Ambient IoT Contention-Based Random Access",
+    "author": "Amirhossein Azarbahram et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.30503v1"
+    "url": "http://arxiv.org/abs/2611.24067v1"
   },
   {
-    "title": "Boundary Stabilization of Mixed Traffic Flow With Connected Automated Vehicles",
-    "author": "Yihuai Zhang et al.",
+    "title": "Coordinated and Uncoordinated Channel Tracking for High-Rate IoT in Distributed Massive MIMO With Low-Resolution ADCs",
+    "author": "Hediyeh Soltanizadeh et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.30548v1"
+    "url": "http://arxiv.org/abs/2610.37508v1"
+  },
+  {
+    "title": "Enhancing Maritime Domain Awareness using Latent Space Representations",
+    "author": "Rikard Vinge et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.34899v1"
+  },
+  {
+    "title": "Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models",
+    "author": "Simon Baur et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.34830v1"
+  },
+  {
+    "title": "LSRP*-LA: Scalable and Anytime Multi-Agent Path Finding for Large Agents with Asynchronous Actions",
+    "author": "Dachuan Liu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.33793v1"
   }
 ]
