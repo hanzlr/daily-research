@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Plausible Is Not Proven: Testing Failure Explanations in Monocular Depth Estimation | Zeeshan Ali et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34393v1) |
-| Enhancing Maritime Domain Awareness using Latent Space Representations | Rikard Vinge et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34899v1) |
-| Multi Agent Reinforcement Learning enhanced Federated Learning for Predicting Remaining Useful Lifetime | Rajarshi Chattopadhyay et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.31880v1) |
-| Split-RL: Local Conflict Resolution in Reinforcement Learning | Benjamin Fuhrer et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34799v1) |
-| Cross-Attack Robust Aggregation for Federated Learning | Eyhab Al-Masri | 2026 | [📄 Read](http://arxiv.org/abs/2611.26731v1) |
-| Sparse Adaptation for In-Context Learning on Data Streams | João Neves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.33325v1) |
-| A gene informed benchmark for BioScoring of pathology foundation models | Paul Vilars et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34930v1) |
-| On Utilization of Edge-AI for condition monitoring towards predictive maintenance: A use case in dairy processing using explainable AI | Rahul Umesh Mhapsekar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34563v1) |
+| Hybrid PPO-Based Multi-Objective Optimization for UAV-mounted STAR-RIS with Energy Harvesting | Anas Hussin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2610.28807v1) |
+| ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation | Jiajun Hou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34366v1) |
 | Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models | Simon Baur et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34830v1) |
-| Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Team Sizes and Agent Loss | Thiago de Souza Lamenza et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34818v1) |
+| Design and Experimental Evaluation of a Low-Cost Immersion Cooling System | Pramukto Mandal et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.17361v1) |
+| Coordinated and Uncoordinated Channel Tracking for High-Rate IoT in Distributed Massive MIMO With Low-Resolution ADCs | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2610.37508v1) |
+| Deep Behaviour Cloning of Model Predictive Control for Real-Time Operation of a Hydrogen-Diesel Dual-Fuel Engine | Alexander Winkler et al. | 2026 | [📄 Read](http://arxiv.org/abs/2609.33795v2) |
+| Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
+| LSRP*-LA: Scalable and Anytime Multi-Agent Path Finding for Large Agents with Asynchronous Actions | Dachuan Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.33793v1) |
+| Delay-Tolerant Formation Tracking for Multi-AGV Systems via Reference-Shift Coupling | Yunfei Bi | 2026 | [📄 Read](http://arxiv.org/abs/2611.32409v1) |
+| Integration of Vision-Language-Action Control for Autonomous Forklift Unloading with Limited Real-World Data | Koshi Oishi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.33880v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 30 November 2026, 04:05 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 30 November 2026, 05:00 WIB</sub>
