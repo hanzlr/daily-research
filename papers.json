@@ -1,62 +1,62 @@
 [
   {
-    "title": "RULix: A Synthetically Pretrained Foundation Model for Remaining Useful Life Prediction",
-    "author": "Felix Saretzky et al.",
+    "title": "Hybrid PPO-Based Multi-Objective Optimization for UAV-mounted STAR-RIS with Energy Harvesting",
+    "author": "Anas Hussin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.36076v1"
+    "url": "http://arxiv.org/abs/2610.28807v1"
   },
   {
-    "title": "Propeller Damage Detection: Adapting Models to Diverse UAV Sizes",
-    "author": "Gabriel Torre et al.",
+    "title": "Implementation of Dynamic Microsegmentation for a Multi-Robot Network",
+    "author": "Vishwam Raval et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37770v1"
+    "url": "http://arxiv.org/abs/2610.30102v1"
   },
   {
-    "title": "Markov Metrical Task Systems",
-    "author": "Christian Coester et al.",
+    "title": "Constraint-Relaxation Trade-offs as a By-Product of Evolutionary Black-Box Optimization",
+    "author": "Giovanni Misitano et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37867v1"
+    "url": "http://arxiv.org/abs/2611.37381v1"
   },
   {
-    "title": "Can Semiconductor Virtual Metrology Work with an Off-the-Shelf Model? Evaluating In-Context Learning with TabPFN-3.5",
-    "author": "Chi Li et al.",
+    "title": "Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot",
+    "author": "Marya Sabouri Dodaran et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37203v1"
+    "url": "http://arxiv.org/abs/2611.18855v1"
   },
   {
-    "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
-    "author": "Manush Sanchela et al.",
+    "title": "Generative Ising Models on a Quantum Annealer",
+    "author": "Nicolas Armando Cabrera Carpio et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37953v1"
+    "url": "http://arxiv.org/abs/2611.37899v1"
   },
   {
-    "title": "Agnostic Online Learning with Reliable Abstention",
-    "author": "Omar Montasser",
+    "title": "Coordinated and Uncoordinated Channel Tracking for High-Rate IoT in Distributed Massive MIMO With Low-Resolution ADCs",
+    "author": "Hediyeh Soltanizadeh et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37947v1"
+    "url": "http://arxiv.org/abs/2610.37508v1"
   },
   {
-    "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
-    "author": "Carlo Alfano et al.",
+    "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+    "author": "Stephen Chung et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37857v1"
+    "url": "http://arxiv.org/abs/2611.37942v1"
   },
   {
-    "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-    "author": "Yaobo Liang et al.",
+    "title": "Quantum-Inspired Evolutionary Algorithm with Graph-Based Qudit Representation and Heuristic Initialization",
+    "author": "Umut Çalıkyılmaz et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37948v1"
+    "url": "http://arxiv.org/abs/2611.37360v1"
   },
   {
-    "title": "Grasping in the Dark with In-Hand Proximity: Integrating and Verifying a New Modality in VLAs",
-    "author": "Simon Won-Jin Kim et al.",
+    "title": "Evolutionary Adversarial Dataset Generation Uncovers Issues in XGBoost",
+    "author": "Omar Lopez-Rincon et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.36143v1"
+    "url": "http://arxiv.org/abs/2611.37240v1"
   },
   {
-    "title": "Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving",
-    "author": "Daniel Dauner et al.",
+    "title": "Privacy Amplification by Shuffling via Random Allocation among Clones",
+    "author": "Vitaly Feldman et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37909v1"
+    "url": "http://arxiv.org/abs/2611.37850v1"
   }
 ]

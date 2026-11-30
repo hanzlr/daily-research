@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| RULix: A Synthetically Pretrained Foundation Model for Remaining Useful Life Prediction | Felix Saretzky et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.36076v1) |
-| Propeller Damage Detection: Adapting Models to Diverse UAV Sizes | Gabriel Torre et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37770v1) |
-| Markov Metrical Task Systems | Christian Coester et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37867v1) |
-| Can Semiconductor Virtual Metrology Work with an Off-the-Shelf Model? Evaluating In-Context Learning with TabPFN-3.5 | Chi Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37203v1) |
-| Local Matters: Calibration Requirements in Online Conformal Forecasting | Manush Sanchela et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37953v1) |
-| Agnostic Online Learning with Reliable Abstention | Omar Montasser | 2026 | [📄 Read](http://arxiv.org/abs/2611.37947v1) |
-| Monitoring Activations for Real-Time Detection of Cyber Misuse | Carlo Alfano et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37857v1) |
-| CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation | Yaobo Liang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37948v1) |
-| Grasping in the Dark with In-Hand Proximity: Integrating and Verifying a New Modality in VLAs | Simon Won-Jin Kim et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.36143v1) |
-| Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving | Daniel Dauner et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37909v1) |
+| Hybrid PPO-Based Multi-Objective Optimization for UAV-mounted STAR-RIS with Energy Harvesting | Anas Hussin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2610.28807v1) |
+| Implementation of Dynamic Microsegmentation for a Multi-Robot Network | Vishwam Raval et al. | 2026 | [📄 Read](http://arxiv.org/abs/2610.30102v1) |
+| Constraint-Relaxation Trade-offs as a By-Product of Evolutionary Black-Box Optimization | Giovanni Misitano et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37381v1) |
+| Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
+| Generative Ising Models on a Quantum Annealer | Nicolas Armando Cabrera Carpio et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37899v1) |
+| Coordinated and Uncoordinated Channel Tracking for High-Rate IoT in Distributed Massive MIMO With Low-Resolution ADCs | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2610.37508v1) |
+| PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090 | Stephen Chung et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37942v1) |
+| Quantum-Inspired Evolutionary Algorithm with Graph-Based Qudit Representation and Heuristic Initialization | Umut Çalıkyılmaz et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37360v1) |
+| Evolutionary Adversarial Dataset Generation Uncovers Issues in XGBoost | Omar Lopez-Rincon et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37240v1) |
+| Privacy Amplification by Shuffling via Random Allocation among Clones | Vitaly Feldman et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37850v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 01 December 2026, 01:23 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 01 December 2026, 02:55 WIB</sub>
