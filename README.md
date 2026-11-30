@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Monday, 30 November 2026
+## 🗓️ Tuesday, 01 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Hybrid PPO-Based Multi-Objective Optimization for UAV-mounted STAR-RIS with Energy Harvesting | Anas Hussin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2610.28807v1) |
-| ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation | Jiajun Hou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34366v1) |
-| Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models | Simon Baur et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34830v1) |
-| Design and Experimental Evaluation of a Low-Cost Immersion Cooling System | Pramukto Mandal et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.17361v1) |
-| Coordinated and Uncoordinated Channel Tracking for High-Rate IoT in Distributed Massive MIMO With Low-Resolution ADCs | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2610.37508v1) |
-| Deep Behaviour Cloning of Model Predictive Control for Real-Time Operation of a Hydrogen-Diesel Dual-Fuel Engine | Alexander Winkler et al. | 2026 | [📄 Read](http://arxiv.org/abs/2609.33795v2) |
-| Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
-| LSRP*-LA: Scalable and Anytime Multi-Agent Path Finding for Large Agents with Asynchronous Actions | Dachuan Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.33793v1) |
-| Delay-Tolerant Formation Tracking for Multi-AGV Systems via Reference-Shift Coupling | Yunfei Bi | 2026 | [📄 Read](http://arxiv.org/abs/2611.32409v1) |
-| Integration of Vision-Language-Action Control for Autonomous Forklift Unloading with Limited Real-World Data | Koshi Oishi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.33880v1) |
+| RULix: A Synthetically Pretrained Foundation Model for Remaining Useful Life Prediction | Felix Saretzky et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.36076v1) |
+| Propeller Damage Detection: Adapting Models to Diverse UAV Sizes | Gabriel Torre et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37770v1) |
+| Markov Metrical Task Systems | Christian Coester et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37867v1) |
+| Can Semiconductor Virtual Metrology Work with an Off-the-Shelf Model? Evaluating In-Context Learning with TabPFN-3.5 | Chi Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37203v1) |
+| Local Matters: Calibration Requirements in Online Conformal Forecasting | Manush Sanchela et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37953v1) |
+| Agnostic Online Learning with Reliable Abstention | Omar Montasser | 2026 | [📄 Read](http://arxiv.org/abs/2611.37947v1) |
+| Monitoring Activations for Real-Time Detection of Cyber Misuse | Carlo Alfano et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37857v1) |
+| CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation | Yaobo Liang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37948v1) |
+| Grasping in the Dark with In-Hand Proximity: Integrating and Verifying a New Modality in VLAs | Simon Won-Jin Kim et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.36143v1) |
+| Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving | Daniel Dauner et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37909v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 30 November 2026, 05:00 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 01 December 2026, 01:23 WIB</sub>
