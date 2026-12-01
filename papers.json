@@ -1,62 +1,62 @@
 [
   {
-    "title": "What Can Activation Patching Actually Establish? Reachable-State Geometry and the Limits of Mechanistic Evidence",
-    "author": "Ankush Kadu et al.",
+    "title": "Multi Agent Reinforcement Learning enhanced Federated Learning for Predicting Remaining Useful Lifetime",
+    "author": "Rajarshi Chattopadhyay et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.39166v1"
+    "url": "http://arxiv.org/abs/2611.31880v1"
   },
   {
-    "title": "SPARC: Task-Free Class-Incremental Learning for Deep Spiking Neural Networks under a Local Rule",
-    "author": "Lorenzo Capuano et al.",
+    "title": "TILES: Measuring What Enterprise Context Adds to Frontier Models on Enterprise Transformation Tasks",
+    "author": "Anirudh Sriram et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.38823v1"
+    "url": "http://arxiv.org/abs/2611.40483v1"
   },
   {
-    "title": "CFA: Mitigating Forgetting in RL Post-Training with Content-Free Anchors",
-    "author": "Ramnath Kumar et al.",
+    "title": "Tight Approximations for Pairwise Fair Clustering via Scalar Repair on Tree Embeddings",
+    "author": "Ali Vakilian",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.39202v1"
+    "url": "http://arxiv.org/abs/2611.40409v1"
   },
   {
-    "title": "Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot",
-    "author": "Marya Sabouri Dodaran et al.",
+    "title": "DiffRM: A Multi-Modal Generative Foundation Model for Multi-band Radio Map Construction",
+    "author": "Zihan Huang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.18855v1"
+    "url": "http://arxiv.org/abs/2611.40287v1"
   },
   {
-    "title": "Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation?",
-    "author": "Sahar Salimpour et al.",
+    "title": "EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation",
+    "author": "Buddhi Wijenayake et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.38808v1"
+    "url": "http://arxiv.org/abs/2611.39279v1"
   },
   {
-    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
-    "author": "Aria Dadnavi et al.",
+    "title": "Splytters: A Python Library for Adversarial Data Splits",
+    "author": "Stefan Larson et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.22852v1"
+    "url": "http://arxiv.org/abs/2611.40376v1"
   },
   {
-    "title": "From Synthetic Databases to Relational Representations: The Role of Curricula, DFS, and Depth in Graph-Based Relational Foundation Models",
-    "author": "Mohammad Sadeq Abolhasani et al.",
+    "title": "AeroGLIDER: Hierarchical Graph Reinforcement Learning for Joint Task Offloading and Resource Allocation in HAPS-UAV-IoT Networks",
+    "author": "Xuli Cai et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.39205v1"
+    "url": "http://arxiv.org/abs/2611.36975v1"
   },
   {
-    "title": "Temporal Predictive Coding for Training-Free ANN-to-SNN Conversion",
-    "author": "Xiaoli Liu et al.",
+    "title": "A machine learning model to predict proper orbital elements for main-belt asteroid family classification",
+    "author": "Yang Shen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.39006v1"
+    "url": "http://arxiv.org/abs/2611.40499v1"
   },
   {
-    "title": "CMPQ: Compensatory Quantization via Input-Aware Hessian Damping",
-    "author": "Deng Pan et al.",
+    "title": "PULSE: A Synchronized Five-Modality Dataset for Sensorimotor Coordination in Long-Horizon Daily Activities",
+    "author": "Wolin Liang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.39190v1"
+    "url": "http://arxiv.org/abs/2611.39720v1"
   },
   {
-    "title": "Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision",
-    "author": "Zhuoran Li et al.",
+    "title": "Exact theory of next-token prediction",
+    "author": "Mengyao An et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.38632v1"
+    "url": "http://arxiv.org/abs/2611.40496v1"
   }
 ]

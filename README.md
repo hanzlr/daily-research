@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| What Can Activation Patching Actually Establish? Reachable-State Geometry and the Limits of Mechanistic Evidence | Ankush Kadu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.39166v1) |
-| SPARC: Task-Free Class-Incremental Learning for Deep Spiking Neural Networks under a Local Rule | Lorenzo Capuano et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38823v1) |
-| CFA: Mitigating Forgetting in RL Post-Training with Content-Free Anchors | Ramnath Kumar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.39202v1) |
-| Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
-| Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation? | Sahar Salimpour et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38808v1) |
-| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
-| From Synthetic Databases to Relational Representations: The Role of Curricula, DFS, and Depth in Graph-Based Relational Foundation Models | Mohammad Sadeq Abolhasani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.39205v1) |
-| Temporal Predictive Coding for Training-Free ANN-to-SNN Conversion | Xiaoli Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.39006v1) |
-| CMPQ: Compensatory Quantization via Input-Aware Hessian Damping | Deng Pan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.39190v1) |
-| Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision | Zhuoran Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38632v1) |
+| Multi Agent Reinforcement Learning enhanced Federated Learning for Predicting Remaining Useful Lifetime | Rajarshi Chattopadhyay et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.31880v1) |
+| TILES: Measuring What Enterprise Context Adds to Frontier Models on Enterprise Transformation Tasks | Anirudh Sriram et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40483v1) |
+| Tight Approximations for Pairwise Fair Clustering via Scalar Repair on Tree Embeddings | Ali Vakilian | 2026 | [📄 Read](http://arxiv.org/abs/2611.40409v1) |
+| DiffRM: A Multi-Modal Generative Foundation Model for Multi-band Radio Map Construction | Zihan Huang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40287v1) |
+| EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation | Buddhi Wijenayake et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.39279v1) |
+| Splytters: A Python Library for Adversarial Data Splits | Stefan Larson et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40376v1) |
+| AeroGLIDER: Hierarchical Graph Reinforcement Learning for Joint Task Offloading and Resource Allocation in HAPS-UAV-IoT Networks | Xuli Cai et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.36975v1) |
+| A machine learning model to predict proper orbital elements for main-belt asteroid family classification | Yang Shen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40499v1) |
+| PULSE: A Synchronized Five-Modality Dataset for Sensorimotor Coordination in Long-Horizon Daily Activities | Wolin Liang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.39720v1) |
+| Exact theory of next-token prediction | Mengyao An et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40496v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 01 December 2026, 10:27 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 01 December 2026, 12:31 WIB</sub>
