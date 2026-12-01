@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot",
+    "author": "Marya Sabouri Dodaran et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.18855v1"
+  },
+  {
+    "title": "Deep Behaviour Cloning of Model Predictive Control for Real-Time Operation of a Hydrogen-Diesel Dual-Fuel Engine",
+    "author": "Alexander Winkler et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2609.33795v2"
+  },
+  {
+    "title": "Design and Experimental Evaluation of a Low-Cost Immersion Cooling System",
+    "author": "Pramukto Mandal et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.17361v1"
+  },
+  {
+    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
+    "author": "Aria Dadnavi et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.22852v1"
+  },
+  {
+    "title": "What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings",
+    "author": "Tatsuki Okada et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.41554v1"
+  },
+  {
+    "title": "Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation",
+    "author": "Shuitsu Koyama et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.41822v1"
+  },
+  {
+    "title": "The Emergence of Action Spaces in Reinforcement Learning",
+    "author": "Dengzhe Hou et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.41888v1"
+  },
+  {
+    "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+    "author": "Iris Liao et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.41894v1"
+  },
+  {
+    "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
+    "author": "Randall Balestriero et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.41696v1"
+  },
+  {
+    "title": "Don't Forecast the Noise: Latent-Space Pretraining for Time-Series Foundation Models",
+    "author": "Jeremy Sylvain Cochoy",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.41588v1"
+  }
+]

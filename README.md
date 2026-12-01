@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Tuesday, 01 December 2026
+## 🗓️ Wednesday, 02 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Multi Agent Reinforcement Learning enhanced Federated Learning for Predicting Remaining Useful Lifetime | Rajarshi Chattopadhyay et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.31880v1) |
-| TILES: Measuring What Enterprise Context Adds to Frontier Models on Enterprise Transformation Tasks | Anirudh Sriram et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40483v1) |
-| Tight Approximations for Pairwise Fair Clustering via Scalar Repair on Tree Embeddings | Ali Vakilian | 2026 | [📄 Read](http://arxiv.org/abs/2611.40409v1) |
-| DiffRM: A Multi-Modal Generative Foundation Model for Multi-band Radio Map Construction | Zihan Huang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40287v1) |
-| EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation | Buddhi Wijenayake et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.39279v1) |
-| Splytters: A Python Library for Adversarial Data Splits | Stefan Larson et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40376v1) |
-| AeroGLIDER: Hierarchical Graph Reinforcement Learning for Joint Task Offloading and Resource Allocation in HAPS-UAV-IoT Networks | Xuli Cai et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.36975v1) |
-| A machine learning model to predict proper orbital elements for main-belt asteroid family classification | Yang Shen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40499v1) |
-| PULSE: A Synchronized Five-Modality Dataset for Sensorimotor Coordination in Long-Horizon Daily Activities | Wolin Liang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.39720v1) |
-| Exact theory of next-token prediction | Mengyao An et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40496v1) |
+| Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
+| Deep Behaviour Cloning of Model Predictive Control for Real-Time Operation of a Hydrogen-Diesel Dual-Fuel Engine | Alexander Winkler et al. | 2026 | [📄 Read](http://arxiv.org/abs/2609.33795v2) |
+| Design and Experimental Evaluation of a Low-Cost Immersion Cooling System | Pramukto Mandal et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.17361v1) |
+| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
+| What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings | Tatsuki Okada et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.41554v1) |
+| Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation | Shuitsu Koyama et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.41822v1) |
+| The Emergence of Action Spaces in Reinforcement Learning | Dengzhe Hou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.41888v1) |
+| Hodge Spectral Concentration in Simplicial Complex Neural Networks | Iris Liao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.41894v1) |
+| Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data | Randall Balestriero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.41696v1) |
+| Don't Forecast the Noise: Latent-Space Pretraining for Time-Series Foundation Models | Jeremy Sylvain Cochoy | 2026 | [📄 Read](http://arxiv.org/abs/2611.41588v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 01 December 2026, 12:31 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 02 December 2026, 00:00 WIB</sub>
