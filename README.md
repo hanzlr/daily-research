@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
+| What Can Activation Patching Actually Establish? Reachable-State Geometry and the Limits of Mechanistic Evidence | Ankush Kadu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.39166v1) |
+| SPARC: Task-Free Class-Incremental Learning for Deep Spiking Neural Networks under a Local Rule | Lorenzo Capuano et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38823v1) |
+| CFA: Mitigating Forgetting in RL Post-Training with Content-Free Anchors | Ramnath Kumar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.39202v1) |
 | Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
-| DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering | Ruixiang Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34671v1) |
-| Privacy Amplification by Shuffling via Random Allocation among Clones | Vitaly Feldman et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37850v1) |
-| Exploring the Potential of Multi-objective Optimization for Single-task Model Learning | Rasa Khosrowshahli et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37884v1) |
-| Contact Is Not Capture: Benchmarking and Learning Stable Acquisition of Free-Floating Objects in Space | Zizhe Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37278v1) |
-| Enforcing Ellipsoidal Constraints in Neural Networks with a Polynomial Safety Layer | Rolf Findeisen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.19366v1) |
-| Deep Behaviour Cloning of Model Predictive Control for Real-Time Operation of a Hydrogen-Diesel Dual-Fuel Engine | Alexander Winkler et al. | 2026 | [📄 Read](http://arxiv.org/abs/2609.33795v2) |
-| SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices | Jiafeng Xu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.35507v1) |
-| Generative Ising Models on a Quantum Annealer | Nicolas Armando Cabrera Carpio et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37899v1) |
+| Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation? | Sahar Salimpour et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38808v1) |
 | Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
+| From Synthetic Databases to Relational Representations: The Role of Curricula, DFS, and Depth in Graph-Based Relational Foundation Models | Mohammad Sadeq Abolhasani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.39205v1) |
+| Temporal Predictive Coding for Training-Free ANN-to-SNN Conversion | Xiaoli Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.39006v1) |
+| CMPQ: Compensatory Quantization via Input-Aware Hessian Damping | Deng Pan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.39190v1) |
+| Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision | Zhuoran Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38632v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 01 December 2026, 06:51 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 01 December 2026, 10:27 WIB</sub>

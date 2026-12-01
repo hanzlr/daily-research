@@ -1,62 +1,62 @@
 [
   {
+    "title": "What Can Activation Patching Actually Establish? Reachable-State Geometry and the Limits of Mechanistic Evidence",
+    "author": "Ankush Kadu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.39166v1"
+  },
+  {
+    "title": "SPARC: Task-Free Class-Incremental Learning for Deep Spiking Neural Networks under a Local Rule",
+    "author": "Lorenzo Capuano et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.38823v1"
+  },
+  {
+    "title": "CFA: Mitigating Forgetting in RL Post-Training with Content-Free Anchors",
+    "author": "Ramnath Kumar et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.39202v1"
+  },
+  {
     "title": "Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot",
     "author": "Marya Sabouri Dodaran et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2611.18855v1"
   },
   {
-    "title": "DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering",
-    "author": "Ruixiang Wang et al.",
+    "title": "Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation?",
+    "author": "Sahar Salimpour et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.34671v1"
-  },
-  {
-    "title": "Privacy Amplification by Shuffling via Random Allocation among Clones",
-    "author": "Vitaly Feldman et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37850v1"
-  },
-  {
-    "title": "Exploring the Potential of Multi-objective Optimization for Single-task Model Learning",
-    "author": "Rasa Khosrowshahli et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37884v1"
-  },
-  {
-    "title": "Contact Is Not Capture: Benchmarking and Learning Stable Acquisition of Free-Floating Objects in Space",
-    "author": "Zizhe Wang et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37278v1"
-  },
-  {
-    "title": "Enforcing Ellipsoidal Constraints in Neural Networks with a Polynomial Safety Layer",
-    "author": "Rolf Findeisen et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.19366v1"
-  },
-  {
-    "title": "Deep Behaviour Cloning of Model Predictive Control for Real-Time Operation of a Hydrogen-Diesel Dual-Fuel Engine",
-    "author": "Alexander Winkler et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2609.33795v2"
-  },
-  {
-    "title": "SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices",
-    "author": "Jiafeng Xu et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.35507v1"
-  },
-  {
-    "title": "Generative Ising Models on a Quantum Annealer",
-    "author": "Nicolas Armando Cabrera Carpio et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37899v1"
+    "url": "http://arxiv.org/abs/2611.38808v1"
   },
   {
     "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
     "author": "Aria Dadnavi et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2611.22852v1"
+  },
+  {
+    "title": "From Synthetic Databases to Relational Representations: The Role of Curricula, DFS, and Depth in Graph-Based Relational Foundation Models",
+    "author": "Mohammad Sadeq Abolhasani et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.39205v1"
+  },
+  {
+    "title": "Temporal Predictive Coding for Training-Free ANN-to-SNN Conversion",
+    "author": "Xiaoli Liu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.39006v1"
+  },
+  {
+    "title": "CMPQ: Compensatory Quantization via Input-Aware Hessian Damping",
+    "author": "Deng Pan et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.39190v1"
+  },
+  {
+    "title": "Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision",
+    "author": "Zhuoran Li et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.38632v1"
   }
 ]
