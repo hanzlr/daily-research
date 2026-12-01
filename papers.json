@@ -1,21 +1,9 @@
 [
   {
-    "title": "Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot",
-    "author": "Marya Sabouri Dodaran et al.",
+    "title": "Implementation of Dynamic Microsegmentation for a Multi-Robot Network",
+    "author": "Vishwam Raval et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.18855v1"
-  },
-  {
-    "title": "Deep Behaviour Cloning of Model Predictive Control for Real-Time Operation of a Hydrogen-Diesel Dual-Fuel Engine",
-    "author": "Alexander Winkler et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2609.33795v2"
-  },
-  {
-    "title": "Design and Experimental Evaluation of a Low-Cost Immersion Cooling System",
-    "author": "Pramukto Mandal et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.17361v1"
+    "url": "http://arxiv.org/abs/2610.30102v1"
   },
   {
     "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
@@ -24,39 +12,51 @@
     "url": "http://arxiv.org/abs/2611.22852v1"
   },
   {
-    "title": "What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings",
-    "author": "Tatsuki Okada et al.",
+    "title": "Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT",
+    "author": "Yuli Liu",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.41554v1"
+    "url": "http://arxiv.org/abs/2611.39935v1"
   },
   {
-    "title": "Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation",
-    "author": "Shuitsu Koyama et al.",
+    "title": "Deep Behaviour Cloning of Model Predictive Control for Real-Time Operation of a Hydrogen-Diesel Dual-Fuel Engine",
+    "author": "Alexander Winkler et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.41822v1"
+    "url": "http://arxiv.org/abs/2609.33795v2"
   },
   {
-    "title": "The Emergence of Action Spaces in Reinforcement Learning",
-    "author": "Dengzhe Hou et al.",
+    "title": "AeroGLIDER: Hierarchical Graph Reinforcement Learning for Joint Task Offloading and Resource Allocation in HAPS-UAV-IoT Networks",
+    "author": "Xuli Cai et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.41888v1"
+    "url": "http://arxiv.org/abs/2611.36975v1"
   },
   {
-    "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
-    "author": "Iris Liao et al.",
+    "title": "Enforcing Ellipsoidal Constraints in Neural Networks with a Polynomial Safety Layer",
+    "author": "Rolf Findeisen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.41894v1"
+    "url": "http://arxiv.org/abs/2611.19366v1"
   },
   {
-    "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
-    "author": "Randall Balestriero et al.",
+    "title": "Coordinated and Uncoordinated Channel Tracking for High-Rate IoT in Distributed Massive MIMO With Low-Resolution ADCs",
+    "author": "Hediyeh Soltanizadeh et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.41696v1"
+    "url": "http://arxiv.org/abs/2610.37508v1"
   },
   {
-    "title": "Don't Forecast the Noise: Latent-Space Pretraining for Time-Series Foundation Models",
-    "author": "Jeremy Sylvain Cochoy",
+    "title": "Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot",
+    "author": "Marya Sabouri Dodaran et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.41588v1"
+    "url": "http://arxiv.org/abs/2611.18855v1"
+  },
+  {
+    "title": "Sparse Adaptation for In-Context Learning on Data Streams",
+    "author": "João Neves et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.33325v1"
+  },
+  {
+    "title": "Adaptive Guidance for 3GPP Ambient IoT Contention-Based Random Access",
+    "author": "Amirhossein Azarbahram et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.24067v1"
   }
 ]
