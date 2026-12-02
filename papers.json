@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "title": "Design of PI speed controller of motor drive with hardware and software implementation constraints",
+    "author": "Eleonora Brasili et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.40671v1"
+  },
+  {
+    "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
+    "author": "Tianle Hu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.35363v1"
+  },
+  {
+    "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+    "author": "Ruixiang Zhang",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.02448v1"
+  },
+  {
+    "title": "Wi-Fi Enabled Edge Intelligence Framework for Smart City Traffic Monitoring using Low-Power IoT Cameras",
+    "author": "Raphael Walcher et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.32517v1"
+  },
+  {
+    "title": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search",
+    "author": "Devroop Kar et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.02426v1"
+  },
+  {
+    "title": "Graph-Aware Token Coarsening for Efficient Transformer-Based Wireless Foundation Models",
+    "author": "Omar Erak et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.00256v1"
+  },
+  {
+    "title": "WASD: Writing Agents Steer Dreams",
+    "author": "Xi Lin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.02446v1"
+  },
+  {
+    "title": "Collaborative Language Models for Semantic IoT Data Processing: Validation through Zero-Shot Human Activity Recognition",
+    "author": "Mohsen Shirali et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.33411v1"
+  },
+  {
+    "title": "Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise",
+    "author": "Karl Handwerker et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.37634v1"
+  },
+  {
+    "title": "Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT",
+    "author": "Yuli Liu",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.39935v1"
+  }
+]
