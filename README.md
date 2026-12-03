@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Thursday, 03 December 2026
+## 🗓️ Friday, 04 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Design of PI speed controller of motor drive with hardware and software implementation constraints | Eleonora Brasili et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40671v1) |
-| Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes | Tianle Hu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.35363v1) |
-| Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning | Ruixiang Zhang | 2026 | [📄 Read](http://arxiv.org/abs/2612.02448v1) |
-| Wi-Fi Enabled Edge Intelligence Framework for Smart City Traffic Monitoring using Low-Power IoT Cameras | Raphael Walcher et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.32517v1) |
-| Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search | Devroop Kar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.02426v1) |
-| Graph-Aware Token Coarsening for Efficient Transformer-Based Wireless Foundation Models | Omar Erak et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00256v1) |
-| WASD: Writing Agents Steer Dreams | Xi Lin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.02446v1) |
-| Collaborative Language Models for Semantic IoT Data Processing: Validation through Zero-Shot Human Activity Recognition | Mohsen Shirali et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.33411v1) |
-| Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise | Karl Handwerker et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37634v1) |
-| Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT | Yuli Liu | 2026 | [📄 Read](http://arxiv.org/abs/2611.39935v1) |
+| Free energy of single-layer neural networks: General bounds beyond convexity and an exact Gaussian-mixture formula | Francesco Camilli et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04281v1) |
+| Grab, Drop, Glue: Formalizing Deep Learning's Data Flows | Vincent Abbott et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04311v1) |
+| Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering | Mariona Jaramillo-Civill et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04249v1) |
+| An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks | Nguyen Thi My Binh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03245v1) |
+| Multilingual Content Production with AI Assistance | Kai Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03978v1) |
+| EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying | Qixin Xiao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04361v1) |
+| C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer | Shubham Bhardwaj et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03677v1) |
+| Generative Curriculum Learning | Animesh Jha et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04319v1) |
+| Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts | Adolfo Gonzalez et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04348v1) |
+| PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks | Shourya Bose et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04273v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 03 December 2026, 02:49 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 04 December 2026, 00:01 WIB</sub>
