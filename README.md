@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Friday, 04 December 2026
+## 🗓️ Saturday, 05 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Free energy of single-layer neural networks: General bounds beyond convexity and an exact Gaussian-mixture formula | Francesco Camilli et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04281v1) |
-| Grab, Drop, Glue: Formalizing Deep Learning's Data Flows | Vincent Abbott et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04311v1) |
-| Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering | Mariona Jaramillo-Civill et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04249v1) |
-| An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks | Nguyen Thi My Binh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03245v1) |
-| Multilingual Content Production with AI Assistance | Kai Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03978v1) |
-| EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying | Qixin Xiao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04361v1) |
-| C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer | Shubham Bhardwaj et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03677v1) |
-| Generative Curriculum Learning | Animesh Jha et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04319v1) |
-| Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts | Adolfo Gonzalez et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04348v1) |
-| PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks | Shourya Bose et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04273v1) |
+| Trading Width for Depth: Exact and Approximate Serialization of Shallow Neural Networks into Deep Narrow Networks, with an Extension to Convolutional Architectures | Julian Stier | 2026 | [📄 Read](http://arxiv.org/abs/2612.05557v1) |
+| Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning | Andy Zeyi Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06223v1) |
+| Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors | Gangyang Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05666v1) |
+| Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks | Ange Valli | 2026 | [📄 Read](http://arxiv.org/abs/2612.05493v1) |
+| Energy-Aware Intrusion Detection Granularity for IoT Gateways | Huixue Han et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.02529v1) |
+| Point Clustering Encoders | Evangelos Chatzipantazis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06017v1) |
+| Graph-Aware Token Coarsening for Efficient Transformer-Based Wireless Foundation Models | Omar Erak et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00256v1) |
+| UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions | Weisheng Gong et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05393v1) |
+| Search Pathology Diagnosis for Automated Discovery | Alistair Cheong Liang Chuen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05687v1) |
+| GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction | Daniele Molino et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05724v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 04 December 2026, 00:01 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 05 December 2026, 00:29 WIB</sub>
