@@ -1,39 +1,21 @@
 [
   {
-    "title": "Trading Width for Depth: Exact and Approximate Serialization of Shallow Neural Networks into Deep Narrow Networks, with an Extension to Convolutional Architectures",
-    "author": "Julian Stier",
+    "title": "RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games",
+    "author": "Nick-Marios T. Kokolakis et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.05557v1"
+    "url": "http://arxiv.org/abs/2611.38428v1"
   },
   {
-    "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
-    "author": "Andy Zeyi Liu et al.",
+    "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+    "author": "Aditya Dutt et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.06223v1"
+    "url": "http://arxiv.org/abs/2612.06289v1"
   },
   {
-    "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
-    "author": "Gangyang Li et al.",
+    "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
+    "author": "Francesco Altiero et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.05666v1"
-  },
-  {
-    "title": "Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks",
-    "author": "Ange Valli",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.05493v1"
-  },
-  {
-    "title": "Energy-Aware Intrusion Detection Granularity for IoT Gateways",
-    "author": "Huixue Han et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.02529v1"
-  },
-  {
-    "title": "Point Clustering Encoders",
-    "author": "Evangelos Chatzipantazis et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.06017v1"
+    "url": "http://arxiv.org/abs/2612.01987v1"
   },
   {
     "title": "Graph-Aware Token Coarsening for Efficient Transformer-Based Wireless Foundation Models",
@@ -42,21 +24,39 @@
     "url": "http://arxiv.org/abs/2612.00256v1"
   },
   {
-    "title": "UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions",
-    "author": "Weisheng Gong et al.",
+    "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+    "author": "Mehrnaz Asadi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.05393v1"
+    "url": "http://arxiv.org/abs/2612.06225v1"
   },
   {
-    "title": "Search Pathology Diagnosis for Automated Discovery",
-    "author": "Alistair Cheong Liang Chuen et al.",
+    "title": "An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks",
+    "author": "Nguyen Thi My Binh et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.05687v1"
+    "url": "http://arxiv.org/abs/2612.03245v1"
   },
   {
-    "title": "GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction",
-    "author": "Daniele Molino et al.",
+    "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+    "author": "Wei Alexander Xin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.05724v1"
+    "url": "http://arxiv.org/abs/2612.00963v1"
+  },
+  {
+    "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+    "author": "Mohit Singh Chauhan et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.06243v1"
+  },
+  {
+    "title": "Energy-Aware Intrusion Detection Granularity for IoT Gateways",
+    "author": "Huixue Han et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.02529v1"
+  },
+  {
+    "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
+    "author": "Tianle Hu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.35363v1"
   }
 ]

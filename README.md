@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Saturday, 05 December 2026
+## 🗓️ Sunday, 06 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Trading Width for Depth: Exact and Approximate Serialization of Shallow Neural Networks into Deep Narrow Networks, with an Extension to Convolutional Architectures | Julian Stier | 2026 | [📄 Read](http://arxiv.org/abs/2612.05557v1) |
-| Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning | Andy Zeyi Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06223v1) |
-| Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors | Gangyang Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05666v1) |
-| Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks | Ange Valli | 2026 | [📄 Read](http://arxiv.org/abs/2612.05493v1) |
-| Energy-Aware Intrusion Detection Granularity for IoT Gateways | Huixue Han et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.02529v1) |
-| Point Clustering Encoders | Evangelos Chatzipantazis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06017v1) |
+| RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games | Nick-Marios T. Kokolakis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38428v1) |
+| SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning | Aditya Dutt et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06289v1) |
+| Heracles: An AI-Enabled Hybrid Cyber Range for OT Security | Francesco Altiero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01987v1) |
 | Graph-Aware Token Coarsening for Efficient Transformer-Based Wireless Foundation Models | Omar Erak et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00256v1) |
-| UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions | Weisheng Gong et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05393v1) |
-| Search Pathology Diagnosis for Automated Discovery | Alistair Cheong Liang Chuen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05687v1) |
-| GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction | Daniele Molino et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05724v1) |
+| GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval | Mehrnaz Asadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06225v1) |
+| An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks | Nguyen Thi My Binh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03245v1) |
+| SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations | Wei Alexander Xin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00963v1) |
+| Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs | Mohit Singh Chauhan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06243v1) |
+| Energy-Aware Intrusion Detection Granularity for IoT Gateways | Huixue Han et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.02529v1) |
+| Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes | Tianle Hu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.35363v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 05 December 2026, 00:29 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 06 December 2026, 00:33 WIB</sub>
