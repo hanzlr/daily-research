@@ -1,62 +1,62 @@
 [
   {
-    "title": "Coordinated and Uncoordinated Channel Tracking for High-Rate IoT in Distributed Massive MIMO With Low-Resolution ADCs",
-    "author": "Hediyeh Soltanizadeh et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2610.37508v1"
-  },
-  {
-    "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
-    "author": "Mehrnaz Asadi et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.06225v1"
-  },
-  {
-    "title": "Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development",
-    "author": "Philipp Stark et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.06239v1"
-  },
-  {
-    "title": "GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction",
-    "author": "Daniele Molino et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.05724v1"
-  },
-  {
-    "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
-    "author": "Andy Zeyi Liu et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.06223v1"
-  },
-  {
     "title": "Adaptive Guidance for 3GPP Ambient IoT Contention-Based Random Access",
     "author": "Amirhossein Azarbahram et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2611.24067v1"
   },
   {
-    "title": "A Shared Control Architecture for In-Space Satellite Servicing",
-    "author": "Maximilian Mühlbauer et al.",
+    "title": "Trading Width for Depth: Exact and Approximate Serialization of Shallow Neural Networks into Deep Narrow Networks, with an Extension to Convolutional Architectures",
+    "author": "Julian Stier",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.05862v1"
+    "url": "http://arxiv.org/abs/2612.05557v1"
   },
   {
-    "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
-    "author": "Mohit Singh Chauhan et al.",
+    "title": "Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks",
+    "author": "Ange Valli",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.06243v1"
+    "url": "http://arxiv.org/abs/2612.05493v1"
   },
   {
-    "title": "PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI",
-    "author": "Max de Leeuw et al.",
+    "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+    "author": "Wei Alexander Xin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.05593v1"
+    "url": "http://arxiv.org/abs/2612.00963v1"
   },
   {
-    "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
-    "author": "Aditya Dutt et al.",
+    "title": "Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT",
+    "author": "Yuli Liu",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.06289v1"
+    "url": "http://arxiv.org/abs/2611.39935v1"
+  },
+  {
+    "title": "Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems",
+    "author": "Hediyeh Soltanizadeh et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.03625v1"
+  },
+  {
+    "title": "Coordinated and Uncoordinated Channel Tracking for High-Rate IoT in Distributed Massive MIMO With Low-Resolution ADCs",
+    "author": "Hediyeh Soltanizadeh et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2610.37508v1"
+  },
+  {
+    "title": "Standalone Hybrid Magnonic Module with Diode-Based Readout",
+    "author": "Maximilian Hofschen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.01453v1"
+  },
+  {
+    "title": "Energy-Aware Intrusion Detection Granularity for IoT Gateways",
+    "author": "Huixue Han et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.02529v1"
+  },
+  {
+    "title": "A Formal Verification Approach for Mitigating Neural Network Approximations of ACAS-Xu",
+    "author": "Martin Boniol et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.05530v1"
   }
 ]

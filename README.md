@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Coordinated and Uncoordinated Channel Tracking for High-Rate IoT in Distributed Massive MIMO With Low-Resolution ADCs | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2610.37508v1) |
-| GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval | Mehrnaz Asadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06225v1) |
-| Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development | Philipp Stark et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06239v1) |
-| GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction | Daniele Molino et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05724v1) |
-| Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning | Andy Zeyi Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06223v1) |
 | Adaptive Guidance for 3GPP Ambient IoT Contention-Based Random Access | Amirhossein Azarbahram et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.24067v1) |
-| A Shared Control Architecture for In-Space Satellite Servicing | Maximilian Mühlbauer et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05862v1) |
-| Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs | Mohit Singh Chauhan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06243v1) |
-| PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI | Max de Leeuw et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05593v1) |
-| SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning | Aditya Dutt et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06289v1) |
+| Trading Width for Depth: Exact and Approximate Serialization of Shallow Neural Networks into Deep Narrow Networks, with an Extension to Convolutional Architectures | Julian Stier | 2026 | [📄 Read](http://arxiv.org/abs/2612.05557v1) |
+| Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks | Ange Valli | 2026 | [📄 Read](http://arxiv.org/abs/2612.05493v1) |
+| SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations | Wei Alexander Xin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00963v1) |
+| Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT | Yuli Liu | 2026 | [📄 Read](http://arxiv.org/abs/2611.39935v1) |
+| Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03625v1) |
+| Coordinated and Uncoordinated Channel Tracking for High-Rate IoT in Distributed Massive MIMO With Low-Resolution ADCs | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2610.37508v1) |
+| Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
+| Energy-Aware Intrusion Detection Granularity for IoT Gateways | Huixue Han et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.02529v1) |
+| A Formal Verification Approach for Mitigating Neural Network Approximations of ACAS-Xu | Martin Boniol et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05530v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 06 December 2026, 04:04 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 06 December 2026, 05:08 WIB</sub>
