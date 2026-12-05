@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games | Nick-Marios T. Kokolakis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38428v1) |
-| SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning | Aditya Dutt et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06289v1) |
+| Low-entanglement tensor-network reservoir computing with memory provided by width | Ryo Sakai et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06309v1) |
+| Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering | Mariona Jaramillo-Civill et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04249v1) |
+| Design of PI speed controller of motor drive with hardware and software implementation constraints | Eleonora Brasili et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40671v1) |
+| Learning to Learn Experiential Knowledge | Tong Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06319v1) |
+| A Shared Control Architecture for In-Space Satellite Servicing | Maximilian Mühlbauer et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05862v1) |
+| QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains | Quancheng Qian et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04860v1) |
+| Sphere Encoders for One-Step Text-to-Image Generation | Ruchit Rawal et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06311v1) |
+| PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks | Shourya Bose et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04273v1) |
+| Introspective Features for Failure Prediction in Vision-Language-Action Models | Ziyao Shangguan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06308v1) |
 | Heracles: An AI-Enabled Hybrid Cyber Range for OT Security | Francesco Altiero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01987v1) |
-| Graph-Aware Token Coarsening for Efficient Transformer-Based Wireless Foundation Models | Omar Erak et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00256v1) |
-| GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval | Mehrnaz Asadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06225v1) |
-| An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks | Nguyen Thi My Binh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03245v1) |
-| SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations | Wei Alexander Xin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00963v1) |
-| Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs | Mohit Singh Chauhan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06243v1) |
-| Energy-Aware Intrusion Detection Granularity for IoT Gateways | Huixue Han et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.02529v1) |
-| Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes | Tianle Hu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.35363v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 06 December 2026, 00:33 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 06 December 2026, 02:01 WIB</sub>

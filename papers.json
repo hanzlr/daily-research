@@ -1,62 +1,62 @@
 [
   {
-    "title": "RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games",
-    "author": "Nick-Marios T. Kokolakis et al.",
+    "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+    "author": "Ryo Sakai et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.38428v1"
+    "url": "http://arxiv.org/abs/2612.06309v1"
   },
   {
-    "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
-    "author": "Aditya Dutt et al.",
+    "title": "Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering",
+    "author": "Mariona Jaramillo-Civill et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.06289v1"
+    "url": "http://arxiv.org/abs/2612.04249v1"
+  },
+  {
+    "title": "Design of PI speed controller of motor drive with hardware and software implementation constraints",
+    "author": "Eleonora Brasili et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.40671v1"
+  },
+  {
+    "title": "Learning to Learn Experiential Knowledge",
+    "author": "Tong Chen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.06319v1"
+  },
+  {
+    "title": "A Shared Control Architecture for In-Space Satellite Servicing",
+    "author": "Maximilian Mühlbauer et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.05862v1"
+  },
+  {
+    "title": "QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains",
+    "author": "Quancheng Qian et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.04860v1"
+  },
+  {
+    "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+    "author": "Ruchit Rawal et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.06311v1"
+  },
+  {
+    "title": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks",
+    "author": "Shourya Bose et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.04273v1"
+  },
+  {
+    "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+    "author": "Ziyao Shangguan et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.06308v1"
   },
   {
     "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
     "author": "Francesco Altiero et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2612.01987v1"
-  },
-  {
-    "title": "Graph-Aware Token Coarsening for Efficient Transformer-Based Wireless Foundation Models",
-    "author": "Omar Erak et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.00256v1"
-  },
-  {
-    "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
-    "author": "Mehrnaz Asadi et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.06225v1"
-  },
-  {
-    "title": "An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks",
-    "author": "Nguyen Thi My Binh et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.03245v1"
-  },
-  {
-    "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
-    "author": "Wei Alexander Xin et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.00963v1"
-  },
-  {
-    "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
-    "author": "Mohit Singh Chauhan et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.06243v1"
-  },
-  {
-    "title": "Energy-Aware Intrusion Detection Granularity for IoT Gateways",
-    "author": "Huixue Han et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.02529v1"
-  },
-  {
-    "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
-    "author": "Tianle Hu et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.35363v1"
   }
 ]
