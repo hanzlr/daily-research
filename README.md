@@ -18,10 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games | Nick-Marios T. Kokolakis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38428v1) |
-| Heracles: An AI-Enabled Hybrid Cyber Range for OT Security | Francesco Altiero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01987v1) |
-| Design of PI speed controller of motor drive with hardware and software implementation constraints | Eleonora Brasili et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40671v1) |
-| Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise | Karl Handwerker et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37634v1) |
+| Graph-Aware Token Coarsening for Efficient Transformer-Based Wireless Foundation Models | Omar Erak et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00256v1) |
+| Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT | Yuli Liu | 2026 | [📄 Read](http://arxiv.org/abs/2611.39935v1) |
+| Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes | Tianle Hu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.35363v1) |
+| An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks | Nguyen Thi My Binh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03245v1) |
+| Energy-Aware Intrusion Detection Granularity for IoT Gateways | Huixue Han et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.02529v1) |
+| Collaborative Language Models for Semantic IoT Data Processing: Validation through Zero-Shot Human Activity Recognition | Mohsen Shirali et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.33411v1) |
+| Coordinated and Uncoordinated Channel Tracking for High-Rate IoT in Distributed Massive MIMO With Low-Resolution ADCs | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2610.37508v1) |
+| Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03625v1) |
+| SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations | Wei Alexander Xin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00963v1) |
+| Learning to Learn Experiential Knowledge | Tong Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06319v1) |
 
 ---
 
@@ -34,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 06 December 2026, 12:30 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 06 December 2026, 15:33 WIB</sub>
