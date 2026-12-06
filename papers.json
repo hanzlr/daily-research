@@ -1,62 +1,62 @@
 [
   {
-    "title": "Graph-Aware Token Coarsening for Efficient Transformer-Based Wireless Foundation Models",
-    "author": "Omar Erak et al.",
+    "title": "GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction",
+    "author": "Daniele Molino et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.00256v1"
+    "url": "http://arxiv.org/abs/2612.05724v1"
   },
   {
-    "title": "Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT",
-    "author": "Yuli Liu",
+    "title": "Efficient Online Robotic Reinforcement Learning with Explicit Manifold Alignment",
+    "author": "Wenkai Guo et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.39935v1"
+    "url": "http://arxiv.org/abs/2612.05844v1"
   },
   {
-    "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
-    "author": "Tianle Hu et al.",
+    "title": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks",
+    "author": "Shourya Bose et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.35363v1"
+    "url": "http://arxiv.org/abs/2612.04273v1"
   },
   {
-    "title": "An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks",
-    "author": "Nguyen Thi My Binh et al.",
+    "title": "UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning",
+    "author": "Yuan Fang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.03245v1"
+    "url": "http://arxiv.org/abs/2612.05265v1"
   },
   {
-    "title": "Energy-Aware Intrusion Detection Granularity for IoT Gateways",
-    "author": "Huixue Han et al.",
+    "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+    "author": "Jinbin Bai et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.02529v1"
+    "url": "http://arxiv.org/abs/2612.06298v1"
   },
   {
-    "title": "Collaborative Language Models for Semantic IoT Data Processing: Validation through Zero-Shot Human Activity Recognition",
-    "author": "Mohsen Shirali et al.",
+    "title": "A Measure of Cross-Modal Deviation: Quantifying Adherence to Cross-Modal Patterns in the Comparison of Multimodal Datasets",
+    "author": "Mads Benjamin Nielsen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.33411v1"
+    "url": "http://arxiv.org/abs/2612.05705v1"
   },
   {
-    "title": "Coordinated and Uncoordinated Channel Tracking for High-Rate IoT in Distributed Massive MIMO With Low-Resolution ADCs",
-    "author": "Hediyeh Soltanizadeh et al.",
+    "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+    "author": "Mehrnaz Asadi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2610.37508v1"
+    "url": "http://arxiv.org/abs/2612.06225v1"
   },
   {
-    "title": "Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems",
-    "author": "Hediyeh Soltanizadeh et al.",
+    "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
+    "author": "Gangyang Li et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.03625v1"
+    "url": "http://arxiv.org/abs/2612.05666v1"
   },
   {
-    "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
-    "author": "Wei Alexander Xin et al.",
+    "title": "A Shared Control Architecture for In-Space Satellite Servicing",
+    "author": "Maximilian Mühlbauer et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.00963v1"
+    "url": "http://arxiv.org/abs/2612.05862v1"
   },
   {
-    "title": "Learning to Learn Experiential Knowledge",
-    "author": "Tong Chen et al.",
+    "title": "QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains",
+    "author": "Quancheng Qian et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.06319v1"
+    "url": "http://arxiv.org/abs/2612.04860v1"
   }
 ]

@@ -1,0 +1,62 @@
+[
+  {
+    "title": "GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction",
+    "author": "Daniele Molino et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.05724v1"
+  },
+  {
+    "title": "Efficient Online Robotic Reinforcement Learning with Explicit Manifold Alignment",
+    "author": "Wenkai Guo et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.05844v1"
+  },
+  {
+    "title": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks",
+    "author": "Shourya Bose et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.04273v1"
+  },
+  {
+    "title": "UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning",
+    "author": "Yuan Fang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.05265v1"
+  },
+  {
+    "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+    "author": "Jinbin Bai et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.06298v1"
+  },
+  {
+    "title": "A Measure of Cross-Modal Deviation: Quantifying Adherence to Cross-Modal Patterns in the Comparison of Multimodal Datasets",
+    "author": "Mads Benjamin Nielsen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.05705v1"
+  },
+  {
+    "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+    "author": "Mehrnaz Asadi et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.06225v1"
+  },
+  {
+    "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
+    "author": "Gangyang Li et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.05666v1"
+  },
+  {
+    "title": "A Shared Control Architecture for In-Space Satellite Servicing",
+    "author": "Maximilian Mühlbauer et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.05862v1"
+  },
+  {
+    "title": "QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains",
+    "author": "Quancheng Qian et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.04860v1"
+  }
+]
