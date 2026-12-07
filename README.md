@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games | Nick-Marios T. Kokolakis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38428v1) |
-| Heracles: An AI-Enabled Hybrid Cyber Range for OT Security | Francesco Altiero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01987v1) |
-| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
-| Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios | Jungwon Choi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07894v1) |
-| Lattice $φ^4$ theory from neural networks | Vishnu Jejjala et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07855v1) |
+| TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining | Junhao Gong et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07347v1) |
+| Energy-Aware Intrusion Detection Granularity for IoT Gateways | Huixue Han et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.02529v1) |
+| EIDORA: The Embedding Space Explorer for Collection Data | Tillmann Ohm | 2026 | [📄 Read](http://arxiv.org/abs/2612.07877v1) |
 | CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving | Jianxun Cui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07204v1) |
-| Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements | Duong The Do et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07891v1) |
-| HaarSAE: A Concept Is a Neighbourhood, Not an Atom | Andrzej Bedychaj et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07792v1) |
-| $μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation | Devesh Nath et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34597v1) |
-| Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
+| Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction | Luis Marchante Arjona et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07719v1) |
+| SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations | Wei Alexander Xin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00963v1) |
+| Manifold-Weighted Neural Networks | Junyu Ren et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07950v1) |
+| Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios | Jungwon Choi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07894v1) |
+| Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions | Albert Dorador et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07865v1) |
+| Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains | Leandro Di Bella et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07930v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 08 December 2026, 03:28 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 08 December 2026, 05:11 WIB</sub>

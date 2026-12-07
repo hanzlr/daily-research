@@ -1,33 +1,21 @@
 [
   {
-    "title": "RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games",
-    "author": "Nick-Marios T. Kokolakis et al.",
+    "title": "TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining",
+    "author": "Junhao Gong et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.38428v1"
+    "url": "http://arxiv.org/abs/2612.07347v1"
   },
   {
-    "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
-    "author": "Francesco Altiero et al.",
+    "title": "Energy-Aware Intrusion Detection Granularity for IoT Gateways",
+    "author": "Huixue Han et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.01987v1"
+    "url": "http://arxiv.org/abs/2612.02529v1"
   },
   {
-    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
-    "author": "Aria Dadnavi et al.",
+    "title": "EIDORA: The Embedding Space Explorer for Collection Data",
+    "author": "Tillmann Ohm",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.22852v1"
-  },
-  {
-    "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
-    "author": "Jungwon Choi et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07894v1"
-  },
-  {
-    "title": "Lattice $φ^4$ theory from neural networks",
-    "author": "Vishnu Jejjala et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07855v1"
+    "url": "http://arxiv.org/abs/2612.07877v1"
   },
   {
     "title": "CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving",
@@ -36,27 +24,39 @@
     "url": "http://arxiv.org/abs/2612.07204v1"
   },
   {
-    "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
-    "author": "Duong The Do et al.",
+    "title": "Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction",
+    "author": "Luis Marchante Arjona et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07891v1"
+    "url": "http://arxiv.org/abs/2612.07719v1"
   },
   {
-    "title": "HaarSAE: A Concept Is a Neighbourhood, Not an Atom",
-    "author": "Andrzej Bedychaj et al.",
+    "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+    "author": "Wei Alexander Xin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07792v1"
+    "url": "http://arxiv.org/abs/2612.00963v1"
   },
   {
-    "title": "$μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation",
-    "author": "Devesh Nath et al.",
+    "title": "Manifold-Weighted Neural Networks",
+    "author": "Junyu Ren et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.34597v1"
+    "url": "http://arxiv.org/abs/2612.07950v1"
   },
   {
-    "title": "Standalone Hybrid Magnonic Module with Diode-Based Readout",
-    "author": "Maximilian Hofschen et al.",
+    "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+    "author": "Jungwon Choi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.01453v1"
+    "url": "http://arxiv.org/abs/2612.07894v1"
+  },
+  {
+    "title": "Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions",
+    "author": "Albert Dorador et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.07865v1"
+  },
+  {
+    "title": "Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains",
+    "author": "Leandro Di Bella et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.07930v1"
   }
 ]
