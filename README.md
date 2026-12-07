@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Monday, 07 December 2026
+## 🗓️ Tuesday, 08 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction | Daniele Molino et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05724v1) |
-| Efficient Online Robotic Reinforcement Learning with Explicit Manifold Alignment | Wenkai Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05844v1) |
-| PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks | Shourya Bose et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04273v1) |
-| UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning | Yuan Fang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05265v1) |
-| DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator | Jinbin Bai et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06298v1) |
-| A Measure of Cross-Modal Deviation: Quantifying Adherence to Cross-Modal Patterns in the Comparison of Multimodal Datasets | Mads Benjamin Nielsen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05705v1) |
-| GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval | Mehrnaz Asadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.06225v1) |
-| Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors | Gangyang Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05666v1) |
-| A Shared Control Architecture for In-Space Satellite Servicing | Maximilian Mühlbauer et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.05862v1) |
-| QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains | Quancheng Qian et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.04860v1) |
+| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
+| Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios | Jungwon Choi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07894v1) |
+| Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
+| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
+| Neuro-Symbolic Out-of-Distribution Detection via Scene Graph Reasoning | Konstantin Kirchheim et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07247v1) |
+| Enforcing Ellipsoidal Constraints in Neural Networks with a Polynomial Safety Layer | Rolf Findeisen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.19366v1) |
+| Design and Experimental Evaluation of a Low-Cost Immersion Cooling System | Pramukto Mandal et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.17361v1) |
+| Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
+| Evolutionary In-Context Learning for Classification with Large Language Models | María Peñasco et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07400v1) |
+| Manifold-Weighted Neural Networks | Junyu Ren et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07950v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 07 December 2026, 00:30 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 08 December 2026, 01:29 WIB</sub>
