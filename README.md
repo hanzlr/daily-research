@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| GUAVA: GUiding Adaptation to Virtually Any Modality | Michelle Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10961v1) |
-| AnyContrast: Representing Anything with General-Purpose Contrastive Supervision | Xuanming Cui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11604v1) |
-| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
-| SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics | Olivier Gandouet et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11667v1) |
-| Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments | Motaz Saad et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07299v1) |
-| Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT | Yuli Liu | 2026 | [📄 Read](http://arxiv.org/abs/2611.39935v1) |
-| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
-| From Exploits to Guidelines: What LLMs Can and Cannot Automate in IoT Threat Intelligence | Philipp Normann et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07019v1) |
-| Emergent-Signal Detection and Novel-Candidate Generation for Pharmacovigilance | Mehdi Sadeqi | 2026 | [📄 Read](http://arxiv.org/abs/2612.11576v1) |
-| LLM agents refine a single-site water model | Alexander Zhao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11592v1) |
+| Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
+| EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders | Ananta R. Bhattarai et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11716v1) |
+| How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies | Shantanu Jaiswal et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11710v1) |
+| The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception | Aditya Bhatt et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11084v1) |
+| STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory | Guangdao Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11683v1) |
+| WeaveFuse: Coordinate-Level Knowledge Fusion with Dual-Signal Knowledge-Integrity Screening for One-Shot Federated Learning | Bowen Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10896v1) |
+| Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own | Liang Yue et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11691v1) |
+| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
+| BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack | Md Nabi Newaz Khan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11681v1) |
+| SURA: A Modular and Reconfigurable Architecture for Heterogeneous Surface and Underwater Robotic Systems | Salvador Lopez-Barajas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11216v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 09 December 2026, 02:16 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 09 December 2026, 03:58 WIB</sub>
