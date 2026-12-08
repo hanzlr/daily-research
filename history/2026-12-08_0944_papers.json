@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
+    "author": "Francesco Altiero et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.01987v1"
+  },
+  {
+    "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+    "author": "Wei Alexander Xin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.00963v1"
+  },
+  {
+    "title": "Standalone Hybrid Magnonic Module with Diode-Based Readout",
+    "author": "Maximilian Hofschen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.01453v1"
+  },
+  {
+    "title": "Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments",
+    "author": "Motaz Saad et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.07299v1"
+  },
+  {
+    "title": "Design of PI speed controller of motor drive with hardware and software implementation constraints",
+    "author": "Eleonora Brasili et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.40671v1"
+  },
+  {
+    "title": "Energy-Aware Intrusion Detection Granularity for IoT Gateways",
+    "author": "Huixue Han et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.02529v1"
+  },
+  {
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.08262v1"
+  },
+  {
+    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
+    "author": "Aria Dadnavi et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.22852v1"
+  },
+  {
+    "title": "AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables",
+    "author": "Halil Dursunoglu",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.06755v1"
+  },
+  {
+    "title": "$μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation",
+    "author": "Devesh Nath et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.34597v1"
+  }
+]

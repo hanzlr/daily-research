@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| A Solution to Room-by-Room Coverage for Autonomous Cleaning Robots | Alexander Kleiner et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07109v1) |
-| Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios | Jungwon Choi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07894v1) |
-| Sparse Autoencoder Features Causally Influence Active-Site Token Predictions | Amartya Hatua et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07896v1) |
-| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
-| Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements | Duong The Do et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07891v1) |
-| Manifold-Weighted Neural Networks | Junyu Ren et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07950v1) |
-| Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions | Albert Dorador et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07865v1) |
-| Lattice $φ^4$ theory from neural networks | Vishnu Jejjala et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07855v1) |
-| One Reeds--Shepp Primitive at a Time: Learning Long-Horizon Closed-Loop Planning | Ibrahim Ibrahim et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07732v1) |
-| HaarSAE: A Concept Is a Neighbourhood, Not an Atom | Andrzej Bedychaj et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07792v1) |
+| Heracles: An AI-Enabled Hybrid Cyber Range for OT Security | Francesco Altiero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01987v1) |
+| SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations | Wei Alexander Xin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00963v1) |
+| Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
+| Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments | Motaz Saad et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07299v1) |
+| Design of PI speed controller of motor drive with hardware and software implementation constraints | Eleonora Brasili et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40671v1) |
+| Energy-Aware Intrusion Detection Granularity for IoT Gateways | Huixue Han et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.02529v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
+| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
+| AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables | Halil Dursunoglu | 2026 | [📄 Read](http://arxiv.org/abs/2612.06755v1) |
+| $μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation | Devesh Nath et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34597v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 08 December 2026, 07:14 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 08 December 2026, 09:44 WIB</sub>

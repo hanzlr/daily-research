@@ -1,62 +1,62 @@
 [
   {
-    "title": "A Solution to Room-by-Room Coverage for Autonomous Cleaning Robots",
-    "author": "Alexander Kleiner et al.",
+    "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
+    "author": "Francesco Altiero et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07109v1"
+    "url": "http://arxiv.org/abs/2612.01987v1"
   },
   {
-    "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
-    "author": "Jungwon Choi et al.",
+    "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+    "author": "Wei Alexander Xin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07894v1"
+    "url": "http://arxiv.org/abs/2612.00963v1"
   },
   {
-    "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
-    "author": "Amartya Hatua et al.",
+    "title": "Standalone Hybrid Magnonic Module with Diode-Based Readout",
+    "author": "Maximilian Hofschen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07896v1"
+    "url": "http://arxiv.org/abs/2612.01453v1"
   },
   {
-    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
-    "author": "Saad Kabir Uddin et al.",
+    "title": "Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments",
+    "author": "Motaz Saad et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.00413v1"
+    "url": "http://arxiv.org/abs/2612.07299v1"
   },
   {
-    "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
-    "author": "Duong The Do et al.",
+    "title": "Design of PI speed controller of motor drive with hardware and software implementation constraints",
+    "author": "Eleonora Brasili et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07891v1"
+    "url": "http://arxiv.org/abs/2611.40671v1"
   },
   {
-    "title": "Manifold-Weighted Neural Networks",
-    "author": "Junyu Ren et al.",
+    "title": "Energy-Aware Intrusion Detection Granularity for IoT Gateways",
+    "author": "Huixue Han et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07950v1"
+    "url": "http://arxiv.org/abs/2612.02529v1"
   },
   {
-    "title": "Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions",
-    "author": "Albert Dorador et al.",
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07865v1"
+    "url": "http://arxiv.org/abs/2612.08262v1"
   },
   {
-    "title": "Lattice $φ^4$ theory from neural networks",
-    "author": "Vishnu Jejjala et al.",
+    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
+    "author": "Aria Dadnavi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07855v1"
+    "url": "http://arxiv.org/abs/2611.22852v1"
   },
   {
-    "title": "One Reeds--Shepp Primitive at a Time: Learning Long-Horizon Closed-Loop Planning",
-    "author": "Ibrahim Ibrahim et al.",
+    "title": "AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables",
+    "author": "Halil Dursunoglu",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07732v1"
+    "url": "http://arxiv.org/abs/2612.06755v1"
   },
   {
-    "title": "HaarSAE: A Concept Is a Neighbourhood, Not an Atom",
-    "author": "Andrzej Bedychaj et al.",
+    "title": "$μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation",
+    "author": "Devesh Nath et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07792v1"
+    "url": "http://arxiv.org/abs/2611.34597v1"
   }
 ]
