@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Interpretable Multimodal Data Fusion via Optimal Transport Alignment and Feature Graph Embedding | Tiantian Yang | 2026 | [📄 Read](http://arxiv.org/abs/2612.11624v1) |
-| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
+| GUAVA: GUiding Adaptation to Virtually Any Modality | Michelle Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10961v1) |
 | AnyContrast: Representing Anything with General-Purpose Contrastive Supervision | Xuanming Cui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11604v1) |
-| LLM agents refine a single-site water model | Alexander Zhao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11592v1) |
-| Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03625v1) |
-| Emergent-Signal Detection and Novel-Candidate Generation for Pharmacovigilance | Mehdi Sadeqi | 2026 | [📄 Read](http://arxiv.org/abs/2612.11576v1) |
+| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
 | SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics | Olivier Gandouet et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11667v1) |
-| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
-| BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack | Md Nabi Newaz Khan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11681v1) |
-| Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
+| Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments | Motaz Saad et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07299v1) |
+| Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT | Yuli Liu | 2026 | [📄 Read](http://arxiv.org/abs/2611.39935v1) |
+| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
+| From Exploits to Guidelines: What LLMs Can and Cannot Automate in IoT Threat Intelligence | Philipp Normann et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07019v1) |
+| Emergent-Signal Detection and Novel-Candidate Generation for Pharmacovigilance | Mehdi Sadeqi | 2026 | [📄 Read](http://arxiv.org/abs/2612.11576v1) |
+| LLM agents refine a single-site water model | Alexander Zhao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11592v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 09 December 2026, 00:40 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 09 December 2026, 02:16 WIB</sub>
