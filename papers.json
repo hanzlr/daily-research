@@ -1,45 +1,9 @@
 [
   {
-    "title": "TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining",
-    "author": "Junhao Gong et al.",
+    "title": "A Solution to Room-by-Room Coverage for Autonomous Cleaning Robots",
+    "author": "Alexander Kleiner et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07347v1"
-  },
-  {
-    "title": "Energy-Aware Intrusion Detection Granularity for IoT Gateways",
-    "author": "Huixue Han et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.02529v1"
-  },
-  {
-    "title": "EIDORA: The Embedding Space Explorer for Collection Data",
-    "author": "Tillmann Ohm",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07877v1"
-  },
-  {
-    "title": "CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving",
-    "author": "Jianxun Cui et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07204v1"
-  },
-  {
-    "title": "Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction",
-    "author": "Luis Marchante Arjona et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07719v1"
-  },
-  {
-    "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
-    "author": "Wei Alexander Xin et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.00963v1"
-  },
-  {
-    "title": "Manifold-Weighted Neural Networks",
-    "author": "Junyu Ren et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07950v1"
+    "url": "http://arxiv.org/abs/2612.07109v1"
   },
   {
     "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
@@ -48,15 +12,51 @@
     "url": "http://arxiv.org/abs/2612.07894v1"
   },
   {
+    "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+    "author": "Amartya Hatua et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.07896v1"
+  },
+  {
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.00413v1"
+  },
+  {
+    "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+    "author": "Duong The Do et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.07891v1"
+  },
+  {
+    "title": "Manifold-Weighted Neural Networks",
+    "author": "Junyu Ren et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.07950v1"
+  },
+  {
     "title": "Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions",
     "author": "Albert Dorador et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2612.07865v1"
   },
   {
-    "title": "Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains",
-    "author": "Leandro Di Bella et al.",
+    "title": "Lattice $φ^4$ theory from neural networks",
+    "author": "Vishnu Jejjala et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07930v1"
+    "url": "http://arxiv.org/abs/2612.07855v1"
+  },
+  {
+    "title": "One Reeds--Shepp Primitive at a Time: Learning Long-Horizon Closed-Loop Planning",
+    "author": "Ibrahim Ibrahim et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.07732v1"
+  },
+  {
+    "title": "HaarSAE: A Concept Is a Neighbourhood, Not an Atom",
+    "author": "Andrzej Bedychaj et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.07792v1"
   }
 ]

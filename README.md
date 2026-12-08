@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining | Junhao Gong et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07347v1) |
-| Energy-Aware Intrusion Detection Granularity for IoT Gateways | Huixue Han et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.02529v1) |
-| EIDORA: The Embedding Space Explorer for Collection Data | Tillmann Ohm | 2026 | [📄 Read](http://arxiv.org/abs/2612.07877v1) |
-| CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving | Jianxun Cui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07204v1) |
-| Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction | Luis Marchante Arjona et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07719v1) |
-| SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations | Wei Alexander Xin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00963v1) |
-| Manifold-Weighted Neural Networks | Junyu Ren et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07950v1) |
+| A Solution to Room-by-Room Coverage for Autonomous Cleaning Robots | Alexander Kleiner et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07109v1) |
 | Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios | Jungwon Choi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07894v1) |
+| Sparse Autoencoder Features Causally Influence Active-Site Token Predictions | Amartya Hatua et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07896v1) |
+| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
+| Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements | Duong The Do et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07891v1) |
+| Manifold-Weighted Neural Networks | Junyu Ren et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07950v1) |
 | Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions | Albert Dorador et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07865v1) |
-| Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains | Leandro Di Bella et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07930v1) |
+| Lattice $φ^4$ theory from neural networks | Vishnu Jejjala et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07855v1) |
+| One Reeds--Shepp Primitive at a Time: Learning Long-Horizon Closed-Loop Planning | Ibrahim Ibrahim et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07732v1) |
+| HaarSAE: A Concept Is a Neighbourhood, Not an Atom | Andrzej Bedychaj et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07792v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 08 December 2026, 05:11 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 08 December 2026, 07:14 WIB</sub>
