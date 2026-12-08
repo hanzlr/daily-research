@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Tuesday, 08 December 2026
+## 🗓️ Wednesday, 09 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Heracles: An AI-Enabled Hybrid Cyber Range for OT Security | Francesco Altiero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01987v1) |
-| SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations | Wei Alexander Xin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00963v1) |
-| Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
-| Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments | Motaz Saad et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07299v1) |
-| Design of PI speed controller of motor drive with hardware and software implementation constraints | Eleonora Brasili et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40671v1) |
-| Energy-Aware Intrusion Detection Granularity for IoT Gateways | Huixue Han et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.02529v1) |
-| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
+| Interpretable Multimodal Data Fusion via Optimal Transport Alignment and Feature Graph Embedding | Tiantian Yang | 2026 | [📄 Read](http://arxiv.org/abs/2612.11624v1) |
+| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
+| AnyContrast: Representing Anything with General-Purpose Contrastive Supervision | Xuanming Cui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11604v1) |
+| LLM agents refine a single-site water model | Alexander Zhao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11592v1) |
+| Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03625v1) |
+| Emergent-Signal Detection and Novel-Candidate Generation for Pharmacovigilance | Mehdi Sadeqi | 2026 | [📄 Read](http://arxiv.org/abs/2612.11576v1) |
+| SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics | Olivier Gandouet et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11667v1) |
 | Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
-| AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables | Halil Dursunoglu | 2026 | [📄 Read](http://arxiv.org/abs/2612.06755v1) |
-| $μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation | Devesh Nath et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34597v1) |
+| BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack | Md Nabi Newaz Khan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11681v1) |
+| Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 08 December 2026, 09:44 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 09 December 2026, 00:40 WIB</sub>
