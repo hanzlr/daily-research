@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Wednesday, 09 December 2026
+## 🗓️ Thursday, 10 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
-| EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders | Ananta R. Bhattarai et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11716v1) |
-| How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies | Shantanu Jaiswal et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11710v1) |
-| The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception | Aditya Bhatt et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11084v1) |
-| STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory | Guangdao Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11683v1) |
-| WeaveFuse: Coordinate-Level Knowledge Fusion with Dual-Signal Knowledge-Integrity Screening for One-Shot Federated Learning | Bowen Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10896v1) |
-| Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own | Liang Yue et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11691v1) |
+| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
+| A Temporal Geometric-Information Coordination Framework for Smile Authenticity Recognition: Toward Socially Aware Robotics | Seyed Ali Eshtehardian et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13598v1) |
+| Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT | Yuli Liu | 2026 | [📄 Read](http://arxiv.org/abs/2611.39935v1) |
+| Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts | Cumhur Erkut et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13629v1) |
+| Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
+| When Negative Triples Aren't Completely False: A Schema Injection Approach for Link Prediction | Nicolas Robert et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13369v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
+| HAT-GPT-S: A Structurally-Aware Foundation Model for Hierarchical Transaction Sequences | Jacek Haneczok et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13142v1) |
+| Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation | Praveenbalaji Rajendran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13337v1) |
 | Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
-| BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack | Md Nabi Newaz Khan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11681v1) |
-| SURA: A Modular and Reconfigurable Architecture for Heterogeneous Surface and Underwater Robotic Systems | Salvador Lopez-Barajas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.11216v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 09 December 2026, 03:58 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 10 December 2026, 01:33 WIB</sub>
