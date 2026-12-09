@@ -1,62 +1,62 @@
 [
   {
-    "title": "Design of PI speed controller of motor drive with hardware and software implementation constraints",
-    "author": "Eleonora Brasili et al.",
+    "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
+    "author": "ZhenDong Zhang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.40671v1"
+    "url": "http://arxiv.org/abs/2612.12902v1"
   },
   {
-    "title": "Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise",
-    "author": "Karl Handwerker et al.",
+    "title": "From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks",
+    "author": "Xingshuo Wen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37634v1"
+    "url": "http://arxiv.org/abs/2612.13175v1"
   },
   {
-    "title": "IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization",
-    "author": "Masoud Hayeri Khyavi",
+    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
+    "author": "Aria Dadnavi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.09055v1"
+    "url": "http://arxiv.org/abs/2611.22852v1"
   },
   {
-    "title": "EnRoute3D: Active 3D Exploration in Occluded Spaces with Mobile Manipulators",
-    "author": "Jiamei Ren et al.",
+    "title": "Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT",
+    "author": "Yuli Liu",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13083v1"
+    "url": "http://arxiv.org/abs/2611.39935v1"
   },
   {
-    "title": "RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games",
-    "author": "Nick-Marios T. Kokolakis et al.",
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.38428v1"
+    "url": "http://arxiv.org/abs/2612.00413v1"
   },
   {
-    "title": "Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing",
-    "author": "Fengchong Yao et al.",
+    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
+    "author": "Chunyi Ma et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.12684v1"
+    "url": "http://arxiv.org/abs/2612.10973v1"
   },
   {
-    "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
-    "author": "Yong Sheng Koay et al.",
+    "title": "Standalone Hybrid Magnonic Module with Diode-Based Readout",
+    "author": "Maximilian Hofschen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13657v1"
+    "url": "http://arxiv.org/abs/2612.01453v1"
   },
   {
-    "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
-    "author": "Mina Mikhael",
+    "title": "Benchmarking of QUBO Solvers Across Heterogeneous Computing Substrates: Event-based, Classical, and Quantum",
+    "author": "Krishna Kant Singh et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13667v1"
+    "url": "http://arxiv.org/abs/2612.13573v1"
   },
   {
-    "title": "Why Does Deep Learning Generalize? Coherent Fitting",
-    "author": "Takuo Hamaguchi",
+    "title": "$μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation",
+    "author": "Devesh Nath et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13660v1"
+    "url": "http://arxiv.org/abs/2611.34597v1"
   },
   {
-    "title": "Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments",
-    "author": "Motaz Saad et al.",
+    "title": "Proven Approximation Guarantees for the MOEA/D Multi-Objective Optimizer",
+    "author": "Jialin Tu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.07299v1"
+    "url": "http://arxiv.org/abs/2612.13169v1"
   }
 ]

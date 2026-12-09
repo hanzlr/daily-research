@@ -1,0 +1,62 @@
+[
+  {
+    "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
+    "author": "ZhenDong Zhang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.12902v1"
+  },
+  {
+    "title": "From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks",
+    "author": "Xingshuo Wen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.13175v1"
+  },
+  {
+    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
+    "author": "Aria Dadnavi et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.22852v1"
+  },
+  {
+    "title": "Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT",
+    "author": "Yuli Liu",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.39935v1"
+  },
+  {
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.00413v1"
+  },
+  {
+    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
+    "author": "Chunyi Ma et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.10973v1"
+  },
+  {
+    "title": "Standalone Hybrid Magnonic Module with Diode-Based Readout",
+    "author": "Maximilian Hofschen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.01453v1"
+  },
+  {
+    "title": "Benchmarking of QUBO Solvers Across Heterogeneous Computing Substrates: Event-based, Classical, and Quantum",
+    "author": "Krishna Kant Singh et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.13573v1"
+  },
+  {
+    "title": "$μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation",
+    "author": "Devesh Nath et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.34597v1"
+  },
+  {
+    "title": "Proven Approximation Guarantees for the MOEA/D Multi-Objective Optimizer",
+    "author": "Jialin Tu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.13169v1"
+  }
+]

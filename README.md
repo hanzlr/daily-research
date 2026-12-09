@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Design of PI speed controller of motor drive with hardware and software implementation constraints | Eleonora Brasili et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40671v1) |
-| Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise | Karl Handwerker et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37634v1) |
-| IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization | Masoud Hayeri Khyavi | 2026 | [📄 Read](http://arxiv.org/abs/2612.09055v1) |
-| EnRoute3D: Active 3D Exploration in Occluded Spaces with Mobile Manipulators | Jiamei Ren et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13083v1) |
-| RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games | Nick-Marios T. Kokolakis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38428v1) |
-| Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing | Fengchong Yao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12684v1) |
-| Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders | Yong Sheng Koay et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13657v1) |
-| Are Correct Causal Answers Decodable Even When Model Behavior Is Weak? | Mina Mikhael | 2026 | [📄 Read](http://arxiv.org/abs/2612.13667v1) |
-| Why Does Deep Learning Generalize? Coherent Fitting | Takuo Hamaguchi | 2026 | [📄 Read](http://arxiv.org/abs/2612.13660v1) |
-| Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments | Motaz Saad et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.07299v1) |
+| When Solver Progress Outruns Selection in Self-Evolving Agents | ZhenDong Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12902v1) |
+| From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks | Xingshuo Wen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13175v1) |
+| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
+| Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT | Yuli Liu | 2026 | [📄 Read](http://arxiv.org/abs/2611.39935v1) |
+| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
+| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
+| Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
+| Benchmarking of QUBO Solvers Across Heterogeneous Computing Substrates: Event-based, Classical, and Quantum | Krishna Kant Singh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13573v1) |
+| $μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation | Devesh Nath et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34597v1) |
+| Proven Approximation Guarantees for the MOEA/D Multi-Objective Optimizer | Jialin Tu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13169v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 10 December 2026, 04:59 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 10 December 2026, 06:44 WIB</sub>
