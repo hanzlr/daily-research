@@ -1,51 +1,21 @@
 [
   {
-    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
-    "author": "Adrian Büning et al.",
+    "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+    "author": "Laurentiu-Georgian Vasilescu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08951v1"
+    "url": "http://arxiv.org/abs/2612.13673v1"
   },
   {
-    "title": "A Temporal Geometric-Information Coordination Framework for Smile Authenticity Recognition: Toward Socially Aware Robotics",
-    "author": "Seyed Ali Eshtehardian et al.",
+    "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
+    "author": "Francesco Altiero et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13598v1"
+    "url": "http://arxiv.org/abs/2612.01987v1"
   },
   {
-    "title": "Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT",
-    "author": "Yuli Liu",
+    "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+    "author": "Mina Mikhael",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.39935v1"
-  },
-  {
-    "title": "Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts",
-    "author": "Cumhur Erkut et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13629v1"
-  },
-  {
-    "title": "Standalone Hybrid Magnonic Module with Diode-Based Readout",
-    "author": "Maximilian Hofschen et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.01453v1"
-  },
-  {
-    "title": "When Negative Triples Aren't Completely False: A Schema Injection Approach for Link Prediction",
-    "author": "Nicolas Robert et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13369v1"
-  },
-  {
-    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
-    "author": "Ana Clara P. Gonçalves et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08262v1"
-  },
-  {
-    "title": "HAT-GPT-S: A Structurally-Aware Foundation Model for Hierarchical Transaction Sequences",
-    "author": "Jacek Haneczok et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13142v1"
+    "url": "http://arxiv.org/abs/2612.13667v1"
   },
   {
     "title": "Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation",
@@ -54,9 +24,39 @@
     "url": "http://arxiv.org/abs/2612.13337v1"
   },
   {
-    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
-    "author": "Aria Dadnavi et al.",
+    "title": "Agentic AI Red Teaming Framework in the Military Domain",
+    "author": "Clara Maathuis et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.22852v1"
+    "url": "http://arxiv.org/abs/2612.13035v1"
+  },
+  {
+    "title": "Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing",
+    "author": "Fengchong Yao et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.12684v1"
+  },
+  {
+    "title": "Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments",
+    "author": "Motaz Saad et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.07299v1"
+  },
+  {
+    "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+    "author": "Yong Sheng Koay et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.13657v1"
+  },
+  {
+    "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+    "author": "Takuo Hamaguchi",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.13660v1"
+  },
+  {
+    "title": "Q-PACE: Quorum-Controlled Private Aggregate Release for Decentralized IoT Data Processing",
+    "author": "Nicholas Milikich et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.08231v1"
   }
 ]
