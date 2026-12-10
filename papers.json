@@ -1,62 +1,62 @@
 [
   {
-    "title": "Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction",
-    "author": "Kexin Liu et al.",
+    "title": "FAIRER: False-Negative Mining with Representation-based Classifiers and Raw-signal Priors for Multi-sensor Time Series Contrastive Learning",
+    "author": "Mengyu Huang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.14553v1"
+    "url": "http://arxiv.org/abs/2612.15171v1"
   },
   {
-    "title": "Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization",
-    "author": "Mohammed Ayalew Belay et al.",
+    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
+    "author": "Aria Dadnavi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.15391v1"
+    "url": "http://arxiv.org/abs/2611.22852v1"
   },
   {
-    "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
-    "author": "Avinash Goutham Aluguvelly",
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.15395v1"
+    "url": "http://arxiv.org/abs/2612.08262v1"
   },
   {
-    "title": "Wait and Go: Emergent Social Navigation Learned from Unrendered Crowds",
-    "author": "Mattia Racca et al.",
+    "title": "From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision?",
+    "author": "Michael Beigl",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.14572v1"
+    "url": "http://arxiv.org/abs/2612.15331v1"
   },
   {
-    "title": "A Scheme-based Formalism for Explainable Argumentation in Decision Support Systems",
-    "author": "Nadin Kökciyan et al.",
+    "title": "Fairness in Cooperative Coevolution: Ownership, Order, and Share",
+    "author": "Shengchang Li et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.14968v1"
+    "url": "http://arxiv.org/abs/2612.15159v1"
   },
   {
-    "title": "FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT",
-    "author": "Zhixiang Wang et al.",
+    "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+    "author": "Sourish Dey",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.12730v1"
+    "url": "http://arxiv.org/abs/2612.15411v1"
   },
   {
-    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
-    "author": "Adrian Büning et al.",
+    "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+    "author": "Yongjun He et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08951v1"
+    "url": "http://arxiv.org/abs/2612.15467v1"
   },
   {
-    "title": "UniIO: Unified Cross-Platform Inertial Odometry via Self-Supervised Motion Representation Learning",
-    "author": "Yuexin Mu et al.",
+    "title": "GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks",
+    "author": "Pau Ferrer-Cid et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.15125v1"
+    "url": "http://arxiv.org/abs/2612.15355v1"
   },
   {
-    "title": "Reflact: Resilient Decentralized Federated Learning for Embedded Intelligence in Wireless Mesh Networks",
-    "author": "Alexander Gräfe et al.",
+    "title": "Topology-Aware Skein Transformers for Branching Connectivity Inference and Occluded Tree Reconstruction from 3D Point Clouds",
+    "author": "Rytis Maskeliunas et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.10705v1"
+    "url": "http://arxiv.org/abs/2612.14716v1"
   },
   {
-    "title": "AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables",
-    "author": "Halil Dursunoglu",
+    "title": "SHARP: Sparse Hardware for Accurate Recurrent Processing",
+    "author": "Riccardo Revalor et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.06755v1"
+    "url": "http://arxiv.org/abs/2612.15178v1"
   }
 ]

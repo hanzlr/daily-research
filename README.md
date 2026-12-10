@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction | Kexin Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14553v1) |
-| Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization | Mohammed Ayalew Belay et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15391v1) |
-| Coding Agents Can Hide and Restore Facts in Model Weights | Avinash Goutham Aluguvelly | 2026 | [📄 Read](http://arxiv.org/abs/2612.15395v1) |
-| Wait and Go: Emergent Social Navigation Learned from Unrendered Crowds | Mattia Racca et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14572v1) |
-| A Scheme-based Formalism for Explainable Argumentation in Decision Support Systems | Nadin Kökciyan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14968v1) |
-| FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT | Zhixiang Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12730v1) |
-| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
-| UniIO: Unified Cross-Platform Inertial Odometry via Self-Supervised Motion Representation Learning | Yuexin Mu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15125v1) |
-| Reflact: Resilient Decentralized Federated Learning for Embedded Intelligence in Wireless Mesh Networks | Alexander Gräfe et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10705v1) |
-| AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables | Halil Dursunoglu | 2026 | [📄 Read](http://arxiv.org/abs/2612.06755v1) |
+| FAIRER: False-Negative Mining with Representation-based Classifiers and Raw-signal Priors for Multi-sensor Time Series Contrastive Learning | Mengyu Huang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15171v1) |
+| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
+| From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision? | Michael Beigl | 2026 | [📄 Read](http://arxiv.org/abs/2612.15331v1) |
+| Fairness in Cooperative Coevolution: Ownership, Order, and Share | Shengchang Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15159v1) |
+| From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail | Sourish Dey | 2026 | [📄 Read](http://arxiv.org/abs/2612.15411v1) |
+| MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design | Yongjun He et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15467v1) |
+| GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks | Pau Ferrer-Cid et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15355v1) |
+| Topology-Aware Skein Transformers for Branching Connectivity Inference and Occluded Tree Reconstruction from 3D Point Clouds | Rytis Maskeliunas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14716v1) |
+| SHARP: Sparse Hardware for Accurate Recurrent Processing | Riccardo Revalor et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15178v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 11 December 2026, 03:24 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 11 December 2026, 04:58 WIB</sub>
