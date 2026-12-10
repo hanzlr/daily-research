@@ -18,15 +18,15 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| When Solver Progress Outruns Selection in Self-Evolving Agents | ZhenDong Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12902v1) |
-| From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks | Xingshuo Wen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13175v1) |
-| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
-| Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT | Yuli Liu | 2026 | [📄 Read](http://arxiv.org/abs/2611.39935v1) |
-| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
+| A Temporal Geometric-Information Coordination Framework for Smile Authenticity Recognition: Toward Socially Aware Robotics | Seyed Ali Eshtehardian et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13598v1) |
+| Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03625v1) |
 | Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
-| Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
+| Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings | David Tarjan | 2026 | [📄 Read](http://arxiv.org/abs/2612.13575v1) |
+| Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise | Karl Handwerker et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37634v1) |
 | Benchmarking of QUBO Solvers Across Heterogeneous Computing Substrates: Event-based, Classical, and Quantum | Krishna Kant Singh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13573v1) |
-| $μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation | Devesh Nath et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34597v1) |
+| Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue | Laurentiu-Georgian Vasilescu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13673v1) |
+| Design of PI speed controller of motor drive with hardware and software implementation constraints | Eleonora Brasili et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40671v1) |
+| Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts | Cumhur Erkut et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13629v1) |
 | Proven Approximation Guarantees for the MOEA/D Multi-Objective Optimizer | Jialin Tu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13169v1) |
 
 ---
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 10 December 2026, 06:44 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 10 December 2026, 08:13 WIB</sub>
