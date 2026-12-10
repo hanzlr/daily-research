@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Topology-Aware Skein Transformers for Branching Connectivity Inference and Occluded Tree Reconstruction from 3D Point Clouds | Rytis Maskeliunas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14716v1) |
-| From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision? | Michael Beigl | 2026 | [📄 Read](http://arxiv.org/abs/2612.15331v1) |
-| GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks | Pau Ferrer-Cid et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15355v1) |
-| UniIO: Unified Cross-Platform Inertial Odometry via Self-Supervised Motion Representation Learning | Yuexin Mu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15125v1) |
-| SEAL: A Single-Event Architecture for In-Sensor Visual Localization | Ryan Hou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14425v1) |
-| Q-PACE: Quorum-Controlled Private Aggregate Release for Decentralized IoT Data Processing | Nicholas Milikich et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08231v1) |
-| On the science of autonomous research and discovery I | Tianze Jiang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15488v1) |
-| When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity | Hassan N. Noura et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13972v1) |
+| Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction | Kexin Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14553v1) |
+| Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization | Mohammed Ayalew Belay et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15391v1) |
+| Coding Agents Can Hide and Restore Facts in Model Weights | Avinash Goutham Aluguvelly | 2026 | [📄 Read](http://arxiv.org/abs/2612.15395v1) |
 | Wait and Go: Emergent Social Navigation Learned from Unrendered Crowds | Mattia Racca et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14572v1) |
-| IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization | Masoud Hayeri Khyavi | 2026 | [📄 Read](http://arxiv.org/abs/2612.09055v1) |
+| A Scheme-based Formalism for Explainable Argumentation in Decision Support Systems | Nadin Kökciyan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14968v1) |
+| FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT | Zhixiang Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12730v1) |
+| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
+| UniIO: Unified Cross-Platform Inertial Odometry via Self-Supervised Motion Representation Learning | Yuexin Mu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15125v1) |
+| Reflact: Resilient Decentralized Federated Learning for Embedded Intelligence in Wireless Mesh Networks | Alexander Gräfe et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10705v1) |
+| AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables | Halil Dursunoglu | 2026 | [📄 Read](http://arxiv.org/abs/2612.06755v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 11 December 2026, 00:28 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 11 December 2026, 03:24 WIB</sub>
