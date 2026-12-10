@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Thursday, 10 December 2026
+## 🗓️ Friday, 11 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT | Zhixiang Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12730v1) |
-| IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization | Masoud Hayeri Khyavi | 2026 | [📄 Read](http://arxiv.org/abs/2612.09055v1) |
-| HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices | Sewoong Park et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14477v1) |
-| GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding | Jie Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14382v1) |
-| Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing | Fengchong Yao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12684v1) |
-| AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables | Halil Dursunoglu | 2026 | [📄 Read](http://arxiv.org/abs/2612.06755v1) |
-| Reflact: Resilient Decentralized Federated Learning for Embedded Intelligence in Wireless Mesh Networks | Alexander Gräfe et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10705v1) |
-| Residual Thinking Injection: Rethinking Soft Token Signals for LLM Reasoning Enhancement | Xuanbo Su et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14564v1) |
-| QUEST: Quantum-inspired Energy- and AoI-Aware Task Scheduling in Edge-Cloud Continuum | Abolfazl Younesi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14582v1) |
+| Topology-Aware Skein Transformers for Branching Connectivity Inference and Occluded Tree Reconstruction from 3D Point Clouds | Rytis Maskeliunas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14716v1) |
+| From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision? | Michael Beigl | 2026 | [📄 Read](http://arxiv.org/abs/2612.15331v1) |
+| GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks | Pau Ferrer-Cid et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15355v1) |
+| UniIO: Unified Cross-Platform Inertial Odometry via Self-Supervised Motion Representation Learning | Yuexin Mu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15125v1) |
+| SEAL: A Single-Event Architecture for In-Sensor Visual Localization | Ryan Hou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14425v1) |
 | Q-PACE: Quorum-Controlled Private Aggregate Release for Decentralized IoT Data Processing | Nicholas Milikich et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08231v1) |
+| On the science of autonomous research and discovery I | Tianze Jiang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15488v1) |
+| When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity | Hassan N. Noura et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13972v1) |
+| Wait and Go: Emergent Social Navigation Learned from Unrendered Crowds | Mattia Racca et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14572v1) |
+| IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization | Masoud Hayeri Khyavi | 2026 | [📄 Read](http://arxiv.org/abs/2612.09055v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 10 December 2026, 10:52 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 11 December 2026, 00:28 WIB</sub>
