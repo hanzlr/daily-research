@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| A Temporal Geometric-Information Coordination Framework for Smile Authenticity Recognition: Toward Socially Aware Robotics | Seyed Ali Eshtehardian et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13598v1) |
-| Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03625v1) |
-| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
-| Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings | David Tarjan | 2026 | [📄 Read](http://arxiv.org/abs/2612.13575v1) |
-| Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise | Karl Handwerker et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37634v1) |
-| Benchmarking of QUBO Solvers Across Heterogeneous Computing Substrates: Event-based, Classical, and Quantum | Krishna Kant Singh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13573v1) |
-| Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue | Laurentiu-Georgian Vasilescu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13673v1) |
-| Design of PI speed controller of motor drive with hardware and software implementation constraints | Eleonora Brasili et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40671v1) |
-| Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts | Cumhur Erkut et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13629v1) |
-| Proven Approximation Guarantees for the MOEA/D Multi-Objective Optimizer | Jialin Tu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13169v1) |
+| FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT | Zhixiang Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12730v1) |
+| IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization | Masoud Hayeri Khyavi | 2026 | [📄 Read](http://arxiv.org/abs/2612.09055v1) |
+| HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices | Sewoong Park et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14477v1) |
+| GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding | Jie Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14382v1) |
+| Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing | Fengchong Yao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12684v1) |
+| AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables | Halil Dursunoglu | 2026 | [📄 Read](http://arxiv.org/abs/2612.06755v1) |
+| Reflact: Resilient Decentralized Federated Learning for Embedded Intelligence in Wireless Mesh Networks | Alexander Gräfe et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10705v1) |
+| Residual Thinking Injection: Rethinking Soft Token Signals for LLM Reasoning Enhancement | Xuanbo Su et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14564v1) |
+| QUEST: Quantum-inspired Energy- and AoI-Aware Task Scheduling in Edge-Cloud Continuum | Abolfazl Younesi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14582v1) |
+| Q-PACE: Quorum-Controlled Private Aggregate Release for Decentralized IoT Data Processing | Nicholas Milikich et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08231v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 10 December 2026, 08:13 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 10 December 2026, 10:52 WIB</sub>

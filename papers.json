@@ -1,62 +1,62 @@
 [
   {
-    "title": "A Temporal Geometric-Information Coordination Framework for Smile Authenticity Recognition: Toward Socially Aware Robotics",
-    "author": "Seyed Ali Eshtehardian et al.",
+    "title": "FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT",
+    "author": "Zhixiang Wang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13598v1"
+    "url": "http://arxiv.org/abs/2612.12730v1"
   },
   {
-    "title": "Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems",
-    "author": "Hediyeh Soltanizadeh et al.",
+    "title": "IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization",
+    "author": "Masoud Hayeri Khyavi",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.03625v1"
+    "url": "http://arxiv.org/abs/2612.09055v1"
   },
   {
-    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
-    "author": "Chunyi Ma et al.",
+    "title": "HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices",
+    "author": "Sewoong Park et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.10973v1"
+    "url": "http://arxiv.org/abs/2612.14477v1"
   },
   {
-    "title": "Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings",
-    "author": "David Tarjan",
+    "title": "GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding",
+    "author": "Jie Wang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13575v1"
+    "url": "http://arxiv.org/abs/2612.14382v1"
   },
   {
-    "title": "Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise",
-    "author": "Karl Handwerker et al.",
+    "title": "Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing",
+    "author": "Fengchong Yao et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37634v1"
+    "url": "http://arxiv.org/abs/2612.12684v1"
   },
   {
-    "title": "Benchmarking of QUBO Solvers Across Heterogeneous Computing Substrates: Event-based, Classical, and Quantum",
-    "author": "Krishna Kant Singh et al.",
+    "title": "AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables",
+    "author": "Halil Dursunoglu",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13573v1"
+    "url": "http://arxiv.org/abs/2612.06755v1"
   },
   {
-    "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-    "author": "Laurentiu-Georgian Vasilescu et al.",
+    "title": "Reflact: Resilient Decentralized Federated Learning for Embedded Intelligence in Wireless Mesh Networks",
+    "author": "Alexander Gräfe et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13673v1"
+    "url": "http://arxiv.org/abs/2612.10705v1"
   },
   {
-    "title": "Design of PI speed controller of motor drive with hardware and software implementation constraints",
-    "author": "Eleonora Brasili et al.",
+    "title": "Residual Thinking Injection: Rethinking Soft Token Signals for LLM Reasoning Enhancement",
+    "author": "Xuanbo Su et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.40671v1"
+    "url": "http://arxiv.org/abs/2612.14564v1"
   },
   {
-    "title": "Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts",
-    "author": "Cumhur Erkut et al.",
+    "title": "QUEST: Quantum-inspired Energy- and AoI-Aware Task Scheduling in Edge-Cloud Continuum",
+    "author": "Abolfazl Younesi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13629v1"
+    "url": "http://arxiv.org/abs/2612.14582v1"
   },
   {
-    "title": "Proven Approximation Guarantees for the MOEA/D Multi-Objective Optimizer",
-    "author": "Jialin Tu et al.",
+    "title": "Q-PACE: Quorum-Controlled Private Aggregate Release for Decentralized IoT Data Processing",
+    "author": "Nicholas Milikich et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13169v1"
+    "url": "http://arxiv.org/abs/2612.08231v1"
   }
 ]
