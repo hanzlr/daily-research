@@ -1,62 +1,62 @@
 [
   {
-    "title": "FAIRER: False-Negative Mining with Representation-based Classifiers and Raw-signal Priors for Multi-sensor Time Series Contrastive Learning",
-    "author": "Mengyu Huang et al.",
+    "title": "DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large Language Models",
+    "author": "Jinxiong Xu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.15171v1"
+    "url": "http://arxiv.org/abs/2612.15221v1"
   },
   {
-    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
-    "author": "Aria Dadnavi et al.",
+    "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
+    "author": "Francesco Altiero et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.22852v1"
+    "url": "http://arxiv.org/abs/2612.01987v1"
   },
   {
-    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
-    "author": "Ana Clara P. Gonçalves et al.",
+    "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners",
+    "author": "Zirui Li et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08262v1"
+    "url": "http://arxiv.org/abs/2612.14682v1"
   },
   {
-    "title": "From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision?",
-    "author": "Michael Beigl",
+    "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+    "author": "Md Mizanur Rahaman Nayan et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.15331v1"
+    "url": "http://arxiv.org/abs/2612.15449v1"
   },
   {
-    "title": "Fairness in Cooperative Coevolution: Ownership, Order, and Share",
-    "author": "Shengchang Li et al.",
+    "title": "On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation",
+    "author": "Mohamed Seif et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.15159v1"
+    "url": "http://arxiv.org/abs/2612.15405v1"
   },
   {
-    "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
-    "author": "Sourish Dey",
+    "title": "Collision Avoidance Driving Behavior Reference Models (CA-DBRMs): An emerging safety tool for ADS researchers, developers and regulators",
+    "author": "Johan Engström et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.15411v1"
+    "url": "http://arxiv.org/abs/2612.14304v1"
   },
   {
-    "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
-    "author": "Yongjun He et al.",
+    "title": "Asking Only When Necessary: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation",
+    "author": "Yu Zhou et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.15467v1"
+    "url": "http://arxiv.org/abs/2612.14004v1"
   },
   {
-    "title": "GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks",
-    "author": "Pau Ferrer-Cid et al.",
+    "title": "Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise",
+    "author": "Karl Handwerker et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.15355v1"
+    "url": "http://arxiv.org/abs/2611.37634v1"
   },
   {
-    "title": "Topology-Aware Skein Transformers for Branching Connectivity Inference and Occluded Tree Reconstruction from 3D Point Clouds",
-    "author": "Rytis Maskeliunas et al.",
+    "title": "RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games",
+    "author": "Nick-Marios T. Kokolakis et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.14716v1"
+    "url": "http://arxiv.org/abs/2611.38428v1"
   },
   {
-    "title": "SHARP: Sparse Hardware for Accurate Recurrent Processing",
-    "author": "Riccardo Revalor et al.",
+    "title": "Design of PI speed controller of motor drive with hardware and software implementation constraints",
+    "author": "Eleonora Brasili et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.15178v1"
+    "url": "http://arxiv.org/abs/2611.40671v1"
   }
 ]
