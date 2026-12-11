@@ -1,33 +1,9 @@
 [
   {
-    "title": "Random Splits Overstate Knowledge Tracing",
-    "author": "Haiwei Yu",
+    "title": "CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires",
+    "author": "Zhicong Sun et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.17303v1"
-  },
-  {
-    "title": "An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting",
-    "author": "Muyan Anna Li et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.17169v1"
-  },
-  {
-    "title": "Diagnose Before You Distill: Few-Step World-Action Models Without Training",
-    "author": "Zihan Su",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.17052v1"
-  },
-  {
-    "title": "Design of PI speed controller of motor drive with hardware and software implementation constraints",
-    "author": "Eleonora Brasili et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.40671v1"
-  },
-  {
-    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
-    "author": "Tommaso Green et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.17319v1"
+    "url": "http://arxiv.org/abs/2612.16773v1"
   },
   {
     "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
@@ -36,27 +12,51 @@
     "url": "http://arxiv.org/abs/2612.17312v1"
   },
   {
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "author": "Tommaso Green et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.17319v1"
+  },
+  {
+    "title": "An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting",
+    "author": "Muyan Anna Li et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.17169v1"
+  },
+  {
+    "title": "Random Splits Overstate Knowledge Tracing",
+    "author": "Haiwei Yu",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.17303v1"
+  },
+  {
+    "title": "A reliable AI-powered Kaplan-Meier estimator",
+    "author": "Rebecca Farina et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.17321v1"
+  },
+  {
+    "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+    "author": "Md Haider Zama et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.17344v1"
+  },
+  {
+    "title": "FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT",
+    "author": "Zhixiang Wang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.12730v1"
+  },
+  {
+    "title": "PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data",
+    "author": "Juan Esteban Vargas et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.15360v1"
+  },
+  {
     "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
     "author": "Alejandro J. Garza et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2612.17340v1"
-  },
-  {
-    "title": "RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games",
-    "author": "Nick-Marios T. Kokolakis et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.38428v1"
-  },
-  {
-    "title": "Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise",
-    "author": "Karl Handwerker et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37634v1"
-  },
-  {
-    "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
-    "author": "Francesco Altiero et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.01987v1"
   }
 ]

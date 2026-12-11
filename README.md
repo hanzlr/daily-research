@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Friday, 11 December 2026
+## 🗓️ Saturday, 12 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Random Splits Overstate Knowledge Tracing | Haiwei Yu | 2026 | [📄 Read](http://arxiv.org/abs/2612.17303v1) |
-| An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting | Muyan Anna Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17169v1) |
-| Diagnose Before You Distill: Few-Step World-Action Models Without Training | Zihan Su | 2026 | [📄 Read](http://arxiv.org/abs/2612.17052v1) |
-| Design of PI speed controller of motor drive with hardware and software implementation constraints | Eleonora Brasili et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40671v1) |
-| On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models | Tommaso Green et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17319v1) |
+| CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires | Zhicong Sun et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16773v1) |
 | Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning | Soham Lahiri et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17312v1) |
+| On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models | Tommaso Green et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17319v1) |
+| An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting | Muyan Anna Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17169v1) |
+| Random Splits Overstate Knowledge Tracing | Haiwei Yu | 2026 | [📄 Read](http://arxiv.org/abs/2612.17303v1) |
+| A reliable AI-powered Kaplan-Meier estimator | Rebecca Farina et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17321v1) |
+| SoPhy: Physically Plausible Video Generation via Self-Distillation | Md Haider Zama et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17344v1) |
+| FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT | Zhixiang Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12730v1) |
+| PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data | Juan Esteban Vargas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15360v1) |
 | Learning Electron Densities for Quantum-Informed Modeling of Biological Systems | Alejandro J. Garza et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17340v1) |
-| RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games | Nick-Marios T. Kokolakis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38428v1) |
-| Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise | Karl Handwerker et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37634v1) |
-| Heracles: An AI-Enabled Hybrid Cyber Range for OT Security | Francesco Altiero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01987v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 11 December 2026, 20:22 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 12 December 2026, 01:52 WIB</sub>
