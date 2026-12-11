@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity | Hassan N. Noura et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13972v1) |
-| IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization | Masoud Hayeri Khyavi | 2026 | [📄 Read](http://arxiv.org/abs/2612.09055v1) |
-| M-EAX: Matrix-Based Edge Assembly Crossover for Hierarchical Replenishment Routing | Jun Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16852v1) |
-| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
-| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
-| Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse | Yulun Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17322v1) |
-| Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing | Fengchong Yao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12684v1) |
-| Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead | Jessica Bader et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17284v1) |
-| Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT | Yuli Liu | 2026 | [📄 Read](http://arxiv.org/abs/2611.39935v1) |
-| Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning | Georg Thamer Francis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17175v1) |
+| Random Splits Overstate Knowledge Tracing | Haiwei Yu | 2026 | [📄 Read](http://arxiv.org/abs/2612.17303v1) |
+| An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting | Muyan Anna Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17169v1) |
+| Diagnose Before You Distill: Few-Step World-Action Models Without Training | Zihan Su | 2026 | [📄 Read](http://arxiv.org/abs/2612.17052v1) |
+| Design of PI speed controller of motor drive with hardware and software implementation constraints | Eleonora Brasili et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40671v1) |
+| On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models | Tommaso Green et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17319v1) |
+| Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning | Soham Lahiri et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17312v1) |
+| Learning Electron Densities for Quantum-Informed Modeling of Biological Systems | Alejandro J. Garza et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17340v1) |
+| RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games | Nick-Marios T. Kokolakis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38428v1) |
+| Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise | Karl Handwerker et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37634v1) |
+| Heracles: An AI-Enabled Hybrid Cyber Range for OT Security | Francesco Altiero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01987v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 11 December 2026, 14:27 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 11 December 2026, 20:22 WIB</sub>

@@ -1,62 +1,62 @@
 [
   {
-    "title": "When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity",
-    "author": "Hassan N. Noura et al.",
+    "title": "Random Splits Overstate Knowledge Tracing",
+    "author": "Haiwei Yu",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13972v1"
+    "url": "http://arxiv.org/abs/2612.17303v1"
   },
   {
-    "title": "IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization",
-    "author": "Masoud Hayeri Khyavi",
+    "title": "An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting",
+    "author": "Muyan Anna Li et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.09055v1"
+    "url": "http://arxiv.org/abs/2612.17169v1"
   },
   {
-    "title": "M-EAX: Matrix-Based Edge Assembly Crossover for Hierarchical Replenishment Routing",
-    "author": "Jun Zhang et al.",
+    "title": "Diagnose Before You Distill: Few-Step World-Action Models Without Training",
+    "author": "Zihan Su",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.16852v1"
+    "url": "http://arxiv.org/abs/2612.17052v1"
   },
   {
-    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
-    "author": "Adrian Büning et al.",
+    "title": "Design of PI speed controller of motor drive with hardware and software implementation constraints",
+    "author": "Eleonora Brasili et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08951v1"
+    "url": "http://arxiv.org/abs/2611.40671v1"
   },
   {
-    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
-    "author": "Chunyi Ma et al.",
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "author": "Tommaso Green et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.10973v1"
+    "url": "http://arxiv.org/abs/2612.17319v1"
   },
   {
-    "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
-    "author": "Yulun Zhang et al.",
+    "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+    "author": "Soham Lahiri et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.17322v1"
+    "url": "http://arxiv.org/abs/2612.17312v1"
   },
   {
-    "title": "Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing",
-    "author": "Fengchong Yao et al.",
+    "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+    "author": "Alejandro J. Garza et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.12684v1"
+    "url": "http://arxiv.org/abs/2612.17340v1"
   },
   {
-    "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-    "author": "Jessica Bader et al.",
+    "title": "RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games",
+    "author": "Nick-Marios T. Kokolakis et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.17284v1"
+    "url": "http://arxiv.org/abs/2611.38428v1"
   },
   {
-    "title": "Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT",
-    "author": "Yuli Liu",
+    "title": "Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise",
+    "author": "Karl Handwerker et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.39935v1"
+    "url": "http://arxiv.org/abs/2611.37634v1"
   },
   {
-    "title": "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning",
-    "author": "Georg Thamer Francis et al.",
+    "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
+    "author": "Francesco Altiero et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.17175v1"
+    "url": "http://arxiv.org/abs/2612.01987v1"
   }
 ]
