@@ -1,62 +1,62 @@
 [
   {
-    "title": "DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large Language Models",
-    "author": "Jinxiong Xu et al.",
+    "title": "Geometric Calibration for Phase-free Sensing: Correlation on Groups, Fusion on Graphs",
+    "author": "Lorenzo Cazzella et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.15221v1"
+    "url": "http://arxiv.org/abs/2612.15894v1"
   },
   {
-    "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
-    "author": "Francesco Altiero et al.",
+    "title": "What Is a Domain Theory Worth? Data Efficiency of Rule-Compiled Networks Trained by Abductive Local Credit",
+    "author": "Diego Armando Resendez Prado",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.01987v1"
+    "url": "http://arxiv.org/abs/2612.16069v1"
   },
   {
-    "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners",
-    "author": "Zirui Li et al.",
+    "title": "Who explains the explanations? Correctness, Memory, Shape and Streams",
+    "author": "Sudipto Guha",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.14682v1"
+    "url": "http://arxiv.org/abs/2612.15941v1"
   },
   {
-    "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
-    "author": "Md Mizanur Rahaman Nayan et al.",
+    "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+    "author": "Daniel Zou et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.15449v1"
+    "url": "http://arxiv.org/abs/2612.15683v1"
   },
   {
-    "title": "On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation",
-    "author": "Mohamed Seif et al.",
+    "title": "Recurrent Vision in Parallel: Spectral Convolutional State Space Models",
+    "author": "Drew Linsley et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.15405v1"
+    "url": "http://arxiv.org/abs/2612.15938v1"
   },
   {
-    "title": "Collision Avoidance Driving Behavior Reference Models (CA-DBRMs): An emerging safety tool for ADS researchers, developers and regulators",
-    "author": "Johan Engström et al.",
+    "title": "Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions: An Industrial Case Study",
+    "author": "Huanran Li et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.14304v1"
+    "url": "http://arxiv.org/abs/2612.15966v1"
   },
   {
-    "title": "Asking Only When Necessary: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation",
-    "author": "Yu Zhou et al.",
+    "title": "Finite-Resolution Information in Gaussian Covariance Sketches",
+    "author": "Kaiyue Yang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.14004v1"
+    "url": "http://arxiv.org/abs/2612.16060v1"
   },
   {
-    "title": "Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise",
-    "author": "Karl Handwerker et al.",
+    "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+    "author": "Weibo Gao et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37634v1"
+    "url": "http://arxiv.org/abs/2612.15448v1"
   },
   {
-    "title": "RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games",
-    "author": "Nick-Marios T. Kokolakis et al.",
+    "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+    "author": "Manuel G. Carvalho et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.38428v1"
+    "url": "http://arxiv.org/abs/2612.15677v1"
   },
   {
-    "title": "Design of PI speed controller of motor drive with hardware and software implementation constraints",
-    "author": "Eleonora Brasili et al.",
+    "title": "Compute buys capacity, not honesty: the time and requirements for raising alignment",
+    "author": "Janelle Knox-Hayes",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.40671v1"
+    "url": "http://arxiv.org/abs/2612.15899v1"
   }
 ]

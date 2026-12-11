@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large Language Models | Jinxiong Xu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15221v1) |
-| Heracles: An AI-Enabled Hybrid Cyber Range for OT Security | Francesco Altiero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01987v1) |
-| Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners | Zirui Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14682v1) |
-| Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection | Md Mizanur Rahaman Nayan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15449v1) |
-| On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation | Mohamed Seif et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15405v1) |
-| Collision Avoidance Driving Behavior Reference Models (CA-DBRMs): An emerging safety tool for ADS researchers, developers and regulators | Johan Engström et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14304v1) |
-| Asking Only When Necessary: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation | Yu Zhou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.14004v1) |
-| Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise | Karl Handwerker et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.37634v1) |
-| RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games | Nick-Marios T. Kokolakis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38428v1) |
-| Design of PI speed controller of motor drive with hardware and software implementation constraints | Eleonora Brasili et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40671v1) |
+| Geometric Calibration for Phase-free Sensing: Correlation on Groups, Fusion on Graphs | Lorenzo Cazzella et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15894v1) |
+| What Is a Domain Theory Worth? Data Efficiency of Rule-Compiled Networks Trained by Abductive Local Credit | Diego Armando Resendez Prado | 2026 | [📄 Read](http://arxiv.org/abs/2612.16069v1) |
+| Who explains the explanations? Correctness, Memory, Shape and Streams | Sudipto Guha | 2026 | [📄 Read](http://arxiv.org/abs/2612.15941v1) |
+| FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions | Daniel Zou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15683v1) |
+| Recurrent Vision in Parallel: Spectral Convolutional State Space Models | Drew Linsley et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15938v1) |
+| Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions: An Industrial Case Study | Huanran Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15966v1) |
+| Finite-Resolution Information in Gaussian Covariance Sketches | Kaiyue Yang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16060v1) |
+| Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization | Weibo Gao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15448v1) |
+| Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems | Manuel G. Carvalho et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15677v1) |
+| Compute buys capacity, not honesty: the time and requirements for raising alignment | Janelle Knox-Hayes | 2026 | [📄 Read](http://arxiv.org/abs/2612.15899v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 11 December 2026, 06:43 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 11 December 2026, 09:05 WIB</sub>
