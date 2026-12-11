@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires | Zhicong Sun et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16773v1) |
-| Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning | Soham Lahiri et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17312v1) |
-| On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models | Tommaso Green et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17319v1) |
-| An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting | Muyan Anna Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17169v1) |
+| Geometric Calibration for Phase-free Sensing: Correlation on Groups, Fusion on Graphs | Lorenzo Cazzella et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15894v1) |
+| A Feasibility-Aware Attitude Trajectory Planner for Small Satellites | Patrick McKeen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16983v1) |
+| GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks | Pau Ferrer-Cid et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15355v1) |
+| An amodal code for occluded objects emerges in primate visual cortex | Wenxuan Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17160v1) |
+| Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse | Yulun Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17322v1) |
+| From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision? | Michael Beigl | 2026 | [📄 Read](http://arxiv.org/abs/2612.15331v1) |
+| Non-unique interpretations of turbulence measurements using dynamics-guided diffusion | Andrew Cleary et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17101v1) |
 | Random Splits Overstate Knowledge Tracing | Haiwei Yu | 2026 | [📄 Read](http://arxiv.org/abs/2612.17303v1) |
-| A reliable AI-powered Kaplan-Meier estimator | Rebecca Farina et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17321v1) |
-| SoPhy: Physically Plausible Video Generation via Self-Distillation | Md Haider Zama et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17344v1) |
-| FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT | Zhixiang Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12730v1) |
-| PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data | Juan Esteban Vargas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15360v1) |
-| Learning Electron Densities for Quantum-Informed Modeling of Biological Systems | Alejandro J. Garza et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17340v1) |
+| T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification | Sivaprakash Kumma Mani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17165v1) |
+| Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning | Soham Lahiri et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17312v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 12 December 2026, 01:52 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 12 December 2026, 04:32 WIB</sub>
