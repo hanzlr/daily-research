@@ -1,15 +1,9 @@
 [
   {
-    "title": "RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games",
-    "author": "Nick-Marios T. Kokolakis et al.",
+    "title": "When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity",
+    "author": "Hassan N. Noura et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.38428v1"
-  },
-  {
-    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
-    "author": "Aria Dadnavi et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.22852v1"
+    "url": "http://arxiv.org/abs/2612.13972v1"
   },
   {
     "title": "IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization",
@@ -18,45 +12,51 @@
     "url": "http://arxiv.org/abs/2612.09055v1"
   },
   {
-    "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
-    "author": "Yueli He et al.",
+    "title": "M-EAX: Matrix-Based Edge Assembly Crossover for Hierarchical Replenishment Routing",
+    "author": "Jun Zhang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.17228v1"
+    "url": "http://arxiv.org/abs/2612.16852v1"
+  },
+  {
+    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
+    "author": "Adrian Büning et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.08951v1"
+  },
+  {
+    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
+    "author": "Chunyi Ma et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.10973v1"
+  },
+  {
+    "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+    "author": "Yulun Zhang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.17322v1"
+  },
+  {
+    "title": "Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing",
+    "author": "Fengchong Yao et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.12684v1"
+  },
+  {
+    "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+    "author": "Jessica Bader et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.17284v1"
+  },
+  {
+    "title": "Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT",
+    "author": "Yuli Liu",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.39935v1"
   },
   {
     "title": "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning",
     "author": "Georg Thamer Francis et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2612.17175v1"
-  },
-  {
-    "title": "Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise",
-    "author": "Karl Handwerker et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.37634v1"
-  },
-  {
-    "title": "Design of PI speed controller of motor drive with hardware and software implementation constraints",
-    "author": "Eleonora Brasili et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.40671v1"
-  },
-  {
-    "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
-    "author": "Francesco Altiero et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.01987v1"
-  },
-  {
-    "title": "$μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation",
-    "author": "Devesh Nath et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2611.34597v1"
-  },
-  {
-    "title": "When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity",
-    "author": "Hassan N. Noura et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13972v1"
   }
 ]
