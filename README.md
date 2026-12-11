@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Geometric Calibration for Phase-free Sensing: Correlation on Groups, Fusion on Graphs | Lorenzo Cazzella et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15894v1) |
-| What Is a Domain Theory Worth? Data Efficiency of Rule-Compiled Networks Trained by Abductive Local Credit | Diego Armando Resendez Prado | 2026 | [📄 Read](http://arxiv.org/abs/2612.16069v1) |
-| Who explains the explanations? Correctness, Memory, Shape and Streams | Sudipto Guha | 2026 | [📄 Read](http://arxiv.org/abs/2612.15941v1) |
-| FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions | Daniel Zou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15683v1) |
-| Recurrent Vision in Parallel: Spectral Convolutional State Space Models | Drew Linsley et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15938v1) |
-| Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions: An Industrial Case Study | Huanran Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15966v1) |
-| Finite-Resolution Information in Gaussian Covariance Sketches | Kaiyue Yang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16060v1) |
-| Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization | Weibo Gao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15448v1) |
-| Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems | Manuel G. Carvalho et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15677v1) |
-| Compute buys capacity, not honesty: the time and requirements for raising alignment | Janelle Knox-Hayes | 2026 | [📄 Read](http://arxiv.org/abs/2612.15899v1) |
+| Heracles: An AI-Enabled Hybrid Cyber Range for OT Security | Francesco Altiero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01987v1) |
+| ELOCK: Elite Locking in Maximum-Likelihood Gaussian Estimation-of-Distribution Algorithms | Jun Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16647v1) |
+| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
+| Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
+| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
+| RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games | Nick-Marios T. Kokolakis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38428v1) |
+| Design of PI speed controller of motor drive with hardware and software implementation constraints | Eleonora Brasili et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40671v1) |
+| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
+| Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT | Yuli Liu | 2026 | [📄 Read](http://arxiv.org/abs/2611.39935v1) |
+| Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03625v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 11 December 2026, 09:05 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 11 December 2026, 11:01 WIB</sub>
