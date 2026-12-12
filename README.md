@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Saturday, 12 December 2026
+## 🗓️ Sunday, 13 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Geometric Calibration for Phase-free Sensing: Correlation on Groups, Fusion on Graphs | Lorenzo Cazzella et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15894v1) |
+| IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization | Masoud Hayeri Khyavi | 2026 | [📄 Read](http://arxiv.org/abs/2612.09055v1) |
+| WarpVox: Observation-Guided Deformable Voxel Maps for Efficient TSDF Correction after Loop Closure | Jixian Tang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16897v1) |
+| AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems | Yueli He et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17228v1) |
+| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
+| Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
+| $μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation | Devesh Nath et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34597v1) |
+| When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity | Hassan N. Noura et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13972v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
 | A Feasibility-Aware Attitude Trajectory Planner for Small Satellites | Patrick McKeen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16983v1) |
-| GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks | Pau Ferrer-Cid et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15355v1) |
-| An amodal code for occluded objects emerges in primate visual cortex | Wenxuan Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17160v1) |
-| Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse | Yulun Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17322v1) |
-| From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision? | Michael Beigl | 2026 | [📄 Read](http://arxiv.org/abs/2612.15331v1) |
-| Non-unique interpretations of turbulence measurements using dynamics-guided diffusion | Andrew Cleary et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17101v1) |
-| Random Splits Overstate Knowledge Tracing | Haiwei Yu | 2026 | [📄 Read](http://arxiv.org/abs/2612.17303v1) |
-| T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification | Sivaprakash Kumma Mani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17165v1) |
-| Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning | Soham Lahiri et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17312v1) |
+| Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning | Georg Thamer Francis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17175v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 12 December 2026, 04:32 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 13 December 2026, 00:31 WIB</sub>
