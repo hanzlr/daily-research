@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning | Georg Thamer Francis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17175v1) |
+| AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning | Zhifei Teng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16464v1) |
 | From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision? | Michael Beigl | 2026 | [📄 Read](http://arxiv.org/abs/2612.15331v1) |
-| Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead | Jessica Bader et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17284v1) |
-| GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks | Pau Ferrer-Cid et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15355v1) |
-| From Contrastive Embeddings to Generative Manifolds: Vocabulary-Free Output Heads for Small Language Models | Nihal Gazi | 2026 | [📄 Read](http://arxiv.org/abs/2612.17062v1) |
 | Geometric Calibration for Phase-free Sensing: Correlation on Groups, Fusion on Graphs | Lorenzo Cazzella et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15894v1) |
+| A Feasibility-Aware Attitude Trajectory Planner for Small Satellites | Patrick McKeen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16983v1) |
+| PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data | Juan Esteban Vargas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15360v1) |
+| AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables | Halil Dursunoglu | 2026 | [📄 Read](http://arxiv.org/abs/2612.06755v1) |
 | Non-unique interpretations of turbulence measurements using dynamics-guided diffusion | Andrew Cleary et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17101v1) |
-| IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization | Masoud Hayeri Khyavi | 2026 | [📄 Read](http://arxiv.org/abs/2612.09055v1) |
-| Learning Electron Densities for Quantum-Informed Modeling of Biological Systems | Alejandro J. Garza et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17340v1) |
-| When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity | Hassan N. Noura et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13972v1) |
+| FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources | Rabea Rogge et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16809v1) |
+| GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks | Pau Ferrer-Cid et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15355v1) |
+| Reflact: Resilient Decentralized Federated Learning for Embedded Intelligence in Wireless Mesh Networks | Alexander Gräfe et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10705v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 14 December 2026, 02:36 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 14 December 2026, 03:55 WIB</sub>
