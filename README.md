@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning | Zhifei Teng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16464v1) |
-| From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision? | Michael Beigl | 2026 | [📄 Read](http://arxiv.org/abs/2612.15331v1) |
-| Geometric Calibration for Phase-free Sensing: Correlation on Groups, Fusion on Graphs | Lorenzo Cazzella et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15894v1) |
-| A Feasibility-Aware Attitude Trajectory Planner for Small Satellites | Patrick McKeen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16983v1) |
-| PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data | Juan Esteban Vargas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15360v1) |
-| AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables | Halil Dursunoglu | 2026 | [📄 Read](http://arxiv.org/abs/2612.06755v1) |
+| T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification | Sivaprakash Kumma Mani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17165v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
 | Non-unique interpretations of turbulence measurements using dynamics-guided diffusion | Andrew Cleary et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17101v1) |
-| FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources | Rabea Rogge et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16809v1) |
+| Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
+| A reliable AI-powered Kaplan-Meier estimator | Rebecca Farina et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17321v1) |
+| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
+| Learning Electron Densities for Quantum-Informed Modeling of Biological Systems | Alejandro J. Garza et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17340v1) |
+| M-EAX: Matrix-Based Edge Assembly Crossover for Hierarchical Replenishment Routing | Jun Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16852v1) |
 | GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks | Pau Ferrer-Cid et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15355v1) |
-| Reflact: Resilient Decentralized Federated Learning for Embedded Intelligence in Wireless Mesh Networks | Alexander Gräfe et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10705v1) |
+| On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models | Tommaso Green et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17319v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 14 December 2026, 03:55 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 14 December 2026, 05:32 WIB</sub>
