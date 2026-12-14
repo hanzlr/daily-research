@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "title": "Standalone Hybrid Magnonic Module with Diode-Based Readout",
+    "author": "Maximilian Hofschen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.01453v1"
+  },
+  {
+    "title": "Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization",
+    "author": "Ayan Kumar Dutta et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.18971v1"
+  },
+  {
+    "title": "PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data",
+    "author": "Juan Esteban Vargas et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.15360v1"
+  },
+  {
+    "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+    "author": "Yulun Zhang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.17322v1"
+  },
+  {
+    "title": "FHT: Federated Hoeffding Trees for Distributed Stream Mining",
+    "author": "George Savva et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.18877v1"
+  },
+  {
+    "title": "FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT",
+    "author": "Zhixiang Wang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.12730v1"
+  },
+  {
+    "title": "AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables",
+    "author": "Halil Dursunoglu",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.06755v1"
+  },
+  {
+    "title": "Reflact: Resilient Decentralized Federated Learning for Embedded Intelligence in Wireless Mesh Networks",
+    "author": "Alexander Gräfe et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.10705v1"
+  },
+  {
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.08262v1"
+  },
+  {
+    "title": "Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification",
+    "author": "Xin Tian et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.18876v1"
+  }
+]
