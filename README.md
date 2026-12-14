@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Monday, 14 December 2026
+## 🗓️ Tuesday, 15 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
+| Fully Physics-Informed Neural Operator Learning for Inverse Helmholtz Scattering with Geometry Encoding | Rodolphe Barlogis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18853v1) |
 | Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization | Ayan Kumar Dutta et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18971v1) |
-| PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data | Juan Esteban Vargas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15360v1) |
-| Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse | Yulun Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17322v1) |
-| FHT: Federated Hoeffding Trees for Distributed Stream Mining | George Savva et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18877v1) |
-| FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT | Zhixiang Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12730v1) |
-| AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables | Halil Dursunoglu | 2026 | [📄 Read](http://arxiv.org/abs/2612.06755v1) |
+| Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems | Fabio Pavirani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18882v1) |
+| A Transformer-Based Architecture for Reinforcement Learning in Tales of Tribute | Dominik Budzki et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18784v1) |
 | Reflact: Resilient Decentralized Federated Learning for Embedded Intelligence in Wireless Mesh Networks | Alexander Gräfe et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10705v1) |
-| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
-| Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification | Xin Tian et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18876v1) |
+| EigenMark : Robust and Undetectable Image Watermarking | Syamantak Kumar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.19030v1) |
+| FHT: Federated Hoeffding Trees for Distributed Stream Mining | George Savva et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18877v1) |
+| An amodal code for occluded objects emerges in primate visual cortex | Wenxuan Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17160v1) |
+| Evolutionary algorithms for the optimization of irrigation systems | Nicolás Buero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17728v1) |
+| PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data | Juan Esteban Vargas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15360v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 14 December 2026, 22:16 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 15 December 2026, 01:11 WIB</sub>
