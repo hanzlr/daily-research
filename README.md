@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction | Yifan Wu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18207v1) |
-| MANTA: A Rideable Mobile Manipulator Equipped with a Hyper-Redundant Tail Shared for Manipulation, Transport, and Mobility Assistance | Ryota Ishikawa et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18388v1) |
-| An amodal code for occluded objects emerges in primate visual cortex | Wenxuan Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17160v1) |
 | Evolutionary algorithms for the optimization of irrigation systems | Nicolás Buero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17728v1) |
-| T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification | Sivaprakash Kumma Mani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17165v1) |
+| MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction | Yifan Wu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18207v1) |
+| PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints | Seokju Lee et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18951v1) |
+| Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift | Huy Hoang Le et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18771v1) |
 | Highly Stretchable Additively Manufactured Capacitive Proximity and Tactile Sensors for Soft Robotic Systems | Mohammad Alshawabkeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18760v1) |
-| Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization | Alinjar Dan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18632v1) |
-| DiffusionPack: Offline Bin Packing with Custom Human Preferences | Anurag Maurya et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18077v1) |
+| An amodal code for occluded objects emerges in primate visual cortex | Wenxuan Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17160v1) |
+| EO-DINO: Self-Distillation with No Labels for Earth Observation | Gajesh Ladhar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18500v1) |
+| Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing | Fengchong Yao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12684v1) |
+| T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification | Sivaprakash Kumma Mani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17165v1) |
 | Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse | Yulun Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17322v1) |
-| DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training | Fuqiang Zhao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18062v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 14 December 2026, 11:06 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 14 December 2026, 12:26 WIB</sub>
