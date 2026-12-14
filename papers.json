@@ -1,62 +1,62 @@
 [
   {
-    "title": "Fully Physics-Informed Neural Operator Learning for Inverse Helmholtz Scattering with Geometry Encoding",
-    "author": "Rodolphe Barlogis et al.",
+    "title": "Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems",
+    "author": "Hediyeh Soltanizadeh et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.18853v1"
+    "url": "http://arxiv.org/abs/2612.03625v1"
   },
   {
-    "title": "Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization",
-    "author": "Ayan Kumar Dutta et al.",
+    "title": "Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing",
+    "author": "Fengchong Yao et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.18971v1"
+    "url": "http://arxiv.org/abs/2612.12684v1"
   },
   {
-    "title": "Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems",
-    "author": "Fabio Pavirani et al.",
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "author": "João Viterbo Vieira et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.18882v1"
+    "url": "http://arxiv.org/abs/2612.19018v1"
   },
   {
-    "title": "A Transformer-Based Architecture for Reinforcement Learning in Tales of Tribute",
-    "author": "Dominik Budzki et al.",
+    "title": "Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT",
+    "author": "Yuli Liu",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.18784v1"
+    "url": "http://arxiv.org/abs/2611.39935v1"
   },
   {
-    "title": "Reflact: Resilient Decentralized Federated Learning for Embedded Intelligence in Wireless Mesh Networks",
-    "author": "Alexander Gräfe et al.",
+    "title": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks",
+    "author": "Jianyao Yin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.10705v1"
+    "url": "http://arxiv.org/abs/2612.19015v1"
   },
   {
-    "title": "EigenMark : Robust and Undetectable Image Watermarking",
-    "author": "Syamantak Kumar et al.",
+    "title": "When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity",
+    "author": "Hassan N. Noura et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.19030v1"
+    "url": "http://arxiv.org/abs/2612.13972v1"
   },
   {
-    "title": "FHT: Federated Hoeffding Trees for Distributed Stream Mining",
-    "author": "George Savva et al.",
+    "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+    "author": "Daniel Sanchez et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.18877v1"
+    "url": "http://arxiv.org/abs/2612.19029v1"
   },
   {
-    "title": "An amodal code for occluded objects emerges in primate visual cortex",
-    "author": "Wenxuan Guo et al.",
+    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
+    "author": "Adrian Büning et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.17160v1"
+    "url": "http://arxiv.org/abs/2612.08951v1"
   },
   {
-    "title": "Evolutionary algorithms for the optimization of irrigation systems",
-    "author": "Nicolás Buero et al.",
+    "title": "IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization",
+    "author": "Masoud Hayeri Khyavi",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.17728v1"
+    "url": "http://arxiv.org/abs/2612.09055v1"
   },
   {
-    "title": "PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data",
-    "author": "Juan Esteban Vargas et al.",
+    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
+    "author": "Chunyi Ma et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.15360v1"
+    "url": "http://arxiv.org/abs/2612.10973v1"
   }
 ]
