@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification | Sivaprakash Kumma Mani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17165v1) |
-| Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
-| Evolutionary algorithms for the optimization of irrigation systems | Nicolás Buero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17728v1) |
+| MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction | Yifan Wu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18207v1) |
+| MANTA: A Rideable Mobile Manipulator Equipped with a Hyper-Redundant Tail Shared for Manipulation, Transport, and Mobility Assistance | Ryota Ishikawa et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18388v1) |
 | An amodal code for occluded objects emerges in primate visual cortex | Wenxuan Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17160v1) |
-| Geometric Calibration for Phase-free Sensing: Correlation on Groups, Fusion on Graphs | Lorenzo Cazzella et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15894v1) |
-| Non-unique interpretations of turbulence measurements using dynamics-guided diffusion | Andrew Cleary et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17101v1) |
-| From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision? | Michael Beigl | 2026 | [📄 Read](http://arxiv.org/abs/2612.15331v1) |
-| GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks | Pau Ferrer-Cid et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15355v1) |
-| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
-| UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management | Hyungjun Ha et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17790v1) |
+| Evolutionary algorithms for the optimization of irrigation systems | Nicolás Buero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17728v1) |
+| T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification | Sivaprakash Kumma Mani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17165v1) |
+| Highly Stretchable Additively Manufactured Capacitive Proximity and Tactile Sensors for Soft Robotic Systems | Mohammad Alshawabkeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18760v1) |
+| Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization | Alinjar Dan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18632v1) |
+| DiffusionPack: Offline Bin Packing with Custom Human Preferences | Anurag Maurya et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18077v1) |
+| Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse | Yulun Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17322v1) |
+| DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training | Fuqiang Zhao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18062v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 14 December 2026, 09:17 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 14 December 2026, 11:06 WIB</sub>
