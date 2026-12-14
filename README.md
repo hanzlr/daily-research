@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
-| Design of PI speed controller of motor drive with hardware and software implementation constraints | Eleonora Brasili et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40671v1) |
+| T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification | Sivaprakash Kumma Mani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17165v1) |
 | Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
-| An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting | Muyan Anna Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17169v1) |
-| AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems | Yueli He et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17228v1) |
-| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
-| Learning Electron Densities for Quantum-Informed Modeling of Biological Systems | Alejandro J. Garza et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17340v1) |
-| Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead | Jessica Bader et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17284v1) |
-| RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games | Nick-Marios T. Kokolakis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38428v1) |
-| $μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation | Devesh Nath et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34597v1) |
+| Evolutionary algorithms for the optimization of irrigation systems | Nicolás Buero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17728v1) |
+| An amodal code for occluded objects emerges in primate visual cortex | Wenxuan Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17160v1) |
+| Geometric Calibration for Phase-free Sensing: Correlation on Groups, Fusion on Graphs | Lorenzo Cazzella et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15894v1) |
+| Non-unique interpretations of turbulence measurements using dynamics-guided diffusion | Andrew Cleary et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17101v1) |
+| From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision? | Michael Beigl | 2026 | [📄 Read](http://arxiv.org/abs/2612.15331v1) |
+| GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks | Pau Ferrer-Cid et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15355v1) |
+| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
+| UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management | Hyungjun Ha et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17790v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 14 December 2026, 07:13 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 14 December 2026, 09:17 WIB</sub>
