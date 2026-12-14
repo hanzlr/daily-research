@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
+    "author": "Aria Dadnavi et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.22852v1"
+  },
+  {
+    "title": "Design of PI speed controller of motor drive with hardware and software implementation constraints",
+    "author": "Eleonora Brasili et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.40671v1"
+  },
+  {
+    "title": "Standalone Hybrid Magnonic Module with Diode-Based Readout",
+    "author": "Maximilian Hofschen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.01453v1"
+  },
+  {
+    "title": "An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting",
+    "author": "Muyan Anna Li et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.17169v1"
+  },
+  {
+    "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+    "author": "Yueli He et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.17228v1"
+  },
+  {
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.08262v1"
+  },
+  {
+    "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+    "author": "Alejandro J. Garza et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.17340v1"
+  },
+  {
+    "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+    "author": "Jessica Bader et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.17284v1"
+  },
+  {
+    "title": "RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games",
+    "author": "Nick-Marios T. Kokolakis et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.38428v1"
+  },
+  {
+    "title": "$μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation",
+    "author": "Devesh Nath et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.34597v1"
+  }
+]

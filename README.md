@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification | Sivaprakash Kumma Mani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17165v1) |
+| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
+| Design of PI speed controller of motor drive with hardware and software implementation constraints | Eleonora Brasili et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40671v1) |
+| Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
+| An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting | Muyan Anna Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17169v1) |
+| AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems | Yueli He et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17228v1) |
 | Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
-| Non-unique interpretations of turbulence measurements using dynamics-guided diffusion | Andrew Cleary et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17101v1) |
-| Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot | Marya Sabouri Dodaran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.18855v1) |
-| A reliable AI-powered Kaplan-Meier estimator | Rebecca Farina et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17321v1) |
-| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
 | Learning Electron Densities for Quantum-Informed Modeling of Biological Systems | Alejandro J. Garza et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17340v1) |
-| M-EAX: Matrix-Based Edge Assembly Crossover for Hierarchical Replenishment Routing | Jun Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.16852v1) |
-| GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks | Pau Ferrer-Cid et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15355v1) |
-| On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models | Tommaso Green et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17319v1) |
+| Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead | Jessica Bader et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17284v1) |
+| RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games | Nick-Marios T. Kokolakis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.38428v1) |
+| $μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation | Devesh Nath et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34597v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 14 December 2026, 05:32 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 14 December 2026, 07:13 WIB</sub>
