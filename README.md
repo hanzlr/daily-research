@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT | Zhixiang Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12730v1) |
-| Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner | Felix Köster | 2026 | [📄 Read](http://arxiv.org/abs/2612.21265v1) |
-| Operator Language Model: a world model of PDEs with the precision of numerical solvers | Juan Diego Toscano et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22806v1) |
-| MuFASA - A Domain-Independent Framework for Rapid Prototyping of Multimodal Sensor Fusion Systems | Michael Hubner et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22045v1) |
-| Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis | Ibrahim Engin Taze et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22960v1) |
+| Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents | Aeshah Alsughayyir et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21325v1) |
+| Reflact: Resilient Decentralized Federated Learning for Embedded Intelligence in Wireless Mesh Networks | Alexander Gräfe et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10705v1) |
+| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
+| Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03625v1) |
+| PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data | Juan Esteban Vargas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.15360v1) |
+| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
 | Think Outside the Blocks: Generating Custom End-to-End Transceiver Links | Priam Alataris et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21219v1) |
-| No Labels, Some Problems: Continual Adaptation in Data Streams with Label Proportions | Huw Day et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22028v1) |
-| Physics-Aware World Model and Grouped MPPI Control for Product Firing Quality in a Roller Kiln Physics Twin | Zhiyi Cheng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21472v1) |
-| Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT | Wanying Dou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22920v1) |
-| Incremental Search-based Test Generation for Navigation Software in Maritime Autonomous Vessels | Karoline Nylænder et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22404v1) |
+| FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT | Zhixiang Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12730v1) |
+| Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking | Fuling Lin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22313v1) |
+| SHARK: Shape- and History-Aware Reduced-Order Kinematics with Residual Transport for a Spiral Continuum Robot | Saood Ahmad et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21715v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 16 December 2026, 03:00 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 16 December 2026, 05:24 WIB</sub>
