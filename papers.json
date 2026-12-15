@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "title": "FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT",
+    "author": "Zhixiang Wang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.12730v1"
+  },
+  {
+    "title": "Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner",
+    "author": "Felix Köster",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21265v1"
+  },
+  {
+    "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+    "author": "Juan Diego Toscano et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.22806v1"
+  },
+  {
+    "title": "MuFASA - A Domain-Independent Framework for Rapid Prototyping of Multimodal Sensor Fusion Systems",
+    "author": "Michael Hubner et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.22045v1"
+  },
+  {
+    "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+    "author": "Ibrahim Engin Taze et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.22960v1"
+  },
+  {
+    "title": "Think Outside the Blocks: Generating Custom End-to-End Transceiver Links",
+    "author": "Priam Alataris et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21219v1"
+  },
+  {
+    "title": "No Labels, Some Problems: Continual Adaptation in Data Streams with Label Proportions",
+    "author": "Huw Day et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.22028v1"
+  },
+  {
+    "title": "Physics-Aware World Model and Grouped MPPI Control for Product Firing Quality in a Roller Kiln Physics Twin",
+    "author": "Zhiyi Cheng et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21472v1"
+  },
+  {
+    "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+    "author": "Wanying Dou et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.22920v1"
+  },
+  {
+    "title": "Incremental Search-based Test Generation for Navigation Software in Maritime Autonomous Vessels",
+    "author": "Karoline Nylænder et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.22404v1"
+  }
+]
