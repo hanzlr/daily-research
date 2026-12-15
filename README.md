@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
+| A Transformer-Based Architecture for Reinforcement Learning in Tales of Tribute | Dominik Budzki et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18784v1) |
+| Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems | Fabio Pavirani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18882v1) |
 | Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03625v1) |
-| Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing | Fengchong Yao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12684v1) |
-| HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering | João Viterbo Vieira et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.19018v1) |
 | Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT | Yuli Liu | 2026 | [📄 Read](http://arxiv.org/abs/2611.39935v1) |
-| SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks | Jianyao Yin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.19015v1) |
-| When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity | Hassan N. Noura et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.13972v1) |
-| Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs | Daniel Sanchez et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.19029v1) |
-| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
+| Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing | Fengchong Yao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12684v1) |
 | IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization | Masoud Hayeri Khyavi | 2026 | [📄 Read](http://arxiv.org/abs/2612.09055v1) |
-| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
+| DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training | Fuqiang Zhao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18062v1) |
+| Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization | Alinjar Dan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18632v1) |
+| DiffusionPack: Offline Bin Packing with Custom Human Preferences | Anurag Maurya et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18077v1) |
+| EigenMark : Robust and Undetectable Image Watermarking | Syamantak Kumar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.19030v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 15 December 2026, 04:48 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 15 December 2026, 07:34 WIB</sub>
