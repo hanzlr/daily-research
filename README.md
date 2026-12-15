@@ -14,20 +14,10 @@
 
 ---
 
-## 🗓️ Tuesday, 15 December 2026
+## 🗓️ Wednesday, 16 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments | Lucas B. V. de Cordova et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20047v1) |
-| AlignTac: Learning Precise Contact Geometry and Pose from Sparse Labels | I-Hsuan Huang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20198v1) |
-| The Hierarchical Data Hypothesis: Testing Coarse-to-Fine Organization in Data Distributions | Davide Wiest | 2026 | [📄 Read](http://arxiv.org/abs/2612.20107v1) |
-| UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management | Hyungjun Ha et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17790v1) |
-| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
-| $μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation | Devesh Nath et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34597v1) |
-| Physics-Informed Identifiability Bounds for the Depth-Stiffness Confound in Robotic Palpation | Chayan Banerjee | 2026 | [📄 Read](http://arxiv.org/abs/2612.20345v1) |
-| Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning | Ahmet Salih Yaman et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20265v1) |
-| IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity | Yu Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20084v1) |
-| Floating-Base Distillation: Accelerating RL Skill Training over Humanoid Whole-Body Controllers | Devin Crowley et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.19425v1) |
 
 ---
 
@@ -40,4 +30,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 15 December 2026, 10:08 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 16 December 2026, 01:00 WIB</sub>
