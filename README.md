@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| A Transformer-Based Architecture for Reinforcement Learning in Tales of Tribute | Dominik Budzki et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18784v1) |
-| Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems | Fabio Pavirani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18882v1) |
-| Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03625v1) |
-| Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT | Yuli Liu | 2026 | [📄 Read](http://arxiv.org/abs/2611.39935v1) |
-| Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing | Fengchong Yao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12684v1) |
-| IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization | Masoud Hayeri Khyavi | 2026 | [📄 Read](http://arxiv.org/abs/2612.09055v1) |
-| DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training | Fuqiang Zhao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18062v1) |
-| Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization | Alinjar Dan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18632v1) |
-| DiffusionPack: Offline Bin Packing with Custom Human Preferences | Anurag Maurya et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.18077v1) |
-| EigenMark : Robust and Undetectable Image Watermarking | Syamantak Kumar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.19030v1) |
+| MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments | Lucas B. V. de Cordova et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20047v1) |
+| AlignTac: Learning Precise Contact Geometry and Pose from Sparse Labels | I-Hsuan Huang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20198v1) |
+| The Hierarchical Data Hypothesis: Testing Coarse-to-Fine Organization in Data Distributions | Davide Wiest | 2026 | [📄 Read](http://arxiv.org/abs/2612.20107v1) |
+| UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management | Hyungjun Ha et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17790v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
+| $μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation | Devesh Nath et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34597v1) |
+| Physics-Informed Identifiability Bounds for the Depth-Stiffness Confound in Robotic Palpation | Chayan Banerjee | 2026 | [📄 Read](http://arxiv.org/abs/2612.20345v1) |
+| Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning | Ahmet Salih Yaman et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20265v1) |
+| IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity | Yu Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20084v1) |
+| Floating-Base Distillation: Accelerating RL Skill Training over Humanoid Whole-Body Controllers | Devin Crowley et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.19425v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 15 December 2026, 07:34 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 15 December 2026, 10:08 WIB</sub>

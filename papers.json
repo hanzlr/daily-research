@@ -1,62 +1,62 @@
 [
   {
-    "title": "A Transformer-Based Architecture for Reinforcement Learning in Tales of Tribute",
-    "author": "Dominik Budzki et al.",
+    "title": "MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments",
+    "author": "Lucas B. V. de Cordova et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.18784v1"
+    "url": "http://arxiv.org/abs/2612.20047v1"
   },
   {
-    "title": "Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems",
-    "author": "Fabio Pavirani et al.",
+    "title": "AlignTac: Learning Precise Contact Geometry and Pose from Sparse Labels",
+    "author": "I-Hsuan Huang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.18882v1"
+    "url": "http://arxiv.org/abs/2612.20198v1"
   },
   {
-    "title": "Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems",
-    "author": "Hediyeh Soltanizadeh et al.",
+    "title": "The Hierarchical Data Hypothesis: Testing Coarse-to-Fine Organization in Data Distributions",
+    "author": "Davide Wiest",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.03625v1"
+    "url": "http://arxiv.org/abs/2612.20107v1"
   },
   {
-    "title": "Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT",
-    "author": "Yuli Liu",
+    "title": "UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management",
+    "author": "Hyungjun Ha et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.39935v1"
+    "url": "http://arxiv.org/abs/2612.17790v1"
   },
   {
-    "title": "Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing",
-    "author": "Fengchong Yao et al.",
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.12684v1"
+    "url": "http://arxiv.org/abs/2612.08262v1"
   },
   {
-    "title": "IoT and Enterprise Architecture Synergy: Driving Industrial Process Optimization",
-    "author": "Masoud Hayeri Khyavi",
+    "title": "$μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation",
+    "author": "Devesh Nath et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.09055v1"
+    "url": "http://arxiv.org/abs/2611.34597v1"
   },
   {
-    "title": "DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training",
-    "author": "Fuqiang Zhao et al.",
+    "title": "Physics-Informed Identifiability Bounds for the Depth-Stiffness Confound in Robotic Palpation",
+    "author": "Chayan Banerjee",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.18062v1"
+    "url": "http://arxiv.org/abs/2612.20345v1"
   },
   {
-    "title": "Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization",
-    "author": "Alinjar Dan et al.",
+    "title": "Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning",
+    "author": "Ahmet Salih Yaman et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.18632v1"
+    "url": "http://arxiv.org/abs/2612.20265v1"
   },
   {
-    "title": "DiffusionPack: Offline Bin Packing with Custom Human Preferences",
-    "author": "Anurag Maurya et al.",
+    "title": "IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity",
+    "author": "Yu Liu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.18077v1"
+    "url": "http://arxiv.org/abs/2612.20084v1"
   },
   {
-    "title": "EigenMark : Robust and Undetectable Image Watermarking",
-    "author": "Syamantak Kumar et al.",
+    "title": "Floating-Base Distillation: Accelerating RL Skill Training over Humanoid Whole-Body Controllers",
+    "author": "Devin Crowley et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.19030v1"
+    "url": "http://arxiv.org/abs/2612.19425v1"
   }
 ]
