@@ -1,15 +1,15 @@
 [
   {
-    "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
-    "author": "Tharun Kumar Korine Palli et al.",
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.19471v1"
+    "url": "http://arxiv.org/abs/2612.00413v1"
   },
   {
-    "title": "The minimax regret of convex bandits on an interval",
-    "author": "Andrew Gao et al.",
+    "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+    "author": "Sangli Teng et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.22929v1"
+    "url": "http://arxiv.org/abs/2612.22962v1"
   },
   {
     "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
@@ -18,34 +18,22 @@
     "url": "http://arxiv.org/abs/2612.01987v1"
   },
   {
-    "title": "PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data",
-    "author": "Juan Esteban Vargas et al.",
+    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
+    "author": "Aria Dadnavi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.15360v1"
+    "url": "http://arxiv.org/abs/2611.22852v1"
   },
   {
-    "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
-    "author": "Bihe Zhao et al.",
+    "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+    "author": "Ibrahim Engin Taze et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.22953v1"
+    "url": "http://arxiv.org/abs/2612.22960v1"
   },
   {
-    "title": "When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity",
-    "author": "Hassan N. Noura et al.",
+    "title": "Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact",
+    "author": "Mengduo Zhu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.13972v1"
-  },
-  {
-    "title": "FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT",
-    "author": "Zhixiang Wang et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.12730v1"
-  },
-  {
-    "title": "Think Outside the Blocks: Generating Custom End-to-End Transceiver Links",
-    "author": "Priam Alataris et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.21219v1"
+    "url": "http://arxiv.org/abs/2612.20256v1"
   },
   {
     "title": "Design of PI speed controller of motor drive with hardware and software implementation constraints",
@@ -54,9 +42,21 @@
     "url": "http://arxiv.org/abs/2611.40671v1"
   },
   {
-    "title": "Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact",
-    "author": "Mengduo Zhu et al.",
+    "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+    "author": "Bihe Zhao et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.20256v1"
+    "url": "http://arxiv.org/abs/2612.22953v1"
+  },
+  {
+    "title": "Spikemaxxing: more expression per spike at less hardware cost using learned reordering matrices",
+    "author": "Sebastian Fieldhouse et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21544v1"
+  },
+  {
+    "title": "OFM: A Foundation Model for Black-Box Optimization",
+    "author": "Yichen Li et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21514v1"
   }
 ]
