@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
-| Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking | Fuling Lin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22313v1) |
-| DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems | Seokjin Hwang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.23651v1) |
-| Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner | Felix Köster | 2026 | [📄 Read](http://arxiv.org/abs/2612.21265v1) |
+| CROSS 2: Multi-Session Mapping with Change-Robust Relocalization | Jiaming Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.23926v1) |
+| Heracles: An AI-Enabled Hybrid Cyber Range for OT Security | Francesco Altiero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01987v1) |
+| FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT | Zhixiang Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12730v1) |
+| Think Outside the Blocks: Generating Custom End-to-End Transceiver Links | Priam Alataris et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21219v1) |
+| Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact | Mengduo Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20256v1) |
+| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
+| SHARK: Shape- and History-Aware Reduced-Order Kinematics with Residual Transport for a Spiral Continuum Robot | Saood Ahmad et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21715v1) |
+| Strike and Release: Proximity-Guided Transient-Contact Control for Robotic Percussion | Hongyi Yang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24042v1) |
 | Reasoning, Planning, Action: Physical-structured reasoning and dynamic planning for Articulated Object Manipulation Policy Learning | Yixuan Han et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21448v1) |
-| Spikemaxxing: more expression per spike at less hardware cost using learned reordering matrices | Sebastian Fieldhouse et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21544v1) |
-| Drift-Aware Cooperative Localization on SE(3) for MAV Swarms | Bryan Lew et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21203v1) |
-| OFM: A Foundation Model for Black-Box Optimization | Yichen Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21514v1) |
-| Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
-| $μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation | Devesh Nath et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34597v1) |
+| PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing | Tianchen Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22668v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 16 December 2026, 09:46 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 16 December 2026, 10:58 WIB</sub>
