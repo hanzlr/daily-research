@@ -1,33 +1,21 @@
 [
   {
-    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
-    "author": "Aeshah Alsughayyir et al.",
+    "title": "Theta: A Foundation Model of Neural Networks",
+    "author": "Boris Knyazev et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.21325v1"
+    "url": "http://arxiv.org/abs/2612.25075v1"
   },
   {
-    "title": "LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation",
-    "author": "Juan Luis Hortelano et al.",
+    "title": "Think Outside the Blocks: Generating Custom End-to-End Transceiver Links",
+    "author": "Priam Alataris et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24727v1"
+    "url": "http://arxiv.org/abs/2612.21219v1"
   },
   {
-    "title": "LLMs can discover symbolic features by looking at the weights of trained neural networks",
-    "author": "Sebastian Johann Wetzel et al.",
+    "title": "Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links",
+    "author": "Kamil Sabbagh et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24624v1"
-  },
-  {
-    "title": "PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing",
-    "author": "Tianchen Ma et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.22668v1"
-  },
-  {
-    "title": "Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One",
-    "author": "Yoel Rodrigues et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24445v1"
+    "url": "http://arxiv.org/abs/2612.24993v1"
   },
   {
     "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
@@ -36,16 +24,16 @@
     "url": "http://arxiv.org/abs/2612.24219v1"
   },
   {
-    "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
-    "author": "Tharun Kumar Korine Palli et al.",
+    "title": "FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT",
+    "author": "Zhixiang Wang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.19471v1"
+    "url": "http://arxiv.org/abs/2612.12730v1"
   },
   {
-    "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
-    "author": "Yuze Cai et al.",
+    "title": "PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing",
+    "author": "Tianchen Ma et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.25144v1"
+    "url": "http://arxiv.org/abs/2612.22668v1"
   },
   {
     "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
@@ -54,9 +42,21 @@
     "url": "http://arxiv.org/abs/2612.01987v1"
   },
   {
-    "title": "Theta: A Foundation Model of Neural Networks",
-    "author": "Boris Knyazev et al.",
+    "title": "Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition",
+    "author": "Xi Jiang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.25075v1"
+    "url": "http://arxiv.org/abs/2612.24290v1"
+  },
+  {
+    "title": "Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact",
+    "author": "Mengduo Zhu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.20256v1"
+  },
+  {
+    "title": "Distillation-Based CTDE for Collaborative Transportation of Unknown Objects Across Team Sizes with Local Collision Avoidance",
+    "author": "Francesca Bray et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.24553v1"
   }
 ]
