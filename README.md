@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
-| SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning | Sangli Teng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22962v1) |
-| Heracles: An AI-Enabled Hybrid Cyber Range for OT Security | Francesco Altiero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01987v1) |
-| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
-| Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis | Ibrahim Engin Taze et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22960v1) |
-| Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact | Mengduo Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20256v1) |
-| Design of PI speed controller of motor drive with hardware and software implementation constraints | Eleonora Brasili et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.40671v1) |
-| Provenance Tracing for World Models: Was This Agent Trained in My World Model? | Bihe Zhao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22953v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
+| Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking | Fuling Lin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22313v1) |
+| DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems | Seokjin Hwang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.23651v1) |
+| Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner | Felix Köster | 2026 | [📄 Read](http://arxiv.org/abs/2612.21265v1) |
+| Reasoning, Planning, Action: Physical-structured reasoning and dynamic planning for Articulated Object Manipulation Policy Learning | Yixuan Han et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21448v1) |
 | Spikemaxxing: more expression per spike at less hardware cost using learned reordering matrices | Sebastian Fieldhouse et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21544v1) |
+| Drift-Aware Cooperative Localization on SE(3) for MAV Swarms | Bryan Lew et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21203v1) |
 | OFM: A Foundation Model for Black-Box Optimization | Yichen Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21514v1) |
+| Standalone Hybrid Magnonic Module with Diode-Based Readout | Maximilian Hofschen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01453v1) |
+| $μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation | Devesh Nath et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.34597v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 16 December 2026, 08:54 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 16 December 2026, 09:46 WIB</sub>

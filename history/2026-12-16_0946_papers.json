@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.08262v1"
+  },
+  {
+    "title": "Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking",
+    "author": "Fuling Lin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.22313v1"
+  },
+  {
+    "title": "DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems",
+    "author": "Seokjin Hwang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.23651v1"
+  },
+  {
+    "title": "Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner",
+    "author": "Felix Köster",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21265v1"
+  },
+  {
+    "title": "Reasoning, Planning, Action: Physical-structured reasoning and dynamic planning for Articulated Object Manipulation Policy Learning",
+    "author": "Yixuan Han et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21448v1"
+  },
+  {
+    "title": "Spikemaxxing: more expression per spike at less hardware cost using learned reordering matrices",
+    "author": "Sebastian Fieldhouse et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21544v1"
+  },
+  {
+    "title": "Drift-Aware Cooperative Localization on SE(3) for MAV Swarms",
+    "author": "Bryan Lew et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21203v1"
+  },
+  {
+    "title": "OFM: A Foundation Model for Black-Box Optimization",
+    "author": "Yichen Li et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21514v1"
+  },
+  {
+    "title": "Standalone Hybrid Magnonic Module with Diode-Based Readout",
+    "author": "Maximilian Hofschen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.01453v1"
+  },
+  {
+    "title": "$μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation",
+    "author": "Devesh Nath et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.34597v1"
+  }
+]
