@@ -1,62 +1,62 @@
 [
   {
-    "title": "The Shape of Sample Complexity in Bayesian Best-Arm Identification",
-    "author": "Alessio Russo et al.",
+    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
+    "author": "Aeshah Alsughayyir et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24843v1"
+    "url": "http://arxiv.org/abs/2612.21325v1"
   },
   {
-    "title": "What Are We Measuring? Trivial Baselines and the Observability Ceiling in Video-Based Mind Wandering Detection",
-    "author": "Anna Bodonhelyi et al.",
+    "title": "LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation",
+    "author": "Juan Luis Hortelano et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24386v1"
+    "url": "http://arxiv.org/abs/2612.24727v1"
   },
   {
-    "title": "When Is Rank One Worst for Randomized Gradient Clipping?",
-    "author": "Ruochong Zhang",
+    "title": "LLMs can discover symbolic features by looking at the weights of trained neural networks",
+    "author": "Sebastian Johann Wetzel et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24559v1"
+    "url": "http://arxiv.org/abs/2612.24624v1"
   },
   {
-    "title": "Saturn: the frontier time-series foundation model for physical systems",
-    "author": "Riccardo Maggioni et al.",
+    "title": "PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing",
+    "author": "Tianchen Ma et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.23735v1"
+    "url": "http://arxiv.org/abs/2612.22668v1"
   },
   {
-    "title": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
-    "author": "Yingming Mao et al.",
+    "title": "Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One",
+    "author": "Yoel Rodrigues et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24831v1"
+    "url": "http://arxiv.org/abs/2612.24445v1"
   },
   {
-    "title": "A Scalable Autoregressive Foundation Model for Versatile Cardiovascular Signal Generation",
-    "author": "Zheyu Wang et al.",
+    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
+    "author": "Marko Kozlov et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24164v1"
+    "url": "http://arxiv.org/abs/2612.24219v1"
   },
   {
-    "title": "Which neural network layers have stable representations?",
-    "author": "Sezan Oral et al.",
+    "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
+    "author": "Tharun Kumar Korine Palli et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24650v1"
+    "url": "http://arxiv.org/abs/2612.19471v1"
   },
   {
-    "title": "Ancient stone inscription character recognition using machine learning",
-    "author": "Miguel Arana-Catania et al.",
+    "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+    "author": "Yuze Cai et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24718v1"
+    "url": "http://arxiv.org/abs/2612.25144v1"
   },
   {
-    "title": "Leveraging Lifelong Learning for Automated Vehicles with Biological Intelligence: Paradigm and Validation in Motion Forecasting",
-    "author": "Zirui Li et al.",
+    "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
+    "author": "Francesco Altiero et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24736v1"
+    "url": "http://arxiv.org/abs/2612.01987v1"
   },
   {
-    "title": "Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors",
-    "author": "Carmen Wang et al.",
+    "title": "Theta: A Foundation Model of Neural Networks",
+    "author": "Boris Knyazev et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24874v1"
+    "url": "http://arxiv.org/abs/2612.25075v1"
   }
 ]
