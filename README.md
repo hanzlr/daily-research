@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Wednesday, 16 December 2026
+## 🗓️ Thursday, 17 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Theta: A Foundation Model of Neural Networks | Boris Knyazev et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.25075v1) |
-| Think Outside the Blocks: Generating Custom End-to-End Transceiver Links | Priam Alataris et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21219v1) |
-| Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links | Kamil Sabbagh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24993v1) |
-| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
-| FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT | Zhixiang Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.12730v1) |
-| PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing | Tianchen Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22668v1) |
 | Heracles: An AI-Enabled Hybrid Cyber Range for OT Security | Francesco Altiero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01987v1) |
-| Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition | Xi Jiang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24290v1) |
+| PokeBot: Physics-Ready Digital Twins from a Phone and a Poke | Yuze Cai et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.25144v1) |
+| What Are We Measuring? Trivial Baselines and the Observability Ceiling in Video-Based Mind Wandering Detection | Anna Bodonhelyi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24386v1) |
+| Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors | Wenrui Xie et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24864v1) |
 | Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact | Mengduo Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20256v1) |
-| Distillation-Based CTDE for Collaborative Transportation of Unknown Objects Across Team Sizes with Local Collision Avoidance | Francesca Bray et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24553v1) |
+| LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation | Juan Luis Hortelano et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24727v1) |
+| PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing | Tianchen Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22668v1) |
+| FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients | Ivana Ragusa et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24852v1) |
+| Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design | Yuxuan Bao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.25079v1) |
+| Uniform Convergence for VC Classes under Dobrushin Dependence | Zhengbin Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24970v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 16 December 2026, 14:16 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 17 December 2026, 00:45 WIB</sub>
