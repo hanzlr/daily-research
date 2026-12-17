@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Thursday, 17 December 2026
+## 🗓️ Friday, 18 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Heracles: An AI-Enabled Hybrid Cyber Range for OT Security | Francesco Altiero et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.01987v1) |
-| PokeBot: Physics-Ready Digital Twins from a Phone and a Poke | Yuze Cai et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.25144v1) |
-| What Are We Measuring? Trivial Baselines and the Observability Ceiling in Video-Based Mind Wandering Detection | Anna Bodonhelyi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24386v1) |
-| Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors | Wenrui Xie et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24864v1) |
-| Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact | Mengduo Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20256v1) |
-| LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation | Juan Luis Hortelano et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24727v1) |
-| PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing | Tianchen Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22668v1) |
-| FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients | Ivana Ragusa et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24852v1) |
-| Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design | Yuxuan Bao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.25079v1) |
-| Uniform Convergence for VC Classes under Dobrushin Dependence | Zhengbin Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24970v1) |
+| Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development | Mantas Mazeika et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.27214v1) |
+| DeFormer: Latent-Based Music Source Separation Beyond Four Stems | Or Tal et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.27220v1) |
+| Sampling-Based Motion Replanning for End-to-End Autonomous Driving | Yuhong Jiang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26754v1) |
+| Theta: A Foundation Model of Neural Networks | Boris Knyazev et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.25075v1) |
+| SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar | Jan Steckel | 2026 | [📄 Read](http://arxiv.org/abs/2612.26667v1) |
+| Think Outside the Blocks: Generating Custom End-to-End Transceiver Links | Priam Alataris et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21219v1) |
+| Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales | Ribka Tiruneh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.25084v1) |
+| Efficient Graph-based Tactile Processing with Canonical Marker Coding | Kaichen Shi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26967v1) |
+| Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops | Zhonghao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26944v1) |
+| $h$-Adaptive Robust Variational Physics Informed Neural Networks | Maciej Paszyński et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26094v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 17 December 2026, 00:45 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 18 December 2026, 00:00 WIB</sub>
