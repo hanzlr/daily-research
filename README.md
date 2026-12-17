@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development | Mantas Mazeika et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.27214v1) |
-| DeFormer: Latent-Based Music Source Separation Beyond Four Stems | Or Tal et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.27220v1) |
-| Sampling-Based Motion Replanning for End-to-End Autonomous Driving | Yuhong Jiang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26754v1) |
-| Theta: A Foundation Model of Neural Networks | Boris Knyazev et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.25075v1) |
-| SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar | Jan Steckel | 2026 | [📄 Read](http://arxiv.org/abs/2612.26667v1) |
-| Think Outside the Blocks: Generating Custom End-to-End Transceiver Links | Priam Alataris et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21219v1) |
-| Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales | Ribka Tiruneh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.25084v1) |
-| Efficient Graph-based Tactile Processing with Canonical Marker Coding | Kaichen Shi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26967v1) |
+| HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services | Ruijun Deng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26761v1) |
+| Graph-Based Representation and Similarity Matching of C Programs with ACSL Specifications | Arshad Beg | 2026 | [📄 Read](http://arxiv.org/abs/2612.26414v1) |
 | Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops | Zhonghao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26944v1) |
-| $h$-Adaptive Robust Variational Physics Informed Neural Networks | Maciej Paszyński et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26094v1) |
+| Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation | Chao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.27215v1) |
+| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
+| Semantics over structure - on the importance of Grounding Concept Embeddings | Davide Cavicchini et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26993v1) |
+| Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity | Tom Hickling et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.27198v1) |
+| One-Shot Collaborative Learning via Generative Data Synthesis | William Weijia Zheng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.23079v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
+| Optimal Boolean Rule Sets via Cover-Based Branch-and-Price | Quoc-Khang Tran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26409v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 18 December 2026, 00:00 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 18 December 2026, 01:10 WIB</sub>
