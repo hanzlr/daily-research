@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Friday, 18 December 2026
+## 🗓️ Saturday, 19 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services | Ruijun Deng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26761v1) |
-| Graph-Based Representation and Similarity Matching of C Programs with ACSL Specifications | Arshad Beg | 2026 | [📄 Read](http://arxiv.org/abs/2612.26414v1) |
-| Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops | Zhonghao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26944v1) |
-| Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation | Chao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.27215v1) |
 | Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
-| Semantics over structure - on the importance of Grounding Concept Embeddings | Davide Cavicchini et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26993v1) |
-| Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity | Tom Hickling et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.27198v1) |
-| One-Shot Collaborative Learning via Generative Data Synthesis | William Weijia Zheng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.23079v1) |
+| EgoCraft: A Recipe for Turning Human Experience into Robot Skills | Yan Huang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29351v1) |
+| Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery | Tim Redick et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26813v1) |
+| Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control | Matteo Facchino et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28455v1) |
+| On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs | Elia Cereda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28663v1) |
+| Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation | Chaoyue Fei et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28982v1) |
+| Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact | Mengduo Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20256v1) |
 | Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
-| Optimal Boolean Rule Sets via Cover-Based Branch-and-Price | Quoc-Khang Tran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26409v1) |
+| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
+| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 18 December 2026, 01:10 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 19 December 2026, 00:57 WIB</sub>

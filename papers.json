@@ -1,51 +1,45 @@
 [
   {
-    "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
-    "author": "Ruijun Deng et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26761v1"
-  },
-  {
-    "title": "Graph-Based Representation and Similarity Matching of C Programs with ACSL Specifications",
-    "author": "Arshad Beg",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26414v1"
-  },
-  {
-    "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
-    "author": "Zhonghao Liu et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26944v1"
-  },
-  {
-    "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-    "author": "Chao Liu et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.27215v1"
-  },
-  {
     "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
     "author": "Aria Dadnavi et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2611.22852v1"
   },
   {
-    "title": "Semantics over structure - on the importance of Grounding Concept Embeddings",
-    "author": "Davide Cavicchini et al.",
+    "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+    "author": "Yan Huang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26993v1"
+    "url": "http://arxiv.org/abs/2612.29351v1"
   },
   {
-    "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
-    "author": "Tom Hickling et al.",
+    "title": "Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery",
+    "author": "Tim Redick et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.27198v1"
+    "url": "http://arxiv.org/abs/2612.26813v1"
   },
   {
-    "title": "One-Shot Collaborative Learning via Generative Data Synthesis",
-    "author": "William Weijia Zheng et al.",
+    "title": "Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control",
+    "author": "Matteo Facchino et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.23079v1"
+    "url": "http://arxiv.org/abs/2612.28455v1"
+  },
+  {
+    "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
+    "author": "Elia Cereda et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.28663v1"
+  },
+  {
+    "title": "Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation",
+    "author": "Chaoyue Fei et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.28982v1"
+  },
+  {
+    "title": "Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact",
+    "author": "Mengduo Zhu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.20256v1"
   },
   {
     "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
@@ -54,9 +48,15 @@
     "url": "http://arxiv.org/abs/2612.08262v1"
   },
   {
-    "title": "Optimal Boolean Rule Sets via Cover-Based Branch-and-Price",
-    "author": "Quoc-Khang Tran et al.",
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "author": "Bert Pyck et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26409v1"
+    "url": "http://arxiv.org/abs/2612.26533v1"
+  },
+  {
+    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
+    "author": "Marko Kozlov et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.24219v1"
   }
 ]
