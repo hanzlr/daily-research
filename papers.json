@@ -1,33 +1,15 @@
 [
   {
-    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
-    "author": "Aria Dadnavi et al.",
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "author": "Bert Pyck et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2611.22852v1"
+    "url": "http://arxiv.org/abs/2612.26533v1"
   },
   {
-    "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
-    "author": "Yan Huang et al.",
+    "title": "Hybrid Analytic Differentiability for Physics Simulation",
+    "author": "Eliot Xing et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29351v1"
-  },
-  {
-    "title": "Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery",
-    "author": "Tim Redick et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26813v1"
-  },
-  {
-    "title": "Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control",
-    "author": "Matteo Facchino et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.28455v1"
-  },
-  {
-    "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
-    "author": "Elia Cereda et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.28663v1"
+    "url": "http://arxiv.org/abs/2612.29429v1"
   },
   {
     "title": "Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation",
@@ -36,27 +18,45 @@
     "url": "http://arxiv.org/abs/2612.28982v1"
   },
   {
-    "title": "Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact",
-    "author": "Mengduo Zhu et al.",
+    "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+    "author": "Yan Huang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.20256v1"
+    "url": "http://arxiv.org/abs/2612.29351v1"
   },
   {
-    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
-    "author": "Ana Clara P. Gonçalves et al.",
+    "title": "Some Robots Downstairs: Do robots have a place in Sterile Processing?",
+    "author": "Raghavasimhan Sankaranarayanan et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08262v1"
+    "url": "http://arxiv.org/abs/2612.29047v1"
   },
   {
-    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
-    "author": "Bert Pyck et al.",
+    "title": "Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control",
+    "author": "Matteo Facchino et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26533v1"
+    "url": "http://arxiv.org/abs/2612.28455v1"
   },
   {
-    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
-    "author": "Marko Kozlov et al.",
+    "title": "UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management",
+    "author": "Hyungjun Ha et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24219v1"
+    "url": "http://arxiv.org/abs/2612.17790v1"
+  },
+  {
+    "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
+    "author": "Elia Cereda et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.28663v1"
+  },
+  {
+    "title": "The Bend Is in the Data: LiDAR Beam Elevation Errors in Six Public Datasets, Estimated from Gravity",
+    "author": "Jose Luis Blanco-Claraco",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.28101v1"
+  },
+  {
+    "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+    "author": "Shravan Venkatraman et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.29447v1"
   }
 ]
