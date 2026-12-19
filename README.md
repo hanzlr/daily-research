@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
-| Hybrid Analytic Differentiability for Physics Simulation | Eliot Xing et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29429v1) |
-| Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation | Chaoyue Fei et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28982v1) |
-| EgoCraft: A Recipe for Turning Human Experience into Robot Skills | Yan Huang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29351v1) |
-| Some Robots Downstairs: Do robots have a place in Sterile Processing? | Raghavasimhan Sankaranarayanan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29047v1) |
-| Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control | Matteo Facchino et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28455v1) |
-| UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management | Hyungjun Ha et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17790v1) |
-| On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs | Elia Cereda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28663v1) |
-| The Bend Is in the Data: LiDAR Beam Elevation Errors in Six Public Datasets, Estimated from Gravity | Jose Luis Blanco-Claraco | 2026 | [📄 Read](http://arxiv.org/abs/2612.28101v1) |
+| Life in Higher Dimensions | Adidev Jhunjhunwala et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29177v1) |
+| SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning | Zinan Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28804v1) |
+| Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion | Nazanin Ahmadi Daryakenari et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29153v1) |
+| Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes | Zehao Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29435v1) |
+| Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden | Adilet Metinov | 2026 | [📄 Read](http://arxiv.org/abs/2612.29300v1) |
+| Joint Discrete Diffusion | Andreas Bjerregaard et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29437v1) |
 | Self-Sparsifying Representations in Joint-Embedding Predictive Architectures | Shravan Venkatraman et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29447v1) |
+| Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint | Puyu Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29385v1) |
+| Hybrid Analytic Differentiability for Physics Simulation | Eliot Xing et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29429v1) |
+| Entropy-Weighted Window Coverage for Auditing Language Model Watermarks | Jun Yang | 2026 | [📄 Read](http://arxiv.org/abs/2612.29372v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 19 December 2026, 02:29 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 19 December 2026, 10:40 WIB</sub>
