@@ -1,27 +1,21 @@
 [
   {
-    "title": "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning",
-    "author": "Georg Thamer Francis et al.",
+    "title": "Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems",
+    "author": "Esa Apriaskar et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.17175v1"
+    "url": "http://arxiv.org/abs/2612.28538v1"
   },
   {
-    "title": "UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management",
-    "author": "Hyungjun Ha et al.",
+    "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+    "author": "Fanzhe Yan et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.17790v1"
+    "url": "http://arxiv.org/abs/2612.29397v1"
   },
   {
-    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
-    "author": "Athanasios Zeris",
+    "title": "CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image",
+    "author": "Paul Borne Pons et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.27499v1"
-  },
-  {
-    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
-    "author": "Aeshah Alsughayyir et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.21325v1"
+    "url": "http://arxiv.org/abs/2612.29328v1"
   },
   {
     "title": "Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact",
@@ -30,33 +24,39 @@
     "url": "http://arxiv.org/abs/2612.20256v1"
   },
   {
-    "title": "Iditarod: What Makes a Good Distributed Trace Representation?",
-    "author": "Hugo Miccinilli et al.",
+    "title": "One-Shot Collaborative Learning via Generative Data Synthesis",
+    "author": "William Weijia Zheng et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29133v1"
+    "url": "http://arxiv.org/abs/2612.23079v1"
   },
   {
-    "title": "Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One",
-    "author": "Yoel Rodrigues et al.",
+    "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+    "author": "Shravan Venkatraman et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24445v2"
+    "url": "http://arxiv.org/abs/2612.29447v1"
   },
   {
-    "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
-    "author": "Elia Cereda et al.",
+    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
+    "author": "Marko Kozlov et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.28663v1"
+    "url": "http://arxiv.org/abs/2612.24219v1"
   },
   {
-    "title": "MultiProjHD: Projection-Aligned Unsupervised HDC Ensembles for Efficient Edge Inference",
-    "author": "Siddharth Sharma et al.",
+    "title": "Hybrid Analytic Differentiability for Physics Simulation",
+    "author": "Eliot Xing et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29011v1"
+    "url": "http://arxiv.org/abs/2612.29429v1"
   },
   {
-    "title": "Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery",
-    "author": "Tim Redick et al.",
+    "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
+    "author": "Zhonghao Liu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26813v1"
+    "url": "http://arxiv.org/abs/2612.26944v1"
+  },
+  {
+    "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+    "author": "Matthew Gombolay",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.29398v1"
   }
 ]
