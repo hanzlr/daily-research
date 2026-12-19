@@ -1,62 +1,62 @@
 [
   {
-    "title": "Life in Higher Dimensions",
-    "author": "Adidev Jhunjhunwala et al.",
+    "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
+    "author": "Johan Fredin Haslum et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29177v1"
+    "url": "http://arxiv.org/abs/2612.29218v1"
   },
   {
-    "title": "SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning",
-    "author": "Zinan Liu et al.",
+    "title": "The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence",
+    "author": "Saleh Sadeghi Gougheri et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.28804v1"
+    "url": "http://arxiv.org/abs/2612.28845v1"
   },
   {
-    "title": "Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion",
-    "author": "Nazanin Ahmadi Daryakenari et al.",
+    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
+    "author": "Chunyi Ma et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29153v1"
+    "url": "http://arxiv.org/abs/2612.10973v1"
   },
   {
-    "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-    "author": "Zehao Chen et al.",
+    "title": "Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems",
+    "author": "Hediyeh Soltanizadeh et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29435v1"
+    "url": "http://arxiv.org/abs/2612.03625v1"
   },
   {
-    "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
-    "author": "Adilet Metinov",
+    "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
+    "author": "Ruijun Deng et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29300v1"
+    "url": "http://arxiv.org/abs/2612.26761v1"
   },
   {
-    "title": "Joint Discrete Diffusion",
-    "author": "Andreas Bjerregaard et al.",
+    "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
+    "author": "Tharun Kumar Korine Palli et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29437v1"
+    "url": "http://arxiv.org/abs/2612.19471v1"
   },
   {
-    "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-    "author": "Shravan Venkatraman et al.",
+    "title": "Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One",
+    "author": "Yoel Rodrigues et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29447v1"
+    "url": "http://arxiv.org/abs/2612.24445v2"
   },
   {
-    "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
-    "author": "Puyu Wang et al.",
+    "title": "Think Outside the Blocks: Generating Custom End-to-End Transceiver Links",
+    "author": "Priam Alataris et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29385v1"
+    "url": "http://arxiv.org/abs/2612.21219v1"
   },
   {
-    "title": "Hybrid Analytic Differentiability for Physics Simulation",
-    "author": "Eliot Xing et al.",
+    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
+    "author": "Aeshah Alsughayyir et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29429v1"
+    "url": "http://arxiv.org/abs/2612.21325v1"
   },
   {
-    "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
-    "author": "Jun Yang",
+    "title": "Iditarod: What Makes a Good Distributed Trace Representation?",
+    "author": "Hugo Miccinilli et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29372v1"
+    "url": "http://arxiv.org/abs/2612.29133v1"
   }
 ]
