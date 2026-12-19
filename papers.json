@@ -1,51 +1,21 @@
 [
   {
-    "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
-    "author": "Johan Fredin Haslum et al.",
+    "title": "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning",
+    "author": "Georg Thamer Francis et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29218v1"
+    "url": "http://arxiv.org/abs/2612.17175v1"
   },
   {
-    "title": "The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence",
-    "author": "Saleh Sadeghi Gougheri et al.",
+    "title": "UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management",
+    "author": "Hyungjun Ha et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.28845v1"
+    "url": "http://arxiv.org/abs/2612.17790v1"
   },
   {
-    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
-    "author": "Chunyi Ma et al.",
+    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
+    "author": "Athanasios Zeris",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.10973v1"
-  },
-  {
-    "title": "Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems",
-    "author": "Hediyeh Soltanizadeh et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.03625v1"
-  },
-  {
-    "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
-    "author": "Ruijun Deng et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26761v1"
-  },
-  {
-    "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
-    "author": "Tharun Kumar Korine Palli et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.19471v1"
-  },
-  {
-    "title": "Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One",
-    "author": "Yoel Rodrigues et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24445v2"
-  },
-  {
-    "title": "Think Outside the Blocks: Generating Custom End-to-End Transceiver Links",
-    "author": "Priam Alataris et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.21219v1"
+    "url": "http://arxiv.org/abs/2612.27499v1"
   },
   {
     "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
@@ -54,9 +24,39 @@
     "url": "http://arxiv.org/abs/2612.21325v1"
   },
   {
+    "title": "Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact",
+    "author": "Mengduo Zhu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.20256v1"
+  },
+  {
     "title": "Iditarod: What Makes a Good Distributed Trace Representation?",
     "author": "Hugo Miccinilli et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2612.29133v1"
+  },
+  {
+    "title": "Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One",
+    "author": "Yoel Rodrigues et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.24445v2"
+  },
+  {
+    "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
+    "author": "Elia Cereda et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.28663v1"
+  },
+  {
+    "title": "MultiProjHD: Projection-Aligned Unsupervised HDC Ensembles for Efficient Edge Inference",
+    "author": "Siddharth Sharma et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.29011v1"
+  },
+  {
+    "title": "Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery",
+    "author": "Tim Redick et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.26813v1"
   }
 ]

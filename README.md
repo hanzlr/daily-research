@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Saturday, 19 December 2026
+## 🗓️ Sunday, 20 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| MisLocus: A single-cell imaging benchmark for protein mislocalization | Johan Fredin Haslum et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29218v1) |
-| The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence | Saleh Sadeghi Gougheri et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28845v1) |
-| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
-| Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03625v1) |
-| HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services | Ruijun Deng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26761v1) |
-| The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale? | Tharun Kumar Korine Palli et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.19471v1) |
-| Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One | Yoel Rodrigues et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24445v2) |
-| Think Outside the Blocks: Generating Custom End-to-End Transceiver Links | Priam Alataris et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21219v1) |
+| Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning | Georg Thamer Francis et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17175v1) |
+| UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management | Hyungjun Ha et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17790v1) |
+| Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells | Athanasios Zeris | 2026 | [📄 Read](http://arxiv.org/abs/2612.27499v1) |
 | Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents | Aeshah Alsughayyir et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21325v1) |
+| Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact | Mengduo Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20256v1) |
 | Iditarod: What Makes a Good Distributed Trace Representation? | Hugo Miccinilli et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29133v1) |
+| Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One | Yoel Rodrigues et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24445v2) |
+| On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs | Elia Cereda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28663v1) |
+| MultiProjHD: Projection-Aligned Unsupervised HDC Ensembles for Efficient Edge Inference | Siddharth Sharma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29011v1) |
+| Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery | Tim Redick et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26813v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 19 December 2026, 12:55 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 20 December 2026, 00:25 WIB</sub>
