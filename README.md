@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Sunday, 20 December 2026
+## 🗓️ Monday, 21 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells | Athanasios Zeris | 2026 | [📄 Read](http://arxiv.org/abs/2612.27499v1) |
-| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
-| Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact | Mengduo Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20256v1) |
-| PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing | Tianchen Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22668v1) |
-| Self-Sparsifying Representations in Joint-Embedding Predictive Architectures | Shravan Venkatraman et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29447v1) |
-| Decoupled Conservation Flow Matching for Ambiguous Inverse Problems on Physical Networks | Yunxiao Liang | 2026 | [📄 Read](http://arxiv.org/abs/2612.27854v1) |
-| Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems | Esa Apriaskar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28538v1) |
-| Probabilistic Estimation of Vehicle Speed for Autonomous Vehicles using Deep Kernel Learning | Esa Apriaskar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28453v1) |
-| CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image | Paul Borne Pons et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29328v1) |
-| Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes | Zehao Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29435v1) |
+| ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments | Haoyuan Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28817v1) |
+| Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden | Adilet Metinov | 2026 | [📄 Read](http://arxiv.org/abs/2612.29300v1) |
+| SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation | Nilay Kushawaha et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28667v1) |
+| Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint | Puyu Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29385v1) |
+| The Bend Is in the Data: LiDAR Beam Elevation Errors in Six Public Datasets, Estimated from Gravity | Jose Luis Blanco-Claraco | 2026 | [📄 Read](http://arxiv.org/abs/2612.28101v1) |
+| WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming | Ziqian Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29333v1) |
+| On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs | Elia Cereda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28663v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
+| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
+| UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management | Hyungjun Ha et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.17790v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 20 December 2026, 10:23 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 21 December 2026, 00:35 WIB</sub>

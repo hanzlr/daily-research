@@ -1,62 +1,62 @@
 [
   {
-    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
-    "author": "Athanasios Zeris",
+    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "author": "Haoyuan Chen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.27499v1"
+    "url": "http://arxiv.org/abs/2612.28817v1"
   },
   {
-    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
-    "author": "Marko Kozlov et al.",
+    "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+    "author": "Adilet Metinov",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24219v1"
+    "url": "http://arxiv.org/abs/2612.29300v1"
   },
   {
-    "title": "Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact",
-    "author": "Mengduo Zhu et al.",
+    "title": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation",
+    "author": "Nilay Kushawaha et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.20256v1"
+    "url": "http://arxiv.org/abs/2612.28667v1"
   },
   {
-    "title": "PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing",
-    "author": "Tianchen Ma et al.",
+    "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
+    "author": "Puyu Wang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.22668v1"
+    "url": "http://arxiv.org/abs/2612.29385v1"
   },
   {
-    "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-    "author": "Shravan Venkatraman et al.",
+    "title": "The Bend Is in the Data: LiDAR Beam Elevation Errors in Six Public Datasets, Estimated from Gravity",
+    "author": "Jose Luis Blanco-Claraco",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29447v1"
+    "url": "http://arxiv.org/abs/2612.28101v1"
   },
   {
-    "title": "Decoupled Conservation Flow Matching for Ambiguous Inverse Problems on Physical Networks",
-    "author": "Yunxiao Liang",
+    "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
+    "author": "Ziqian Wang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.27854v1"
+    "url": "http://arxiv.org/abs/2612.29333v1"
   },
   {
-    "title": "Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems",
-    "author": "Esa Apriaskar et al.",
+    "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
+    "author": "Elia Cereda et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.28538v1"
+    "url": "http://arxiv.org/abs/2612.28663v1"
   },
   {
-    "title": "Probabilistic Estimation of Vehicle Speed for Autonomous Vehicles using Deep Kernel Learning",
-    "author": "Esa Apriaskar et al.",
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.28453v1"
+    "url": "http://arxiv.org/abs/2612.08262v1"
   },
   {
-    "title": "CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image",
-    "author": "Paul Borne Pons et al.",
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29328v1"
+    "url": "http://arxiv.org/abs/2612.00413v1"
   },
   {
-    "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-    "author": "Zehao Chen et al.",
+    "title": "UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management",
+    "author": "Hyungjun Ha et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29435v1"
+    "url": "http://arxiv.org/abs/2612.17790v1"
   }
 ]
