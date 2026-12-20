@@ -1,51 +1,27 @@
 [
   {
-    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-    "author": "Haoyuan Chen et al.",
+    "title": "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning",
+    "author": "Georg Thamer Francis et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.28817v1"
+    "url": "http://arxiv.org/abs/2612.17175v1"
   },
   {
-    "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
-    "author": "Adilet Metinov",
+    "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
+    "author": "Zhonghao Liu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29300v1"
+    "url": "http://arxiv.org/abs/2612.26944v1"
   },
   {
-    "title": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation",
-    "author": "Nilay Kushawaha et al.",
+    "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
+    "author": "Tharun Kumar Korine Palli et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.28667v1"
+    "url": "http://arxiv.org/abs/2612.19471v1"
   },
   {
-    "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
-    "author": "Puyu Wang et al.",
+    "title": "One-Shot Collaborative Learning via Generative Data Synthesis",
+    "author": "William Weijia Zheng et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29385v1"
-  },
-  {
-    "title": "The Bend Is in the Data: LiDAR Beam Elevation Errors in Six Public Datasets, Estimated from Gravity",
-    "author": "Jose Luis Blanco-Claraco",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.28101v1"
-  },
-  {
-    "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
-    "author": "Ziqian Wang et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29333v1"
-  },
-  {
-    "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
-    "author": "Elia Cereda et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.28663v1"
-  },
-  {
-    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
-    "author": "Ana Clara P. Gonçalves et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08262v1"
+    "url": "http://arxiv.org/abs/2612.23079v1"
   },
   {
     "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
@@ -54,9 +30,33 @@
     "url": "http://arxiv.org/abs/2612.00413v1"
   },
   {
-    "title": "UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management",
-    "author": "Hyungjun Ha et al.",
+    "title": "Hybrid Analytic Differentiability for Physics Simulation",
+    "author": "Eliot Xing et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.17790v1"
+    "url": "http://arxiv.org/abs/2612.29429v1"
+  },
+  {
+    "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+    "author": "Zehao Chen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.29435v1"
+  },
+  {
+    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
+    "author": "Aria Dadnavi et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2611.22852v1"
+  },
+  {
+    "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
+    "author": "Ruijun Deng et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.26761v1"
+  },
+  {
+    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
+    "author": "Aeshah Alsughayyir et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21325v1"
   }
 ]
