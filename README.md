@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems | Esa Apriaskar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28538v1) |
-| EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration | Fanzhe Yan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29397v1) |
-| CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image | Paul Borne Pons et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29328v1) |
-| Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact | Mengduo Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20256v1) |
-| One-Shot Collaborative Learning via Generative Data Synthesis | William Weijia Zheng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.23079v1) |
-| Self-Sparsifying Representations in Joint-Embedding Predictive Architectures | Shravan Venkatraman et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29447v1) |
+| Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells | Athanasios Zeris | 2026 | [📄 Read](http://arxiv.org/abs/2612.27499v1) |
 | Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
-| Hybrid Analytic Differentiability for Physics Simulation | Eliot Xing et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29429v1) |
-| Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops | Zhonghao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26944v1) |
-| Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt | Matthew Gombolay | 2026 | [📄 Read](http://arxiv.org/abs/2612.29398v1) |
+| Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact | Mengduo Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.20256v1) |
+| PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing | Tianchen Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22668v1) |
+| Self-Sparsifying Representations in Joint-Embedding Predictive Architectures | Shravan Venkatraman et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29447v1) |
+| Decoupled Conservation Flow Matching for Ambiguous Inverse Problems on Physical Networks | Yunxiao Liang | 2026 | [📄 Read](http://arxiv.org/abs/2612.27854v1) |
+| Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems | Esa Apriaskar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28538v1) |
+| Probabilistic Estimation of Vehicle Speed for Autonomous Vehicles using Deep Kernel Learning | Esa Apriaskar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28453v1) |
+| CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image | Paul Borne Pons et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29328v1) |
+| Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes | Zehao Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29435v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 20 December 2026, 01:59 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 20 December 2026, 10:23 WIB</sub>

@@ -1,39 +1,9 @@
 [
   {
-    "title": "Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems",
-    "author": "Esa Apriaskar et al.",
+    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
+    "author": "Athanasios Zeris",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.28538v1"
-  },
-  {
-    "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
-    "author": "Fanzhe Yan et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29397v1"
-  },
-  {
-    "title": "CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image",
-    "author": "Paul Borne Pons et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29328v1"
-  },
-  {
-    "title": "Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact",
-    "author": "Mengduo Zhu et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.20256v1"
-  },
-  {
-    "title": "One-Shot Collaborative Learning via Generative Data Synthesis",
-    "author": "William Weijia Zheng et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.23079v1"
-  },
-  {
-    "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-    "author": "Shravan Venkatraman et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29447v1"
+    "url": "http://arxiv.org/abs/2612.27499v1"
   },
   {
     "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
@@ -42,21 +12,51 @@
     "url": "http://arxiv.org/abs/2612.24219v1"
   },
   {
-    "title": "Hybrid Analytic Differentiability for Physics Simulation",
-    "author": "Eliot Xing et al.",
+    "title": "Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact",
+    "author": "Mengduo Zhu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29429v1"
+    "url": "http://arxiv.org/abs/2612.20256v1"
   },
   {
-    "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
-    "author": "Zhonghao Liu et al.",
+    "title": "PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing",
+    "author": "Tianchen Ma et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26944v1"
+    "url": "http://arxiv.org/abs/2612.22668v1"
   },
   {
-    "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
-    "author": "Matthew Gombolay",
+    "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+    "author": "Shravan Venkatraman et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29398v1"
+    "url": "http://arxiv.org/abs/2612.29447v1"
+  },
+  {
+    "title": "Decoupled Conservation Flow Matching for Ambiguous Inverse Problems on Physical Networks",
+    "author": "Yunxiao Liang",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.27854v1"
+  },
+  {
+    "title": "Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems",
+    "author": "Esa Apriaskar et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.28538v1"
+  },
+  {
+    "title": "Probabilistic Estimation of Vehicle Speed for Autonomous Vehicles using Deep Kernel Learning",
+    "author": "Esa Apriaskar et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.28453v1"
+  },
+  {
+    "title": "CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image",
+    "author": "Paul Borne Pons et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.29328v1"
+  },
+  {
+    "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+    "author": "Zehao Chen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.29435v1"
   }
 ]
