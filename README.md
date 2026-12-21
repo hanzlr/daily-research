@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall | Karol Musielinski et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31335v1) |
-| Life in Higher Dimensions | Adidev Jhunjhunwala et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29177v1) |
-| Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion | Nazanin Ahmadi Daryakenari et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29153v1) |
-| Aligning and Folding: What Networks Do Before They Learn | Jingchuan Xiao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28867v1) |
-| HeyCine: Language-Directed Embodied Cinematography via Progress-Grounded Relational Control | Kui Wu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.30436v1) |
-| Physiological world models need an explicit model of observation | Nicholas Konz et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31082v1) |
-| A Competitive Mean Absolute Error Does Not Demonstrate Localization: Control Protocol and Benchmarks for Sensor-Agnostic Underwater Acoustic Localization With Prior-Data Fitted Networks | Fernando Fernández Salvador et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31029v1) |
-| REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials | Johannes Hechtl et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.30665v1) |
-| PTZ Camera-Based UAV Localisation Using Pretrained Siamese Visual Networks and Geometric Modelling | Xueyan Oh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.30378v1) |
-| History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models | Pascal Nsunba Kanuayi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29743v1) |
+| ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments | Haoyuan Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28817v1) |
+| Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops | Zhonghao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26944v1) |
+| Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03625v1) |
+| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
+| HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services | Ruijun Deng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26761v1) |
+| Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents | Aeshah Alsughayyir et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21325v1) |
+| CaRP: Confidence and Reliability in Parsing | Morgan Fung et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31361v1) |
+| WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming | Ziqian Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29333v1) |
+| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
+| WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion | Kiet A. Nguyen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31360v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 22 December 2026, 04:24 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 22 December 2026, 05:22 WIB</sub>

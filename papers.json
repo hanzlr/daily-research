@@ -1,62 +1,62 @@
 [
   {
-    "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
-    "author": "Karol Musielinski et al.",
+    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "author": "Haoyuan Chen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.31335v1"
+    "url": "http://arxiv.org/abs/2612.28817v1"
   },
   {
-    "title": "Life in Higher Dimensions",
-    "author": "Adidev Jhunjhunwala et al.",
+    "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
+    "author": "Zhonghao Liu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29177v1"
+    "url": "http://arxiv.org/abs/2612.26944v1"
   },
   {
-    "title": "Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion",
-    "author": "Nazanin Ahmadi Daryakenari et al.",
+    "title": "Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems",
+    "author": "Hediyeh Soltanizadeh et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29153v1"
+    "url": "http://arxiv.org/abs/2612.03625v1"
   },
   {
-    "title": "Aligning and Folding: What Networks Do Before They Learn",
-    "author": "Jingchuan Xiao et al.",
+    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
+    "author": "Chunyi Ma et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.28867v1"
+    "url": "http://arxiv.org/abs/2612.10973v1"
   },
   {
-    "title": "HeyCine: Language-Directed Embodied Cinematography via Progress-Grounded Relational Control",
-    "author": "Kui Wu et al.",
+    "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
+    "author": "Ruijun Deng et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.30436v1"
+    "url": "http://arxiv.org/abs/2612.26761v1"
   },
   {
-    "title": "Physiological world models need an explicit model of observation",
-    "author": "Nicholas Konz et al.",
+    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
+    "author": "Aeshah Alsughayyir et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.31082v1"
+    "url": "http://arxiv.org/abs/2612.21325v1"
   },
   {
-    "title": "A Competitive Mean Absolute Error Does Not Demonstrate Localization: Control Protocol and Benchmarks for Sensor-Agnostic Underwater Acoustic Localization With Prior-Data Fitted Networks",
-    "author": "Fernando Fernández Salvador et al.",
+    "title": "CaRP: Confidence and Reliability in Parsing",
+    "author": "Morgan Fung et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.31029v1"
+    "url": "http://arxiv.org/abs/2612.31361v1"
   },
   {
-    "title": "REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials",
-    "author": "Johannes Hechtl et al.",
+    "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
+    "author": "Ziqian Wang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.30665v1"
+    "url": "http://arxiv.org/abs/2612.29333v1"
   },
   {
-    "title": "PTZ Camera-Based UAV Localisation Using Pretrained Siamese Visual Networks and Geometric Modelling",
-    "author": "Xueyan Oh et al.",
+    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
+    "author": "Adrian Büning et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.30378v1"
+    "url": "http://arxiv.org/abs/2612.08951v1"
   },
   {
-    "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
-    "author": "Pascal Nsunba Kanuayi et al.",
+    "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+    "author": "Kiet A. Nguyen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29743v1"
+    "url": "http://arxiv.org/abs/2612.31360v1"
   }
 ]
