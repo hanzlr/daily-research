@@ -1,39 +1,9 @@
 [
   {
-    "title": "Think Outside the Blocks: Generating Custom End-to-End Transceiver Links",
-    "author": "Priam Alataris et al.",
+    "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
+    "author": "Swagatika Sahoo et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.21219v1"
-  },
-  {
-    "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
-    "author": "Ruijun Deng et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26761v1"
-  },
-  {
-    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-    "author": "Haoyuan Chen et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.28817v1"
-  },
-  {
-    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
-    "author": "Saad Kabir Uddin et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.00413v1"
-  },
-  {
-    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
-    "author": "Adrian Büning et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08951v1"
-  },
-  {
-    "title": "Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems",
-    "author": "Hediyeh Soltanizadeh et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.03625v1"
+    "url": "http://arxiv.org/abs/2612.31308v1"
   },
   {
     "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
@@ -42,21 +12,51 @@
     "url": "http://arxiv.org/abs/2612.26533v1"
   },
   {
-    "title": "ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation",
-    "author": "Fangcheng Jin et al.",
+    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
+    "author": "Athanasios Zeris",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29589v1"
+    "url": "http://arxiv.org/abs/2612.27499v1"
   },
   {
-    "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
-    "author": "Ziqian Wang et al.",
+    "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+    "author": "Jason Z. Kim et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29333v1"
+    "url": "http://arxiv.org/abs/2612.31348v1"
   },
   {
-    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
-    "author": "Chunyi Ma et al.",
+    "title": "Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact",
+    "author": "Mengduo Zhu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.10973v1"
+    "url": "http://arxiv.org/abs/2612.20256v1"
+  },
+  {
+    "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach",
+    "author": "Mikele Gajda et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.31324v1"
+  },
+  {
+    "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+    "author": "Maria-Florina Balcan et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.31309v1"
+  },
+  {
+    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
+    "author": "Marko Kozlov et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.24219v1"
+  },
+  {
+    "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+    "author": "Kiet A. Nguyen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.31360v1"
+  },
+  {
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.00413v1"
   }
 ]
