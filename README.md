@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| PTZ Camera-Based UAV Localisation Using Pretrained Siamese Visual Networks and Geometric Modelling | Xueyan Oh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.30378v1) |
-| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
-| Technical Report of Mobile Manipulator Robot for Industrial Environments | Aria Dadnavi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2611.22852v1) |
-| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
-| Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops | Zhonghao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26944v1) |
-| ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation | Fangcheng Jin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29589v1) |
+| One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall | Karol Musielinski et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31335v1) |
+| Life in Higher Dimensions | Adidev Jhunjhunwala et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29177v1) |
+| Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion | Nazanin Ahmadi Daryakenari et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29153v1) |
+| Aligning and Folding: What Networks Do Before They Learn | Jingchuan Xiao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28867v1) |
+| HeyCine: Language-Directed Embodied Cinematography via Progress-Grounded Relational Control | Kui Wu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.30436v1) |
+| Physiological world models need an explicit model of observation | Nicholas Konz et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31082v1) |
+| A Competitive Mean Absolute Error Does Not Demonstrate Localization: Control Protocol and Benchmarks for Sensor-Agnostic Underwater Acoustic Localization With Prior-Data Fitted Networks | Fernando Fernández Salvador et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31029v1) |
 | REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials | Johannes Hechtl et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.30665v1) |
-| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
-| IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication | Swagatika Sahoo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31308v1) |
-| Think Outside the Blocks: Generating Custom End-to-End Transceiver Links | Priam Alataris et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21219v1) |
+| PTZ Camera-Based UAV Localisation Using Pretrained Siamese Visual Networks and Geometric Modelling | Xueyan Oh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.30378v1) |
+| History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models | Pascal Nsunba Kanuayi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29743v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 22 December 2026, 03:00 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 22 December 2026, 04:24 WIB</sub>
