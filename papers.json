@@ -1,33 +1,27 @@
 [
   {
-    "title": "Incoherent Feedback: Eliminating Residual-Stream Massive Activations in Orthogonalized Pretraining",
-    "author": "Peng Xu et al.",
+    "title": "PTZ Camera-Based UAV Localisation Using Pretrained Siamese Visual Networks and Geometric Modelling",
+    "author": "Xueyan Oh et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.31016v1"
+    "url": "http://arxiv.org/abs/2612.30378v1"
   },
   {
-    "title": "Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems",
-    "author": "Hediyeh Soltanizadeh et al.",
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.03625v1"
+    "url": "http://arxiv.org/abs/2612.08262v1"
   },
   {
-    "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
-    "author": "Swagatika Sahoo et al.",
+    "title": "Technical Report of Mobile Manipulator Robot for Industrial Environments",
+    "author": "Aria Dadnavi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.31308v1"
+    "url": "http://arxiv.org/abs/2611.22852v1"
   },
   {
-    "title": "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics",
-    "author": "Avirup Das et al.",
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "author": "Bert Pyck et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.31136v1"
-  },
-  {
-    "title": "Musical Concepts in the Latent Space of Symbolic Music LLMs",
-    "author": "Federico Simonetta et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.30933v1"
+    "url": "http://arxiv.org/abs/2612.26533v1"
   },
   {
     "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
@@ -36,27 +30,33 @@
     "url": "http://arxiv.org/abs/2612.26944v1"
   },
   {
-    "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
-    "author": "Ruijun Deng et al.",
+    "title": "ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation",
+    "author": "Fangcheng Jin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26761v1"
+    "url": "http://arxiv.org/abs/2612.29589v1"
   },
   {
-    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
-    "author": "Aeshah Alsughayyir et al.",
+    "title": "REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials",
+    "author": "Johannes Hechtl et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.21325v1"
+    "url": "http://arxiv.org/abs/2612.30665v1"
   },
   {
-    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
-    "author": "Adrian Büning et al.",
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08951v1"
+    "url": "http://arxiv.org/abs/2612.00413v1"
   },
   {
-    "title": "Optimal Sequential Calibration",
-    "author": "Georgy Noarov",
+    "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
+    "author": "Swagatika Sahoo et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.31356v1"
+    "url": "http://arxiv.org/abs/2612.31308v1"
+  },
+  {
+    "title": "Think Outside the Blocks: Generating Custom End-to-End Transceiver Links",
+    "author": "Priam Alataris et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21219v1"
   }
 ]
