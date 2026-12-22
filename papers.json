@@ -1,62 +1,62 @@
 [
   {
-    "title": "Finite Energy and Unbounded Cumulative Reward in Sequential Decision-Making with Paid Observations",
-    "author": "Koffka Khan",
+    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
+    "author": "Athanasios Zeris",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.32837v1"
+    "url": "http://arxiv.org/abs/2612.27499v1"
   },
   {
-    "title": "RTSP-Net: RL-Based Robotic Task Sequencing for Manipulators in Obstacle-rich Environments",
-    "author": "Ishaan Mehta et al.",
+    "title": "Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution",
+    "author": "Nebiyou Yismaw et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.34494v1"
+    "url": "http://arxiv.org/abs/2612.35469v1"
   },
   {
-    "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
-    "author": "Swagatika Sahoo et al.",
+    "title": "Pick Two: Soundness, Depth, and Contraction in Learned Hamilton-Jacobi Safety Values",
+    "author": "Sebastian Theiler et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.31308v1"
+    "url": "http://arxiv.org/abs/2612.35355v1"
   },
   {
-    "title": "Toward Autonomous Navigation for Agriculture Robots in Orchard Farming",
-    "author": "Cong-Thanh Vu et al.",
+    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
+    "author": "Aeshah Alsughayyir et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.33983v1"
+    "url": "http://arxiv.org/abs/2612.21325v1"
   },
   {
-    "title": "CASTOR: Collision-Aware Sampling-based Trajectory Optimization with Replanning",
-    "author": "Manh Cuong Nguyen et al.",
+    "title": "Driving-LRM: 4D Large Reconstruction Model for Driving Scenes",
+    "author": "Junge Zhang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.34405v1"
+    "url": "http://arxiv.org/abs/2612.35513v1"
   },
   {
-    "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
-    "author": "Zhonghao Liu et al.",
+    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
+    "author": "Chunyi Ma et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26944v1"
+    "url": "http://arxiv.org/abs/2612.10973v1"
   },
   {
-    "title": "Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks",
-    "author": "Alireza Mohammadi et al.",
+    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
+    "author": "Adrian Büning et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.31686v1"
+    "url": "http://arxiv.org/abs/2612.08951v1"
   },
   {
-    "title": "Reconstruct as It Arrives: Additive Fusion for Anytime Tomographic Imaging",
-    "author": "Yuchen Yuan et al.",
+    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
+    "author": "Marko Kozlov et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.32616v1"
+    "url": "http://arxiv.org/abs/2612.24219v1"
   },
   {
-    "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
-    "author": "Ruijun Deng et al.",
+    "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
+    "author": "Eric Qu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26761v1"
+    "url": "http://arxiv.org/abs/2612.35451v1"
   },
   {
-    "title": "Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery",
-    "author": "Tim Redick et al.",
+    "title": "Touch Has Memory: Learning Shared Response Models for Few-Shot Calibration of Soft Tactile Sensors",
+    "author": "Gongbo Yang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26813v1"
+    "url": "http://arxiv.org/abs/2612.35391v1"
   }
 ]

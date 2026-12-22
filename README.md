@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Finite Energy and Unbounded Cumulative Reward in Sequential Decision-Making with Paid Observations | Koffka Khan | 2026 | [📄 Read](http://arxiv.org/abs/2612.32837v1) |
-| RTSP-Net: RL-Based Robotic Task Sequencing for Manipulators in Obstacle-rich Environments | Ishaan Mehta et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.34494v1) |
-| IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication | Swagatika Sahoo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31308v1) |
-| Toward Autonomous Navigation for Agriculture Robots in Orchard Farming | Cong-Thanh Vu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33983v1) |
-| CASTOR: Collision-Aware Sampling-based Trajectory Optimization with Replanning | Manh Cuong Nguyen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.34405v1) |
-| Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops | Zhonghao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26944v1) |
-| Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks | Alireza Mohammadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31686v1) |
-| Reconstruct as It Arrives: Additive Fusion for Anytime Tomographic Imaging | Yuchen Yuan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.32616v1) |
-| HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services | Ruijun Deng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26761v1) |
-| Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery | Tim Redick et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26813v1) |
+| Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells | Athanasios Zeris | 2026 | [📄 Read](http://arxiv.org/abs/2612.27499v1) |
+| Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution | Nebiyou Yismaw et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35469v1) |
+| Pick Two: Soundness, Depth, and Contraction in Learned Hamilton-Jacobi Safety Values | Sebastian Theiler et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35355v1) |
+| Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents | Aeshah Alsughayyir et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21325v1) |
+| Driving-LRM: 4D Large Reconstruction Model for Driving Scenes | Junge Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35513v1) |
+| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
+| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
+| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
+| $χ_0$: Empirical Laws Guide Atomistic Modeling at Scale | Eric Qu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35451v1) |
+| Touch Has Memory: Learning Shared Response Models for Few-Shot Calibration of Soft Tactile Sensors | Gongbo Yang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35391v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 22 December 2026, 14:18 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 22 December 2026, 16:41 WIB</sub>
