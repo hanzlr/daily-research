@@ -18,14 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
-| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
-| Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle | Johannes Heeg et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33201v1) |
-| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
-| Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells | Athanasios Zeris | 2026 | [📄 Read](http://arxiv.org/abs/2612.27499v1) |
-| PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing | Tianchen Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22668v1) |
-| Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03625v1) |
-| Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents | Aeshah Alsughayyir et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21325v1) |
+| Finite Energy and Unbounded Cumulative Reward in Sequential Decision-Making with Paid Observations | Koffka Khan | 2026 | [📄 Read](http://arxiv.org/abs/2612.32837v1) |
+| RTSP-Net: RL-Based Robotic Task Sequencing for Manipulators in Obstacle-rich Environments | Ishaan Mehta et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.34494v1) |
+| IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication | Swagatika Sahoo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31308v1) |
+| Toward Autonomous Navigation for Agriculture Robots in Orchard Farming | Cong-Thanh Vu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33983v1) |
+| CASTOR: Collision-Aware Sampling-based Trajectory Optimization with Replanning | Manh Cuong Nguyen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.34405v1) |
+| Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops | Zhonghao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26944v1) |
+| Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks | Alireza Mohammadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31686v1) |
+| Reconstruct as It Arrives: Additive Fusion for Anytime Tomographic Imaging | Yuchen Yuan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.32616v1) |
+| HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services | Ruijun Deng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26761v1) |
+| Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery | Tim Redick et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26813v1) |
 
 ---
 
@@ -38,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 22 December 2026, 12:18 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 22 December 2026, 14:18 WIB</sub>

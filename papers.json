@@ -1,50 +1,62 @@
 [
   {
-    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
-    "author": "Marko Kozlov et al.",
+    "title": "Finite Energy and Unbounded Cumulative Reward in Sequential Decision-Making with Paid Observations",
+    "author": "Koffka Khan",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24219v1"
+    "url": "http://arxiv.org/abs/2612.32837v1"
   },
   {
-    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
-    "author": "Adrian Büning et al.",
+    "title": "RTSP-Net: RL-Based Robotic Task Sequencing for Manipulators in Obstacle-rich Environments",
+    "author": "Ishaan Mehta et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08951v1"
+    "url": "http://arxiv.org/abs/2612.34494v1"
   },
   {
-    "title": "Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle",
-    "author": "Johannes Heeg et al.",
+    "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
+    "author": "Swagatika Sahoo et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.33201v1"
+    "url": "http://arxiv.org/abs/2612.31308v1"
   },
   {
-    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
-    "author": "Chunyi Ma et al.",
+    "title": "Toward Autonomous Navigation for Agriculture Robots in Orchard Farming",
+    "author": "Cong-Thanh Vu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.10973v1"
+    "url": "http://arxiv.org/abs/2612.33983v1"
   },
   {
-    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
-    "author": "Athanasios Zeris",
+    "title": "CASTOR: Collision-Aware Sampling-based Trajectory Optimization with Replanning",
+    "author": "Manh Cuong Nguyen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.27499v1"
+    "url": "http://arxiv.org/abs/2612.34405v1"
   },
   {
-    "title": "PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing",
-    "author": "Tianchen Ma et al.",
+    "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
+    "author": "Zhonghao Liu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.22668v1"
+    "url": "http://arxiv.org/abs/2612.26944v1"
   },
   {
-    "title": "Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems",
-    "author": "Hediyeh Soltanizadeh et al.",
+    "title": "Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks",
+    "author": "Alireza Mohammadi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.03625v1"
+    "url": "http://arxiv.org/abs/2612.31686v1"
   },
   {
-    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
-    "author": "Aeshah Alsughayyir et al.",
+    "title": "Reconstruct as It Arrives: Additive Fusion for Anytime Tomographic Imaging",
+    "author": "Yuchen Yuan et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.21325v1"
+    "url": "http://arxiv.org/abs/2612.32616v1"
+  },
+  {
+    "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
+    "author": "Ruijun Deng et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.26761v1"
+  },
+  {
+    "title": "Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery",
+    "author": "Tim Redick et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.26813v1"
   }
 ]
