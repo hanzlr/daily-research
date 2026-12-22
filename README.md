@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Tuesday, 22 December 2026
+## 🗓️ Wednesday, 23 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery | Shihe Zhou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35238v1) |
-| Touch Has Memory: Learning Shared Response Models for Few-Shot Calibration of Soft Tactile Sensors | Gongbo Yang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35391v1) |
-| PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing | Tianchen Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22668v1) |
-| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
-| Finite Energy and Unbounded Cumulative Reward in Sequential Decision-Making with Paid Observations | Koffka Khan | 2026 | [📄 Read](http://arxiv.org/abs/2612.32837v1) |
-| A Cross-Embodiment Agent for Humanoid Loco-Manipulation | Jun Xue et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35138v1) |
-| Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells | Athanasios Zeris | 2026 | [📄 Read](http://arxiv.org/abs/2612.27499v1) |
-| Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector | Remus Teodorescu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29564v1) |
-| Causal inference for ship speed-fuel elasticity: Engine rpm as an instrumental variable and counterfactual audit of fuel models | Jihwan Lee et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.34063v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
+| Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks | Alireza Mohammadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31686v1) |
+| How Expressive Are Spike-Driven Transformers? An Image-Capped Finite-Trace Analysis | Xinzhe Yuan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33955v1) |
+| PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations | Azalea Gui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.32031v1) |
 | A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
+| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
+| Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering | Yuxin Zi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35256v1) |
+| When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models | Sihang Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33343v1) |
+| CoCoTab: Learning Column Correlations to Fine-Tune Tabular Foundation Models for Insurance Classification | Binqing Wu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.34981v1) |
+| HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services | Ruijun Deng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26761v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 22 December 2026, 21:46 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 23 December 2026, 00:47 WIB</sub>
