@@ -1,62 +1,62 @@
 [
   {
-    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
-    "author": "Adrian Büning et al.",
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08951v1"
+    "url": "http://arxiv.org/abs/2612.00413v1"
   },
   {
-    "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
-    "author": "Zhonghao Liu et al.",
+    "title": "PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations",
+    "author": "Azalea Gui et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26944v1"
+    "url": "http://arxiv.org/abs/2612.32031v1"
   },
   {
-    "title": "Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle",
-    "author": "Johannes Heeg et al.",
+    "title": "Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution",
+    "author": "Nebiyou Yismaw et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.33201v1"
+    "url": "http://arxiv.org/abs/2612.35469v1"
   },
   {
-    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
-    "author": "Chunyi Ma et al.",
+    "title": "ClockRace on NeuroBench and Event Cameras: Race Levels with Learned Lag Clocks",
+    "author": "Tero Keski-Valkama",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.10973v1"
+    "url": "http://arxiv.org/abs/2612.34537v1"
   },
   {
-    "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
-    "author": "Swagatika Sahoo et al.",
+    "title": "Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector",
+    "author": "Remus Teodorescu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.31308v1"
+    "url": "http://arxiv.org/abs/2612.29564v1"
   },
   {
-    "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
-    "author": "Yuming Fu et al.",
+    "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
+    "author": "Elia Cereda et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.35038v1"
+    "url": "http://arxiv.org/abs/2612.28663v1"
   },
   {
-    "title": "Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems",
-    "author": "Hediyeh Soltanizadeh et al.",
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.03625v1"
+    "url": "http://arxiv.org/abs/2612.08262v1"
   },
   {
-    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
-    "author": "Athanasios Zeris",
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "author": "Bert Pyck et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.27499v1"
+    "url": "http://arxiv.org/abs/2612.26533v1"
   },
   {
-    "title": "RTSP-Net: RL-Based Robotic Task Sequencing for Manipulators in Obstacle-rich Environments",
-    "author": "Ishaan Mehta et al.",
+    "title": "From Black-Box Power Laws to Geometric First Principles: Deriving Neural Scaling Laws via Dynamic Extremum Mapping and Null-Space Capacity",
+    "author": "Shengjian Chen",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.34494v1"
+    "url": "http://arxiv.org/abs/2612.32998v1"
   },
   {
-    "title": "PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing",
-    "author": "Tianchen Ma et al.",
+    "title": "How Expressive Are Spike-Driven Transformers? An Image-Capped Finite-Trace Analysis",
+    "author": "Xinzhe Yuan et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.22668v1"
+    "url": "http://arxiv.org/abs/2612.33955v1"
   }
 ]
