@@ -18,15 +18,15 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
-| RTSP-Net: RL-Based Robotic Task Sequencing for Manipulators in Obstacle-rich Environments | Ishaan Mehta et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.34494v1) |
-| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
-| Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs | Marco F. da Silva et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35440v1) |
-| When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models | Sihang Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33343v1) |
-| Measuring progress in embodied AI for autonomous scientific experimentation | Yuming Fu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35038v1) |
-| ClockRace on NeuroBench and Event Cameras: Race Levels with Learned Lag Clocks | Tero Keski-Valkama | 2026 | [📄 Read](http://arxiv.org/abs/2612.34537v1) |
-| Anticipating Domain Shifts via Geometry-Guided Functional Probing | Meng Cao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35338v1) |
-| From Black-Box Power Laws to Geometric First Principles: Deriving Neural Scaling Laws via Dynamic Extremum Mapping and Null-Space Capacity | Shengjian Chen | 2026 | [📄 Read](http://arxiv.org/abs/2612.32998v1) |
+| From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery | Shihe Zhou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35238v1) |
+| Touch Has Memory: Learning Shared Response Models for Few-Shot Calibration of Soft Tactile Sensors | Gongbo Yang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35391v1) |
+| PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing | Tianchen Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.22668v1) |
+| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
+| Finite Energy and Unbounded Cumulative Reward in Sequential Decision-Making with Paid Observations | Koffka Khan | 2026 | [📄 Read](http://arxiv.org/abs/2612.32837v1) |
+| A Cross-Embodiment Agent for Humanoid Loco-Manipulation | Jun Xue et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35138v1) |
+| Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells | Athanasios Zeris | 2026 | [📄 Read](http://arxiv.org/abs/2612.27499v1) |
+| Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector | Remus Teodorescu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29564v1) |
+| Causal inference for ship speed-fuel elasticity: Engine rpm as an instrumental variable and counterfactual audit of fuel models | Jihwan Lee et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.34063v1) |
 | A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
 
 ---
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 22 December 2026, 20:30 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 22 December 2026, 21:46 WIB</sub>

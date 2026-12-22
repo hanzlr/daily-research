@@ -1,57 +1,57 @@
 [
   {
-    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
-    "author": "Saad Kabir Uddin et al.",
+    "title": "From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery",
+    "author": "Shihe Zhou et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.00413v1"
+    "url": "http://arxiv.org/abs/2612.35238v1"
   },
   {
-    "title": "RTSP-Net: RL-Based Robotic Task Sequencing for Manipulators in Obstacle-rich Environments",
-    "author": "Ishaan Mehta et al.",
+    "title": "Touch Has Memory: Learning Shared Response Models for Few-Shot Calibration of Soft Tactile Sensors",
+    "author": "Gongbo Yang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.34494v1"
+    "url": "http://arxiv.org/abs/2612.35391v1"
   },
   {
-    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
-    "author": "Ana Clara P. Gonçalves et al.",
+    "title": "PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing",
+    "author": "Tianchen Ma et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08262v1"
+    "url": "http://arxiv.org/abs/2612.22668v1"
   },
   {
-    "title": "Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs",
-    "author": "Marco F. da Silva et al.",
+    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
+    "author": "Marko Kozlov et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.35440v1"
+    "url": "http://arxiv.org/abs/2612.24219v1"
   },
   {
-    "title": "When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models",
-    "author": "Sihang Guo et al.",
+    "title": "Finite Energy and Unbounded Cumulative Reward in Sequential Decision-Making with Paid Observations",
+    "author": "Koffka Khan",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.33343v1"
+    "url": "http://arxiv.org/abs/2612.32837v1"
   },
   {
-    "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
-    "author": "Yuming Fu et al.",
+    "title": "A Cross-Embodiment Agent for Humanoid Loco-Manipulation",
+    "author": "Jun Xue et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.35038v1"
+    "url": "http://arxiv.org/abs/2612.35138v1"
   },
   {
-    "title": "ClockRace on NeuroBench and Event Cameras: Race Levels with Learned Lag Clocks",
-    "author": "Tero Keski-Valkama",
+    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
+    "author": "Athanasios Zeris",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.34537v1"
+    "url": "http://arxiv.org/abs/2612.27499v1"
   },
   {
-    "title": "Anticipating Domain Shifts via Geometry-Guided Functional Probing",
-    "author": "Meng Cao et al.",
+    "title": "Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector",
+    "author": "Remus Teodorescu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.35338v1"
+    "url": "http://arxiv.org/abs/2612.29564v1"
   },
   {
-    "title": "From Black-Box Power Laws to Geometric First Principles: Deriving Neural Scaling Laws via Dynamic Extremum Mapping and Null-Space Capacity",
-    "author": "Shengjian Chen",
+    "title": "Causal inference for ship speed-fuel elasticity: Engine rpm as an instrumental variable and counterfactual audit of fuel models",
+    "author": "Jihwan Lee et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.32998v1"
+    "url": "http://arxiv.org/abs/2612.34063v1"
   },
   {
     "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
