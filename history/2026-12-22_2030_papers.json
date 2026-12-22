@@ -1,0 +1,62 @@
+[
+  {
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.00413v1"
+  },
+  {
+    "title": "RTSP-Net: RL-Based Robotic Task Sequencing for Manipulators in Obstacle-rich Environments",
+    "author": "Ishaan Mehta et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.34494v1"
+  },
+  {
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.08262v1"
+  },
+  {
+    "title": "Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs",
+    "author": "Marco F. da Silva et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.35440v1"
+  },
+  {
+    "title": "When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models",
+    "author": "Sihang Guo et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.33343v1"
+  },
+  {
+    "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+    "author": "Yuming Fu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.35038v1"
+  },
+  {
+    "title": "ClockRace on NeuroBench and Event Cameras: Race Levels with Learned Lag Clocks",
+    "author": "Tero Keski-Valkama",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.34537v1"
+  },
+  {
+    "title": "Anticipating Domain Shifts via Geometry-Guided Functional Probing",
+    "author": "Meng Cao et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.35338v1"
+  },
+  {
+    "title": "From Black-Box Power Laws to Geometric First Principles: Deriving Neural Scaling Laws via Dynamic Extremum Mapping and Null-Space Capacity",
+    "author": "Shengjian Chen",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.32998v1"
+  },
+  {
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "author": "Bert Pyck et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.26533v1"
+  }
+]

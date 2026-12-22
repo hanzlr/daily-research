@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Complexity-Constrained Pilot-Length Design for Quantization-Aware Channel Tracking of High-Rate IoT in Distributed Massive MIMO Systems | Hediyeh Soltanizadeh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.03625v1) |
-| $χ_0$: Empirical Laws Guide Atomistic Modeling at Scale | Eric Qu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35451v1) |
-| DriveCache: On-Board Compute Caching for Scalable Vehicular Edge Computing Networks | Suvarthi Sarkar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.34149v1) |
-| Causal inference for ship speed-fuel elasticity: Engine rpm as an instrumental variable and counterfactual audit of fuel models | Jihwan Lee et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.34063v1) |
-| AI readers of medical images share more misses with each other than with human readers | Soroosh Tayebi Arasteh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35396v1) |
-| Pick Two: Soundness, Depth, and Contraction in Learned Hamilton-Jacobi Safety Values | Sebastian Theiler et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35355v1) |
-| A Cross-Embodiment Agent for Humanoid Loco-Manipulation | Jun Xue et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35138v1) |
-| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
-| Driving-LRM: 4D Large Reconstruction Model for Driving Scenes | Junge Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35513v1) |
-| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
+| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
+| RTSP-Net: RL-Based Robotic Task Sequencing for Manipulators in Obstacle-rich Environments | Ishaan Mehta et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.34494v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
+| Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs | Marco F. da Silva et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35440v1) |
+| When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models | Sihang Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33343v1) |
+| Measuring progress in embodied AI for autonomous scientific experimentation | Yuming Fu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35038v1) |
+| ClockRace on NeuroBench and Event Cameras: Race Levels with Learned Lag Clocks | Tero Keski-Valkama | 2026 | [📄 Read](http://arxiv.org/abs/2612.34537v1) |
+| Anticipating Domain Shifts via Geometry-Guided Functional Probing | Meng Cao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35338v1) |
+| From Black-Box Power Laws to Geometric First Principles: Deriving Neural Scaling Laws via Dynamic Extremum Mapping and Null-Space Capacity | Shengjian Chen | 2026 | [📄 Read](http://arxiv.org/abs/2612.32998v1) |
+| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 22 December 2026, 19:16 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 22 December 2026, 20:30 WIB</sub>
