@@ -6,46 +6,34 @@
     "url": "http://arxiv.org/abs/2612.24445v2"
   },
   {
-    "title": "Guardrails against herding and oscillation of large language model home energy agents in IoT demand response",
-    "author": "Hanwen Zhang et al.",
+    "title": "Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery",
+    "author": "Tim Redick et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.37185v1"
+    "url": "http://arxiv.org/abs/2612.26813v1"
   },
   {
-    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
-    "author": "Ana Clara P. Gonçalves et al.",
+    "title": "Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector",
+    "author": "Remus Teodorescu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08262v1"
+    "url": "http://arxiv.org/abs/2612.29564v1"
   },
   {
-    "title": "Multimodal Unstructured Drive (MUDrive)",
-    "author": "Tim Ross et al.",
+    "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
+    "author": "Marianne Arriola et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.37446v1"
+    "url": "http://arxiv.org/abs/2612.37709v1"
   },
   {
-    "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
-    "author": "Tharun Kumar Korine Palli et al.",
+    "title": "VoxWM: A Self-Evolving Voxel World Model",
+    "author": "Xingjian Tian et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.19471v1"
+    "url": "http://arxiv.org/abs/2612.37697v1"
   },
   {
-    "title": "Sensorless Bilateral Force Feedback for Low-Cost Scaled Teleoperation",
-    "author": "Leonardo Camacho Peláez",
+    "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+    "author": "Mehrdad Mohammadi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.37569v1"
-  },
-  {
-    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
-    "author": "Saad Kabir Uddin et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.00413v1"
-  },
-  {
-    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
-    "author": "Aeshah Alsughayyir et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.21325v1"
+    "url": "http://arxiv.org/abs/2612.37718v1"
   },
   {
     "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
@@ -54,9 +42,21 @@
     "url": "http://arxiv.org/abs/2612.26533v1"
   },
   {
-    "title": "CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication",
-    "author": "Bo Wu et al.",
+    "title": "Exploring Simple Emergent Intelligence through Organic Learning",
+    "author": "Kristofher Sergio Muñoz Rojas et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.37560v1"
+    "url": "http://arxiv.org/abs/2612.37237v1"
+  },
+  {
+    "title": "Guardrails against herding and oscillation of large language model home energy agents in IoT demand response",
+    "author": "Hanwen Zhang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.37185v1"
+  },
+  {
+    "title": "End-to-End Polynomial-Time Deep Neural Network Construction via Cascaded Layer-Wise Extremum Alignment",
+    "author": "Shengjian Chen",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.36560v1"
   }
 ]
