@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One | Yoel Rodrigues et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24445v2) |
-| Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery | Tim Redick et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26813v1) |
-| Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector | Remus Teodorescu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29564v1) |
-| FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding | Marianne Arriola et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37709v1) |
-| VoxWM: A Self-Evolving Voxel World Model | Xingjian Tian et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37697v1) |
-| DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin | Mehrdad Mohammadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37718v1) |
-| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
-| Exploring Simple Emergent Intelligence through Organic Learning | Kristofher Sergio Muñoz Rojas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37237v1) |
-| Guardrails against herding and oscillation of large language model home energy agents in IoT demand response | Hanwen Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37185v1) |
-| End-to-End Polynomial-Time Deep Neural Network Construction via Cascaded Layer-Wise Extremum Alignment | Shengjian Chen | 2026 | [📄 Read](http://arxiv.org/abs/2612.36560v1) |
+| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
+| Measuring progress in embodied AI for autonomous scientific experimentation | Yuming Fu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35038v1) |
+| Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification | Philippe Nadeau et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35689v1) |
+| Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells | Athanasios Zeris | 2026 | [📄 Read](http://arxiv.org/abs/2612.27499v1) |
+| Human-Inspired Perception Memory for Service Robots: Learning Places and Exit Views from a Single Guided Tour | Praveen Kumar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37427v1) |
+| Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management | Sihoo Yoon et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35051v1) |
+| Right Tool for the Right Task: Detecting Emotive Deepfakes using Emotive Features | Magdalena Gołębiowska et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.36670v1) |
+| Measuring and Improving Sparse Autoencoder Monosemanticity | Yunhang Yao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.36745v1) |
+| Multi-BF: Multi-candidate Beyond-View Vectorized Map Generation | Clara Gomez et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37314v1) |
+| BioSerenity-H1: Pretraining EEG Foundation Models with Entropy-Based Deep Clustering | Antoine Honoré et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37439v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 24 December 2026, 00:41 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 24 December 2026, 02:25 WIB</sub>
