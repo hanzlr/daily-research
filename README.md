@@ -18,16 +18,10 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
-| PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations | Azalea Gui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.32031v1) |
-| Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution | Nebiyou Yismaw et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35469v1) |
-| ClockRace on NeuroBench and Event Cameras: Race Levels with Learned Lag Clocks | Tero Keski-Valkama | 2026 | [📄 Read](http://arxiv.org/abs/2612.34537v1) |
-| Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector | Remus Teodorescu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29564v1) |
-| On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs | Elia Cereda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28663v1) |
-| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
-| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
-| From Black-Box Power Laws to Geometric First Principles: Deriving Neural Scaling Laws via Dynamic Extremum Mapping and Null-Space Capacity | Shengjian Chen | 2026 | [📄 Read](http://arxiv.org/abs/2612.32998v1) |
-| How Expressive Are Spike-Driven Transformers? An Image-Capped Finite-Trace Analysis | Xinzhe Yuan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33955v1) |
+| Causal inference for ship speed-fuel elasticity: Engine rpm as an instrumental variable and counterfactual audit of fuel models | Jihwan Lee et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.34063v2) |
+| What Connected-Vehicle Data Can and Cannot Verify about Congestion-Onset Warnings | Md Zabirul Islam et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.35999v1) |
+| DriveCache: On-Board Compute Caching for Scalable Vehicular Edge Computing Networks | Suvarthi Sarkar et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.34149v1) |
+| Evolutional machine learning-based global field reconstruction of transient flows | Kodai Nagano et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.36178v1) |
 
 ---
 
@@ -40,4 +34,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 23 December 2026, 03:40 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 23 December 2026, 11:34 WIB</sub>
