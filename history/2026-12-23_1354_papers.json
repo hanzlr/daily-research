@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One",
+    "author": "Yoel Rodrigues et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.24445v2"
+  },
+  {
+    "title": "Guardrails against herding and oscillation of large language model home energy agents in IoT demand response",
+    "author": "Hanwen Zhang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.37185v1"
+  },
+  {
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.08262v1"
+  },
+  {
+    "title": "Multimodal Unstructured Drive (MUDrive)",
+    "author": "Tim Ross et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.37446v1"
+  },
+  {
+    "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
+    "author": "Tharun Kumar Korine Palli et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.19471v1"
+  },
+  {
+    "title": "Sensorless Bilateral Force Feedback for Low-Cost Scaled Teleoperation",
+    "author": "Leonardo Camacho Peláez",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.37569v1"
+  },
+  {
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.00413v1"
+  },
+  {
+    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
+    "author": "Aeshah Alsughayyir et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21325v1"
+  },
+  {
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "author": "Bert Pyck et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.26533v1"
+  },
+  {
+    "title": "CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication",
+    "author": "Bo Wu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.37560v1"
+  }
+]
