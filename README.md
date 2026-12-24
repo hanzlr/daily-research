@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
-| Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning | Devdutt Subhasish et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.38754v1) |
-| DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts | Hongbo Zhao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39741v1) |
-| Beyond the Bedside: Task Boundaries and Readiness Work in Hospital Robotics | Michael Joseph Sack et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.38316v1) |
-| Characterizing and Optimizing LLM Serving on Chiplet GPUs | Chihan Cui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39729v1) |
 | A harness for evaluating coding agents that build surrogate models | Maxwell Bolt et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39727v1) |
-| Co-Optimization of Robot Base and Trocar Port Placement for Software-Defined RCM Laparoscopic Manipulators | Jeonghyeon Yoon et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.38586v1) |
-| A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery | Jordan Dowdy et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37229v1) |
-| Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle | Johannes Heeg et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33201v1) |
-| Generation of Steady Wheel Gait for Planar X-shaped Walker with Reaction Wheel | Fumihiko Asano et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.38419v1) |
+| Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance | Muhammad Fazlur Rahman et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39707v1) |
+| Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact | Kamrul Hasan | 2026 | [📄 Read](http://arxiv.org/abs/2612.39747v1) |
+| Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops | Zhonghao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26944v1) |
+| Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan | Francisco J. Parrado-García et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37969v1) |
+| Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search | Zihao Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39417v1) |
+| EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems | Shaivi Nandi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.38323v1) |
+| DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts | Hongbo Zhao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39741v1) |
+| SERESA: Selective Recurrence Restriction for State Space Duality Acceleration | Byoungchan Ko et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39043v1) |
+| Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks | Alireza Mohammadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31686v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 24 December 2026, 14:03 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 24 December 2026, 16:38 WIB</sub>
