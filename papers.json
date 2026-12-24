@@ -1,15 +1,9 @@
 [
   {
-    "title": "ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning",
-    "author": "Harish Santhanalakshmi Ganesan",
+    "title": "Axisymmetry-informed Neural Operators",
+    "author": "Hao Tang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39531v1"
-  },
-  {
-    "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
-    "author": "Mattia Tamiazzo et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39364v1"
+    "url": "http://arxiv.org/abs/2612.39725v1"
   },
   {
     "title": "MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls",
@@ -18,28 +12,28 @@
     "url": "http://arxiv.org/abs/2612.39231v1"
   },
   {
-    "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
-    "author": "Ramayanam Naga Achyuth et al.",
+    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
+    "author": "Adrian Büning et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39698v1"
+    "url": "http://arxiv.org/abs/2612.08951v1"
   },
   {
-    "title": "Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
-    "author": "Huanjian Zhou et al.",
+    "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+    "author": "Konstantinos Sarantinos et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39689v1"
+    "url": "http://arxiv.org/abs/2612.39723v1"
   },
   {
-    "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-    "author": "Weijie Lyu et al.",
+    "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+    "author": "Chihan Cui et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39769v1"
+    "url": "http://arxiv.org/abs/2612.39729v1"
   },
   {
-    "title": "ZeroSync: Learning Motion Matching from Paired Relative Timestamp Shifts",
-    "author": "Yangfan Xu et al.",
+    "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+    "author": "Muhammad Fazlur Rahman et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39182v1"
+    "url": "http://arxiv.org/abs/2612.39707v1"
   },
   {
     "title": "LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery",
@@ -48,15 +42,21 @@
     "url": "http://arxiv.org/abs/2612.38887v1"
   },
   {
-    "title": "Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector",
-    "author": "Remus Teodorescu et al.",
+    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "author": "Hongbo Zhao et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29564v1"
+    "url": "http://arxiv.org/abs/2612.39741v1"
   },
   {
-    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
-    "author": "Bert Pyck et al.",
+    "title": "ZeroSync: Learning Motion Matching from Paired Relative Timestamp Shifts",
+    "author": "Yangfan Xu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26533v1"
+    "url": "http://arxiv.org/abs/2612.39182v1"
+  },
+  {
+    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
+    "author": "Chunyi Ma et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.10973v1"
   }
 ]

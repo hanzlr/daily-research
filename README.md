@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning | Harish Santhanalakshmi Ganesan | 2026 | [📄 Read](http://arxiv.org/abs/2612.39531v1) |
-| With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay | Mattia Tamiazzo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39364v1) |
+| Axisymmetry-informed Neural Operators | Hao Tang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39725v1) |
 | MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls | Tingwei Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39231v1) |
-| What Does Domain Knowledge Add to a Small Protein Language Model? | Ramayanam Naga Achyuth et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39698v1) |
-| Gradient Descent is Optimal for Nonconvex Optimization when $d \geq 7$ | Huanjian Zhou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39689v1) |
-| Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work | Weijie Lyu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39769v1) |
-| ZeroSync: Learning Motion Matching from Paired Relative Timestamp Shifts | Yangfan Xu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39182v1) |
+| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
+| Marlin: Recurrent KV Memory for Looped Language Models | Konstantinos Sarantinos et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39723v1) |
+| Characterizing and Optimizing LLM Serving on Chiplet GPUs | Chihan Cui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39729v1) |
+| Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance | Muhammad Fazlur Rahman et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39707v1) |
 | LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery | Jaehyeok Oh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.38887v1) |
-| Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector | Remus Teodorescu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29564v1) |
-| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
+| DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts | Hongbo Zhao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39741v1) |
+| ZeroSync: Learning Motion Matching from Paired Relative Timestamp Shifts | Yangfan Xu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39182v1) |
+| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 25 December 2026, 02:21 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 25 December 2026, 03:27 WIB</sub>
