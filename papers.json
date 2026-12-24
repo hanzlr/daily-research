@@ -1,62 +1,62 @@
 [
   {
+    "title": "ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning",
+    "author": "Harish Santhanalakshmi Ganesan",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.39531v1"
+  },
+  {
+    "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+    "author": "Mattia Tamiazzo et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.39364v1"
+  },
+  {
+    "title": "MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls",
+    "author": "Tingwei Chen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.39231v1"
+  },
+  {
     "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
     "author": "Ramayanam Naga Achyuth et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2612.39698v1"
   },
   {
-    "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
-    "author": "Farhad Pourkamali-Anaraki et al.",
+    "title": "Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
+    "author": "Huanjian Zhou et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39656v1"
+    "url": "http://arxiv.org/abs/2612.39689v1"
   },
   {
-    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-    "author": "Hongbo Zhao et al.",
+    "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+    "author": "Weijie Lyu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39741v1"
+    "url": "http://arxiv.org/abs/2612.39769v1"
   },
   {
-    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
-    "author": "Saad Kabir Uddin et al.",
+    "title": "ZeroSync: Learning Motion Matching from Paired Relative Timestamp Shifts",
+    "author": "Yangfan Xu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.00413v1"
+    "url": "http://arxiv.org/abs/2612.39182v1"
   },
   {
-    "title": "PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations",
-    "author": "Azalea Gui et al.",
+    "title": "LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery",
+    "author": "Jaehyeok Oh et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.32031v1"
+    "url": "http://arxiv.org/abs/2612.38887v1"
   },
   {
-    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
-    "author": "Adrian Büning et al.",
+    "title": "Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector",
+    "author": "Remus Teodorescu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08951v1"
+    "url": "http://arxiv.org/abs/2612.29564v1"
   },
   {
-    "title": "Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan",
-    "author": "Francisco J. Parrado-García et al.",
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "author": "Bert Pyck et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.37969v1"
-  },
-  {
-    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
-    "author": "Aeshah Alsughayyir et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.21325v1"
-  },
-  {
-    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
-    "author": "Chunyi Ma et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.10973v1"
-  },
-  {
-    "title": "A harness for evaluating coding agents that build surrogate models",
-    "author": "Maxwell Bolt et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39727v1"
+    "url": "http://arxiv.org/abs/2612.26533v1"
   }
 ]
