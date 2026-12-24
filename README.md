@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Thursday, 24 December 2026
+## 🗓️ Friday, 25 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| A harness for evaluating coding agents that build surrogate models | Maxwell Bolt et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39727v1) |
-| Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance | Muhammad Fazlur Rahman et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39707v1) |
-| Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact | Kamrul Hasan | 2026 | [📄 Read](http://arxiv.org/abs/2612.39747v1) |
-| Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops | Zhonghao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26944v1) |
-| Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan | Francisco J. Parrado-García et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37969v1) |
-| Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search | Zihao Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39417v1) |
-| EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems | Shaivi Nandi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.38323v1) |
+| What Does Domain Knowledge Add to a Small Protein Language Model? | Ramayanam Naga Achyuth et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39698v1) |
+| Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers | Farhad Pourkamali-Anaraki et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39656v1) |
 | DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts | Hongbo Zhao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39741v1) |
-| SERESA: Selective Recurrence Restriction for State Space Duality Acceleration | Byoungchan Ko et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39043v1) |
-| Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks | Alireza Mohammadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31686v1) |
+| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
+| PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations | Azalea Gui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.32031v1) |
+| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
+| Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan | Francisco J. Parrado-García et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37969v1) |
+| Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents | Aeshah Alsughayyir et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21325v1) |
+| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
+| A harness for evaluating coding agents that build surrogate models | Maxwell Bolt et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39727v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 24 December 2026, 16:38 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 25 December 2026, 00:30 WIB</sub>

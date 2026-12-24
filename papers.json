@@ -1,45 +1,15 @@
 [
   {
-    "title": "A harness for evaluating coding agents that build surrogate models",
-    "author": "Maxwell Bolt et al.",
+    "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+    "author": "Ramayanam Naga Achyuth et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39727v1"
+    "url": "http://arxiv.org/abs/2612.39698v1"
   },
   {
-    "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
-    "author": "Muhammad Fazlur Rahman et al.",
+    "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
+    "author": "Farhad Pourkamali-Anaraki et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39707v1"
-  },
-  {
-    "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
-    "author": "Kamrul Hasan",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39747v1"
-  },
-  {
-    "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
-    "author": "Zhonghao Liu et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26944v1"
-  },
-  {
-    "title": "Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan",
-    "author": "Francisco J. Parrado-García et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.37969v1"
-  },
-  {
-    "title": "Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search",
-    "author": "Zihao Guo et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39417v1"
-  },
-  {
-    "title": "EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems",
-    "author": "Shaivi Nandi et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.38323v1"
+    "url": "http://arxiv.org/abs/2612.39656v1"
   },
   {
     "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
@@ -48,15 +18,45 @@
     "url": "http://arxiv.org/abs/2612.39741v1"
   },
   {
-    "title": "SERESA: Selective Recurrence Restriction for State Space Duality Acceleration",
-    "author": "Byoungchan Ko et al.",
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39043v1"
+    "url": "http://arxiv.org/abs/2612.00413v1"
   },
   {
-    "title": "Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks",
-    "author": "Alireza Mohammadi et al.",
+    "title": "PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations",
+    "author": "Azalea Gui et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.31686v1"
+    "url": "http://arxiv.org/abs/2612.32031v1"
+  },
+  {
+    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
+    "author": "Adrian Büning et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.08951v1"
+  },
+  {
+    "title": "Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan",
+    "author": "Francisco J. Parrado-García et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.37969v1"
+  },
+  {
+    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
+    "author": "Aeshah Alsughayyir et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21325v1"
+  },
+  {
+    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
+    "author": "Chunyi Ma et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.10973v1"
+  },
+  {
+    "title": "A harness for evaluating coding agents that build surrogate models",
+    "author": "Maxwell Bolt et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.39727v1"
   }
 ]
