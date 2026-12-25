@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift | Akshay Bhagwan Sonawane et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41253v1) |
-| The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale? | Tharun Kumar Korine Palli et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.19471v1) |
-| Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement | Yuxing Qin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40531v1) |
-| Guardrails against herding and oscillation of large language model home energy agents in IoT demand response | Hanwen Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37185v1) |
-| Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs | Recep Kerem Çelik et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41268v1) |
-| Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion | Kai Pei et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40013v1) |
-| IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication | Swagatika Sahoo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31308v1) |
-| Distance based feature selection for microRNA-cancer classification | Aljosa Marjanovic et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41404v1) |
-| Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan | Francisco J. Parrado-García et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37969v1) |
-| Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops | Zhonghao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26944v1) |
+| Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS | Levi Harris et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40160v1) |
+| Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs | Guilong Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41272v1) |
+| Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle | Johannes Heeg et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33201v1) |
+| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
+| MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution | Shabnam Hassani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41428v1) |
+| Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning | Abdelrahman Elsayed et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41432v1) |
+| IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning | Saurav Dosi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40651v1) |
+| Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding | Yuchen Yuan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40014v1) |
+| A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery | Jordan Dowdy et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37229v1) |
+| LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning | Jiankun Zhong et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40699v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 25 December 2026, 14:24 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 25 December 2026, 16:41 WIB</sub>

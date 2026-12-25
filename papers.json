@@ -1,62 +1,62 @@
 [
   {
-    "title": "Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift",
-    "author": "Akshay Bhagwan Sonawane et al.",
+    "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+    "author": "Levi Harris et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41253v1"
+    "url": "http://arxiv.org/abs/2612.40160v1"
   },
   {
-    "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
-    "author": "Tharun Kumar Korine Palli et al.",
+    "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
+    "author": "Guilong Li et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.19471v1"
+    "url": "http://arxiv.org/abs/2612.41272v1"
   },
   {
-    "title": "Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement",
-    "author": "Yuxing Qin et al.",
+    "title": "Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle",
+    "author": "Johannes Heeg et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.40531v1"
+    "url": "http://arxiv.org/abs/2612.33201v1"
   },
   {
-    "title": "Guardrails against herding and oscillation of large language model home energy agents in IoT demand response",
-    "author": "Hanwen Zhang et al.",
+    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
+    "author": "Marko Kozlov et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.37185v1"
+    "url": "http://arxiv.org/abs/2612.24219v1"
   },
   {
-    "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
-    "author": "Recep Kerem Çelik et al.",
+    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "author": "Shabnam Hassani et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41268v1"
+    "url": "http://arxiv.org/abs/2612.41428v1"
   },
   {
-    "title": "Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion",
-    "author": "Kai Pei et al.",
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "author": "Abdelrahman Elsayed et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.40013v1"
+    "url": "http://arxiv.org/abs/2612.41432v1"
   },
   {
-    "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
-    "author": "Swagatika Sahoo et al.",
+    "title": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
+    "author": "Saurav Dosi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.31308v1"
+    "url": "http://arxiv.org/abs/2612.40651v1"
   },
   {
-    "title": "Distance based feature selection for microRNA-cancer classification",
-    "author": "Aljosa Marjanovic et al.",
+    "title": "Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding",
+    "author": "Yuchen Yuan et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41404v1"
+    "url": "http://arxiv.org/abs/2612.40014v1"
   },
   {
-    "title": "Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan",
-    "author": "Francisco J. Parrado-García et al.",
+    "title": "A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery",
+    "author": "Jordan Dowdy et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.37969v1"
+    "url": "http://arxiv.org/abs/2612.37229v1"
   },
   {
-    "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
-    "author": "Zhonghao Liu et al.",
+    "title": "LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning",
+    "author": "Jiankun Zhong et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26944v1"
+    "url": "http://arxiv.org/abs/2612.40699v1"
   }
 ]
