@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation | Jan Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41246v1) |
-| Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery | Tim Redick et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26813v1) |
-| On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs | Elia Cereda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28663v1) |
-| GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate | Qiqi Wan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41017v1) |
-| Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement | Yuxing Qin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40531v1) |
-| Physics-informed Anomaly Detection for Unmanned Aerial Vehicles | Yifan Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40285v1) |
+| Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding | Yuchen Yuan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40014v1) |
+| MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution | Shabnam Hassani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41428v1) |
 | MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory | Amin Nikanjam et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40020v1) |
+| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
 | Expanders meet expressivity -- universal approximation and depth separation in sparse ReLU networks | Arindam Biswas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41170v1) |
+| On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs | Elia Cereda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28663v1) |
+| Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle | Johannes Heeg et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33201v1) |
+| Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning | Abdelrahman Elsayed et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41432v1) |
+| Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent | Filippo de Feo | 2026 | [📄 Read](http://arxiv.org/abs/2612.41420v1) |
 | A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
-| MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms | Xuewei Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41219v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 25 December 2026, 21:29 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 25 December 2026, 23:01 WIB</sub>
