@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Axisymmetry-informed Neural Operators | Hao Tang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39725v1) |
-| MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls | Tingwei Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39231v1) |
-| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
-| Marlin: Recurrent KV Memory for Looped Language Models | Konstantinos Sarantinos et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39723v1) |
-| Characterizing and Optimizing LLM Serving on Chiplet GPUs | Chihan Cui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39729v1) |
-| Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance | Muhammad Fazlur Rahman et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39707v1) |
-| LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery | Jaehyeok Oh et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.38887v1) |
-| DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts | Hongbo Zhao et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39741v1) |
-| ZeroSync: Learning Motion Matching from Paired Relative Timestamp Shifts | Yangfan Xu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.39182v1) |
-| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
+| NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale | Xinyuan Xie et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41334v1) |
+| Improved Analysis of Stein Variational Gradient Descent | Zijian Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41400v1) |
+| Applications of world models in autonomous driving | Zhengxian Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40879v1) |
+| Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan | Francisco J. Parrado-García et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37969v1) |
+| IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning | Saurav Dosi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40651v1) |
+| Text-assisted conformal causal inference for randomized trials with missing outcomes | Liangbo Lyu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41200v1) |
+| Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks | Alireza Mohammadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31686v1) |
+| DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces | Neel Misciasci et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41086v1) |
+| Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops | Zhonghao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26944v1) |
+| CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps | Mingzhi Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41338v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 25 December 2026, 03:27 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 25 December 2026, 11:22 WIB</sub>

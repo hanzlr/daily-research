@@ -1,62 +1,62 @@
 [
   {
-    "title": "Axisymmetry-informed Neural Operators",
-    "author": "Hao Tang et al.",
+    "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+    "author": "Xinyuan Xie et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39725v1"
+    "url": "http://arxiv.org/abs/2612.41334v1"
   },
   {
-    "title": "MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls",
-    "author": "Tingwei Chen et al.",
+    "title": "Improved Analysis of Stein Variational Gradient Descent",
+    "author": "Zijian Liu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39231v1"
+    "url": "http://arxiv.org/abs/2612.41400v1"
   },
   {
-    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
-    "author": "Adrian Büning et al.",
+    "title": "Applications of world models in autonomous driving",
+    "author": "Zhengxian Chen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08951v1"
+    "url": "http://arxiv.org/abs/2612.40879v1"
   },
   {
-    "title": "Marlin: Recurrent KV Memory for Looped Language Models",
-    "author": "Konstantinos Sarantinos et al.",
+    "title": "Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan",
+    "author": "Francisco J. Parrado-García et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39723v1"
+    "url": "http://arxiv.org/abs/2612.37969v1"
   },
   {
-    "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
-    "author": "Chihan Cui et al.",
+    "title": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
+    "author": "Saurav Dosi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39729v1"
+    "url": "http://arxiv.org/abs/2612.40651v1"
   },
   {
-    "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
-    "author": "Muhammad Fazlur Rahman et al.",
+    "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
+    "author": "Liangbo Lyu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39707v1"
+    "url": "http://arxiv.org/abs/2612.41200v1"
   },
   {
-    "title": "LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery",
-    "author": "Jaehyeok Oh et al.",
+    "title": "Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks",
+    "author": "Alireza Mohammadi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.38887v1"
+    "url": "http://arxiv.org/abs/2612.31686v1"
   },
   {
-    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-    "author": "Hongbo Zhao et al.",
+    "title": "DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces",
+    "author": "Neel Misciasci et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39741v1"
+    "url": "http://arxiv.org/abs/2612.41086v1"
   },
   {
-    "title": "ZeroSync: Learning Motion Matching from Paired Relative Timestamp Shifts",
-    "author": "Yangfan Xu et al.",
+    "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
+    "author": "Zhonghao Liu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.39182v1"
+    "url": "http://arxiv.org/abs/2612.26944v1"
   },
   {
-    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
-    "author": "Chunyi Ma et al.",
+    "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+    "author": "Mingzhi Zhang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.10973v1"
+    "url": "http://arxiv.org/abs/2612.41338v1"
   }
 ]
