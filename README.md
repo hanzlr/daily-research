@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| ORIGIN-0: Embracing Action-Centric Physical AI Pretraining | Zikang Zhou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40796v1) |
-| Applications of world models in autonomous driving | Zhengxian Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40879v1) |
-| LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning | Jiankun Zhong et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40699v1) |
-| Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs | Guilong Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41272v1) |
-| DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces | Neel Misciasci et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41086v1) |
-| Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan | Francisco J. Parrado-García et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37969v1) |
-| Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks | Alireza Mohammadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31686v1) |
-| IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication | Swagatika Sahoo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31308v1) |
-| IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning | Saurav Dosi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40651v1) |
-| Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops | Zhonghao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26944v1) |
+| Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation | Jan Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41246v1) |
+| Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery | Tim Redick et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26813v1) |
+| On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs | Elia Cereda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28663v1) |
+| GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate | Qiqi Wan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41017v1) |
+| Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement | Yuxing Qin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40531v1) |
+| Physics-informed Anomaly Detection for Unmanned Aerial Vehicles | Yifan Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40285v1) |
+| MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory | Amin Nikanjam et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40020v1) |
+| Expanders meet expressivity -- universal approximation and depth separation in sparse ReLU networks | Arindam Biswas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41170v1) |
+| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
+| MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms | Xuewei Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41219v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 25 December 2026, 20:04 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 25 December 2026, 21:29 WIB</sub>

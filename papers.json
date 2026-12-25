@@ -1,62 +1,62 @@
 [
   {
-    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-    "author": "Zikang Zhou et al.",
+    "title": "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation",
+    "author": "Jan Chen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.40796v1"
+    "url": "http://arxiv.org/abs/2612.41246v1"
   },
   {
-    "title": "Applications of world models in autonomous driving",
-    "author": "Zhengxian Chen et al.",
+    "title": "Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery",
+    "author": "Tim Redick et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.40879v1"
+    "url": "http://arxiv.org/abs/2612.26813v1"
   },
   {
-    "title": "LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning",
-    "author": "Jiankun Zhong et al.",
+    "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
+    "author": "Elia Cereda et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.40699v1"
+    "url": "http://arxiv.org/abs/2612.28663v1"
   },
   {
-    "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
-    "author": "Guilong Li et al.",
+    "title": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate",
+    "author": "Qiqi Wan et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41272v1"
+    "url": "http://arxiv.org/abs/2612.41017v1"
   },
   {
-    "title": "DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces",
-    "author": "Neel Misciasci et al.",
+    "title": "Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement",
+    "author": "Yuxing Qin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41086v1"
+    "url": "http://arxiv.org/abs/2612.40531v1"
   },
   {
-    "title": "Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan",
-    "author": "Francisco J. Parrado-García et al.",
+    "title": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
+    "author": "Yifan Guo et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.37969v1"
+    "url": "http://arxiv.org/abs/2612.40285v1"
   },
   {
-    "title": "Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks",
-    "author": "Alireza Mohammadi et al.",
+    "title": "MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory",
+    "author": "Amin Nikanjam et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.31686v1"
+    "url": "http://arxiv.org/abs/2612.40020v1"
   },
   {
-    "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
-    "author": "Swagatika Sahoo et al.",
+    "title": "Expanders meet expressivity -- universal approximation and depth separation in sparse ReLU networks",
+    "author": "Arindam Biswas et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.31308v1"
+    "url": "http://arxiv.org/abs/2612.41170v1"
   },
   {
-    "title": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
-    "author": "Saurav Dosi et al.",
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "author": "Bert Pyck et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.40651v1"
+    "url": "http://arxiv.org/abs/2612.26533v1"
   },
   {
-    "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
-    "author": "Zhonghao Liu et al.",
+    "title": "MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms",
+    "author": "Xuewei Chen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26944v1"
+    "url": "http://arxiv.org/abs/2612.41219v1"
   }
 ]
