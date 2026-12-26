@@ -1,62 +1,62 @@
 [
   {
-    "title": "MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory",
-    "author": "Amin Nikanjam et al.",
+    "title": "The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming",
+    "author": "Joung Min Choi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.40020v1"
+    "url": "http://arxiv.org/abs/2612.40286v1"
   },
   {
-    "title": "Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle",
-    "author": "Johannes Heeg et al.",
+    "title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation",
+    "author": "Fengshi Zhang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.33201v1"
+    "url": "http://arxiv.org/abs/2612.41137v1"
   },
   {
-    "title": "A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery",
-    "author": "Jordan Dowdy et al.",
+    "title": "Learning to Trade Efficiently with Financial World Models",
+    "author": "Humzah Merchant et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.37229v1"
+    "url": "http://arxiv.org/abs/2612.41421v1"
   },
   {
-    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
-    "author": "Marko Kozlov et al.",
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "author": "Abdelrahman Elsayed et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24219v1"
+    "url": "http://arxiv.org/abs/2612.41432v1"
   },
   {
-    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
-    "author": "Athanasios Zeris",
+    "title": "Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion",
+    "author": "Kai Pei et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.27499v1"
+    "url": "http://arxiv.org/abs/2612.40013v1"
   },
   {
-    "title": "Expanders meet expressivity -- universal approximation and depth separation in sparse ReLU networks",
-    "author": "Arindam Biswas et al.",
+    "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+    "author": "Recep Kerem Çelik et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41170v1"
+    "url": "http://arxiv.org/abs/2612.41268v1"
   },
   {
-    "title": "Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding",
-    "author": "Yuchen Yuan et al.",
+    "title": "Distance based feature selection for microRNA-cancer classification",
+    "author": "Aljosa Marjanovic et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.40014v1"
+    "url": "http://arxiv.org/abs/2612.41404v1"
   },
   {
-    "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
-    "author": "Liangbo Lyu et al.",
+    "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+    "author": "Aymen Fakhreddine",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41200v1"
+    "url": "http://arxiv.org/abs/2612.41276v1"
   },
   {
-    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
-    "author": "Aeshah Alsughayyir et al.",
+    "title": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
+    "author": "Yifan Guo et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.21325v1"
+    "url": "http://arxiv.org/abs/2612.40285v1"
   },
   {
-    "title": "SAN: Style-Adaptive Zero-Shot Coordination via Dynamic Partner Inference",
-    "author": "Yichao Fu et al.",
+    "title": "Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement",
+    "author": "Yuxing Qin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.40925v1"
+    "url": "http://arxiv.org/abs/2612.40531v1"
   }
 ]

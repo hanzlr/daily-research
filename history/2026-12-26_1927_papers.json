@@ -1,0 +1,62 @@
+[
+  {
+    "title": "The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming",
+    "author": "Joung Min Choi et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40286v1"
+  },
+  {
+    "title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation",
+    "author": "Fengshi Zhang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.41137v1"
+  },
+  {
+    "title": "Learning to Trade Efficiently with Financial World Models",
+    "author": "Humzah Merchant et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.41421v1"
+  },
+  {
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "author": "Abdelrahman Elsayed et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.41432v1"
+  },
+  {
+    "title": "Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion",
+    "author": "Kai Pei et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40013v1"
+  },
+  {
+    "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+    "author": "Recep Kerem Çelik et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.41268v1"
+  },
+  {
+    "title": "Distance based feature selection for microRNA-cancer classification",
+    "author": "Aljosa Marjanovic et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.41404v1"
+  },
+  {
+    "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+    "author": "Aymen Fakhreddine",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.41276v1"
+  },
+  {
+    "title": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
+    "author": "Yifan Guo et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40285v1"
+  },
+  {
+    "title": "Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement",
+    "author": "Yuxing Qin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40531v1"
+  }
+]
