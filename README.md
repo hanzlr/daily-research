@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming | Joung Min Choi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40286v1) |
-| Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation | Fengshi Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41137v1) |
-| Learning to Trade Efficiently with Financial World Models | Humzah Merchant et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41421v1) |
-| Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning | Abdelrahman Elsayed et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41432v1) |
-| Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion | Kai Pei et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40013v1) |
+| DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces | Neel Misciasci et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41086v1) |
+| On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs | Elia Cereda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28663v1) |
+| Guardrails against herding and oscillation of large language model home energy agents in IoT demand response | Hanwen Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37185v1) |
+| Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery | Tim Redick et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26813v1) |
 | Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs | Recep Kerem Çelik et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41268v1) |
-| Distance based feature selection for microRNA-cancer classification | Aljosa Marjanovic et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41404v1) |
-| Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It | Aymen Fakhreddine | 2026 | [📄 Read](http://arxiv.org/abs/2612.41276v1) |
-| Physics-informed Anomaly Detection for Unmanned Aerial Vehicles | Yifan Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40285v1) |
-| Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement | Yuxing Qin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40531v1) |
+| Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding | Yuchen Yuan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40014v1) |
+| Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs | Guilong Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41272v1) |
+| Text-assisted conformal causal inference for randomized trials with missing outcomes | Liangbo Lyu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41200v1) |
+| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
+| Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One | Yoel Rodrigues et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24445v2) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 26 December 2026, 19:27 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 26 December 2026, 20:56 WIB</sub>
