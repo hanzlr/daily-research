@@ -18,16 +18,10 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion | Kai Pei et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40013v1) |
-| Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs | Guilong Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41272v1) |
-| Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery | Tim Redick et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26813v1) |
-| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
-| IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning | Saurav Dosi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40651v1) |
-| On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs | Elia Cereda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28663v1) |
-| The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming | Joung Min Choi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40286v1) |
-| Expanders meet expressivity -- universal approximation and depth separation in sparse ReLU networks | Arindam Biswas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41170v1) |
-| Physics-informed Anomaly Detection for Unmanned Aerial Vehicles | Yifan Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40285v1) |
-| MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory | Amin Nikanjam et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40020v1) |
+| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
+| Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle | Johannes Heeg et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33201v1) |
+| A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery | Jordan Dowdy et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37229v1) |
+| Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells | Athanasios Zeris | 2026 | [📄 Read](http://arxiv.org/abs/2612.27499v1) |
 
 ---
 
@@ -40,4 +34,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 26 December 2026, 03:24 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 26 December 2026, 11:20 WIB</sub>
