@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Saturday, 26 December 2026
+## 🗓️ Sunday, 27 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One | Yoel Rodrigues et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24445v2) |
-| Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks | Alireza Mohammadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31686v1) |
-| Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents | Aeshah Alsughayyir et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21325v1) |
-| The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale? | Tharun Kumar Korine Palli et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.19471v1) |
-| Guardrails against herding and oscillation of large language model home energy agents in IoT demand response | Hanwen Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37185v1) |
-| Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs | Guilong Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41272v1) |
-| Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops | Zhonghao Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26944v1) |
+| Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding | Yuchen Yuan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40014v1) |
+| Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It | Aymen Fakhreddine | 2026 | [📄 Read](http://arxiv.org/abs/2612.41276v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
+| MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory | Amin Nikanjam et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40020v1) |
+| GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate | Qiqi Wan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41017v1) |
+| PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations | Azalea Gui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.32031v1) |
 | Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs | Recep Kerem Çelik et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41268v1) |
-| IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication | Swagatika Sahoo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31308v1) |
-| MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution | Shabnam Hassani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41428v1) |
+| Distance based feature selection for microRNA-cancer classification | Aljosa Marjanovic et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41404v1) |
+| Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation | Fengshi Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41137v1) |
+| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 26 December 2026, 22:22 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 27 December 2026, 00:54 WIB</sub>
