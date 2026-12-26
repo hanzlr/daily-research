@@ -1,26 +1,62 @@
 [
   {
-    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
-    "author": "Marko Kozlov et al.",
+    "title": "The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming",
+    "author": "Joung Min Choi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24219v1"
+    "url": "http://arxiv.org/abs/2612.40286v1"
   },
   {
-    "title": "Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle",
-    "author": "Johannes Heeg et al.",
+    "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
+    "author": "Adrian Büning et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.33201v1"
+    "url": "http://arxiv.org/abs/2612.08951v1"
   },
   {
-    "title": "A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery",
-    "author": "Jordan Dowdy et al.",
+    "title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation",
+    "author": "Fengshi Zhang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.37229v1"
+    "url": "http://arxiv.org/abs/2612.41137v1"
   },
   {
-    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
-    "author": "Athanasios Zeris",
+    "title": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
+    "author": "Yifan Guo et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.27499v1"
+    "url": "http://arxiv.org/abs/2612.40285v1"
+  },
+  {
+    "title": "Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion",
+    "author": "Kai Pei et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40013v1"
+  },
+  {
+    "title": "Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One",
+    "author": "Yoel Rodrigues et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.24445v2"
+  },
+  {
+    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
+    "author": "Aeshah Alsughayyir et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21325v1"
+  },
+  {
+    "title": "Guardrails against herding and oscillation of large language model home energy agents in IoT demand response",
+    "author": "Hanwen Zhang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.37185v1"
+  },
+  {
+    "title": "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation",
+    "author": "Jan Chen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.41246v1"
+  },
+  {
+    "title": "Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan",
+    "author": "Francisco J. Parrado-García et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.37969v1"
   }
 ]

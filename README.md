@@ -18,10 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
-| Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle | Johannes Heeg et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33201v1) |
-| A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery | Jordan Dowdy et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37229v1) |
-| Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells | Athanasios Zeris | 2026 | [📄 Read](http://arxiv.org/abs/2612.27499v1) |
+| The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming | Joung Min Choi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40286v1) |
+| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
+| Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation | Fengshi Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41137v1) |
+| Physics-informed Anomaly Detection for Unmanned Aerial Vehicles | Yifan Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40285v1) |
+| Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion | Kai Pei et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40013v1) |
+| Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One | Yoel Rodrigues et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24445v2) |
+| Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents | Aeshah Alsughayyir et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21325v1) |
+| Guardrails against herding and oscillation of large language model home energy agents in IoT demand response | Hanwen Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37185v1) |
+| Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation | Jan Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41246v1) |
+| Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan | Francisco J. Parrado-García et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37969v1) |
 
 ---
 
@@ -34,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 26 December 2026, 11:20 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 26 December 2026, 13:59 WIB</sub>
