@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Physics-informed Anomaly Detection for Unmanned Aerial Vehicles | Yifan Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40285v1) |
-| Expanders meet expressivity -- universal approximation and depth separation in sparse ReLU networks | Arindam Biswas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41170v1) |
-| Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle | Johannes Heeg et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33201v1) |
-| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
-| Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells | Athanasios Zeris | 2026 | [📄 Read](http://arxiv.org/abs/2612.27499v1) |
+| Text-assisted conformal causal inference for randomized trials with missing outcomes | Liangbo Lyu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41200v1) |
+| IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication | Swagatika Sahoo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31308v1) |
 | Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement | Yuxing Qin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40531v1) |
-| SAN: Style-Adaptive Zero-Shot Coordination via Dynamic Partner Inference | Yichao Fu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40925v1) |
-| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
-| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
-| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
+| Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs | Recep Kerem Çelik et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41268v1) |
+| Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan | Francisco J. Parrado-García et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37969v1) |
+| Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion | Kai Pei et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40013v1) |
+| Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding | Yuchen Yuan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40014v1) |
+| Physics-informed Anomaly Detection for Unmanned Aerial Vehicles | Yifan Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40285v1) |
+| DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces | Neel Misciasci et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41086v1) |
+| Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks | Alireza Mohammadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31686v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 28 December 2026, 00:13 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 28 December 2026, 01:19 WIB</sub>
