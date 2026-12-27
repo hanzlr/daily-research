@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
+    "author": "Yifan Guo et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40285v1"
+  },
+  {
+    "title": "Expanders meet expressivity -- universal approximation and depth separation in sparse ReLU networks",
+    "author": "Arindam Biswas et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.41170v1"
+  },
+  {
+    "title": "Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle",
+    "author": "Johannes Heeg et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.33201v1"
+  },
+  {
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "author": "Bert Pyck et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.26533v1"
+  },
+  {
+    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
+    "author": "Athanasios Zeris",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.27499v1"
+  },
+  {
+    "title": "Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement",
+    "author": "Yuxing Qin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40531v1"
+  },
+  {
+    "title": "SAN: Style-Adaptive Zero-Shot Coordination via Dynamic Partner Inference",
+    "author": "Yichao Fu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40925v1"
+  },
+  {
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.08262v1"
+  },
+  {
+    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
+    "author": "Marko Kozlov et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.24219v1"
+  },
+  {
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.00413v1"
+  }
+]

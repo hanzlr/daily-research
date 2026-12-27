@@ -1,15 +1,21 @@
 [
   {
-    "title": "Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery",
-    "author": "Tim Redick et al.",
+    "title": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
+    "author": "Yifan Guo et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26813v1"
+    "url": "http://arxiv.org/abs/2612.40285v1"
   },
   {
-    "title": "Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector",
-    "author": "Remus Teodorescu et al.",
+    "title": "Expanders meet expressivity -- universal approximation and depth separation in sparse ReLU networks",
+    "author": "Arindam Biswas et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29564v1"
+    "url": "http://arxiv.org/abs/2612.41170v1"
+  },
+  {
+    "title": "Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle",
+    "author": "Johannes Heeg et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.33201v1"
   },
   {
     "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
@@ -18,16 +24,22 @@
     "url": "http://arxiv.org/abs/2612.26533v1"
   },
   {
-    "title": "Distance based feature selection for microRNA-cancer classification",
-    "author": "Aljosa Marjanovic et al.",
+    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
+    "author": "Athanasios Zeris",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41404v1"
+    "url": "http://arxiv.org/abs/2612.27499v1"
   },
   {
-    "title": "Applications of world models in autonomous driving",
-    "author": "Zhengxian Chen et al.",
+    "title": "Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement",
+    "author": "Yuxing Qin et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.40879v1"
+    "url": "http://arxiv.org/abs/2612.40531v1"
+  },
+  {
+    "title": "SAN: Style-Adaptive Zero-Shot Coordination via Dynamic Partner Inference",
+    "author": "Yichao Fu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40925v1"
   },
   {
     "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
@@ -36,27 +48,15 @@
     "url": "http://arxiv.org/abs/2612.08262v1"
   },
   {
-    "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
-    "author": "Aymen Fakhreddine",
+    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
+    "author": "Marko Kozlov et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41276v1"
+    "url": "http://arxiv.org/abs/2612.24219v1"
   },
   {
     "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
     "author": "Saad Kabir Uddin et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2612.00413v1"
-  },
-  {
-    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-    "author": "Zikang Zhou et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.40796v1"
-  },
-  {
-    "title": "PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations",
-    "author": "Azalea Gui et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.32031v1"
   }
 ]
