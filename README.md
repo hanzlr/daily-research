@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift | Akshay Bhagwan Sonawane et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41253v1) |
-| Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding | Yuchen Yuan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40014v1) |
-| Applications of world models in autonomous driving | Zhengxian Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40879v1) |
-| Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents | Aeshah Alsughayyir et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21325v1) |
-| Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One | Yoel Rodrigues et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24445v2) |
-| Guardrails against herding and oscillation of large language model home energy agents in IoT demand response | Hanwen Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37185v1) |
-| IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning | Saurav Dosi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40651v1) |
-| The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale? | Tharun Kumar Korine Palli et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.19471v1) |
+| Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery | Tim Redick et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26813v1) |
+| Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector | Remus Teodorescu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29564v1) |
+| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
 | Distance based feature selection for microRNA-cancer classification | Aljosa Marjanovic et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41404v1) |
-| LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning | Jiankun Zhong et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40699v1) |
+| Applications of world models in autonomous driving | Zhengxian Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40879v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
+| Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It | Aymen Fakhreddine | 2026 | [📄 Read](http://arxiv.org/abs/2612.41276v1) |
+| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
+| ORIGIN-0: Embracing Action-Centric Physical AI Pretraining | Zikang Zhou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40796v1) |
+| PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations | Azalea Gui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.32031v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 27 December 2026, 21:11 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 27 December 2026, 22:45 WIB</sub>

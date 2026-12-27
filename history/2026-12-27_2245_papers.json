@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery",
+    "author": "Tim Redick et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.26813v1"
+  },
+  {
+    "title": "Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector",
+    "author": "Remus Teodorescu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.29564v1"
+  },
+  {
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "author": "Bert Pyck et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.26533v1"
+  },
+  {
+    "title": "Distance based feature selection for microRNA-cancer classification",
+    "author": "Aljosa Marjanovic et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.41404v1"
+  },
+  {
+    "title": "Applications of world models in autonomous driving",
+    "author": "Zhengxian Chen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40879v1"
+  },
+  {
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.08262v1"
+  },
+  {
+    "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+    "author": "Aymen Fakhreddine",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.41276v1"
+  },
+  {
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.00413v1"
+  },
+  {
+    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+    "author": "Zikang Zhou et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40796v1"
+  },
+  {
+    "title": "PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations",
+    "author": "Azalea Gui et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.32031v1"
+  }
+]
