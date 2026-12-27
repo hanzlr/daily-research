@@ -19,15 +19,15 @@
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
 | Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding | Yuchen Yuan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40014v1) |
-| Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One | Yoel Rodrigues et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24445v2) |
-| ORIGIN-0: Embracing Action-Centric Physical AI Pretraining | Zikang Zhou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40796v1) |
-| Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents | Aeshah Alsughayyir et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21325v1) |
-| Guardrails against herding and oscillation of large language model home energy agents in IoT demand response | Hanwen Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37185v1) |
-| The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale? | Tharun Kumar Korine Palli et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.19471v1) |
-| On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs | Elia Cereda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28663v1) |
-| Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery | Tim Redick et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26813v1) |
-| Expanders meet expressivity -- universal approximation and depth separation in sparse ReLU networks | Arindam Biswas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41170v1) |
+| GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate | Qiqi Wan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41017v1) |
+| Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement | Yuxing Qin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40531v1) |
 | IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning | Saurav Dosi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40651v1) |
+| Expanders meet expressivity -- universal approximation and depth separation in sparse ReLU networks | Arindam Biswas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41170v1) |
+| Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation | Fengshi Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41137v1) |
+| MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory | Amin Nikanjam et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40020v1) |
+| The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming | Joung Min Choi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40286v1) |
+| Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs | Guilong Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41272v1) |
+| MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms | Xuewei Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41219v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 27 December 2026, 13:52 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 27 December 2026, 16:39 WIB</sub>
