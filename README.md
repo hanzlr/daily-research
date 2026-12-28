@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs | Guilong Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41272v1) |
-| Text-assisted conformal causal inference for randomized trials with missing outcomes | Liangbo Lyu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41200v1) |
-| A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery | Jordan Dowdy et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37229v1) |
-| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
-| Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells | Athanasios Zeris | 2026 | [📄 Read](http://arxiv.org/abs/2612.27499v1) |
 | LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning | Jiankun Zhong et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40699v1) |
+| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
+| IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning | Saurav Dosi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40651v1) |
 | ORIGIN-0: Embracing Action-Centric Physical AI Pretraining | Zikang Zhou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40796v1) |
-| Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks | Alireza Mohammadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31686v1) |
-| Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs | Recep Kerem Çelik et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41268v1) |
+| PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations | Azalea Gui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.32031v1) |
+| Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector | Remus Teodorescu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29564v1) |
 | Applications of world models in autonomous driving | Zhengxian Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40879v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
+| Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery | Tim Redick et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26813v1) |
+| On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs | Elia Cereda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28663v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 29 December 2026, 00:28 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 29 December 2026, 02:30 WIB</sub>

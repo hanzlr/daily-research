@@ -1,0 +1,62 @@
+[
+  {
+    "title": "LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning",
+    "author": "Jiankun Zhong et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40699v1"
+  },
+  {
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.00413v1"
+  },
+  {
+    "title": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
+    "author": "Saurav Dosi et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40651v1"
+  },
+  {
+    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+    "author": "Zikang Zhou et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40796v1"
+  },
+  {
+    "title": "PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations",
+    "author": "Azalea Gui et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.32031v1"
+  },
+  {
+    "title": "Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector",
+    "author": "Remus Teodorescu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.29564v1"
+  },
+  {
+    "title": "Applications of world models in autonomous driving",
+    "author": "Zhengxian Chen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40879v1"
+  },
+  {
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.08262v1"
+  },
+  {
+    "title": "Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery",
+    "author": "Tim Redick et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.26813v1"
+  },
+  {
+    "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
+    "author": "Elia Cereda et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.28663v1"
+  }
+]

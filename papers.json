@@ -1,39 +1,21 @@
 [
   {
-    "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
-    "author": "Guilong Li et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41272v1"
-  },
-  {
-    "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
-    "author": "Liangbo Lyu et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41200v1"
-  },
-  {
-    "title": "A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery",
-    "author": "Jordan Dowdy et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.37229v1"
-  },
-  {
-    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
-    "author": "Marko Kozlov et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24219v1"
-  },
-  {
-    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
-    "author": "Athanasios Zeris",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.27499v1"
-  },
-  {
     "title": "LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning",
     "author": "Jiankun Zhong et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2612.40699v1"
+  },
+  {
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.00413v1"
+  },
+  {
+    "title": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
+    "author": "Saurav Dosi et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40651v1"
   },
   {
     "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
@@ -42,21 +24,39 @@
     "url": "http://arxiv.org/abs/2612.40796v1"
   },
   {
-    "title": "Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks",
-    "author": "Alireza Mohammadi et al.",
+    "title": "PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations",
+    "author": "Azalea Gui et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.31686v1"
+    "url": "http://arxiv.org/abs/2612.32031v1"
   },
   {
-    "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
-    "author": "Recep Kerem Çelik et al.",
+    "title": "Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector",
+    "author": "Remus Teodorescu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41268v1"
+    "url": "http://arxiv.org/abs/2612.29564v1"
   },
   {
     "title": "Applications of world models in autonomous driving",
     "author": "Zhengxian Chen et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2612.40879v1"
+  },
+  {
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.08262v1"
+  },
+  {
+    "title": "Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery",
+    "author": "Tim Redick et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.26813v1"
+  },
+  {
+    "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
+    "author": "Elia Cereda et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.28663v1"
   }
 ]
