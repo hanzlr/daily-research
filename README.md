@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning | Saurav Dosi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40651v1) |
-| Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels | Marko Kozlov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24219v1) |
-| Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells | Athanasios Zeris | 2026 | [📄 Read](http://arxiv.org/abs/2612.27499v1) |
-| Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift | Akshay Bhagwan Sonawane et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41253v1) |
-| Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs | Recep Kerem Çelik et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41268v1) |
-| Applications of world models in autonomous driving | Zhengxian Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40879v1) |
-| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
-| PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations | Azalea Gui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.32031v1) |
-| ORIGIN-0: Embracing Action-Centric Physical AI Pretraining | Zikang Zhou et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40796v1) |
+| Distance based feature selection for microRNA-cancer classification | Aljosa Marjanovic et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41404v1) |
+| Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One | Yoel Rodrigues et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.24445v2) |
+| Physics-informed Anomaly Detection for Unmanned Aerial Vehicles | Yifan Guo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40285v1) |
+| Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents | Aeshah Alsughayyir et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21325v1) |
+| MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution | Shabnam Hassani et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41428v1) |
 | Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It | Aymen Fakhreddine | 2026 | [📄 Read](http://arxiv.org/abs/2612.41276v1) |
+| Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning | Abdelrahman Elsayed et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41432v1) |
+| The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming | Joung Min Choi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40286v1) |
+| Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement | Yuxing Qin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.40531v1) |
+| Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent | Filippo de Feo | 2026 | [📄 Read](http://arxiv.org/abs/2612.41420v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 28 December 2026, 11:28 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 28 December 2026, 14:44 WIB</sub>

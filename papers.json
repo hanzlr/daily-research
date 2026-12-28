@@ -1,62 +1,62 @@
 [
   {
-    "title": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
-    "author": "Saurav Dosi et al.",
+    "title": "Distance based feature selection for microRNA-cancer classification",
+    "author": "Aljosa Marjanovic et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.40651v1"
+    "url": "http://arxiv.org/abs/2612.41404v1"
   },
   {
-    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
-    "author": "Marko Kozlov et al.",
+    "title": "Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One",
+    "author": "Yoel Rodrigues et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.24219v1"
+    "url": "http://arxiv.org/abs/2612.24445v2"
   },
   {
-    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
-    "author": "Athanasios Zeris",
+    "title": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
+    "author": "Yifan Guo et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.27499v1"
+    "url": "http://arxiv.org/abs/2612.40285v1"
   },
   {
-    "title": "Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift",
-    "author": "Akshay Bhagwan Sonawane et al.",
+    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
+    "author": "Aeshah Alsughayyir et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41253v1"
+    "url": "http://arxiv.org/abs/2612.21325v1"
   },
   {
-    "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
-    "author": "Recep Kerem Çelik et al.",
+    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "author": "Shabnam Hassani et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41268v1"
-  },
-  {
-    "title": "Applications of world models in autonomous driving",
-    "author": "Zhengxian Chen et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.40879v1"
-  },
-  {
-    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
-    "author": "Ana Clara P. Gonçalves et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08262v1"
-  },
-  {
-    "title": "PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations",
-    "author": "Azalea Gui et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.32031v1"
-  },
-  {
-    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-    "author": "Zikang Zhou et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.40796v1"
+    "url": "http://arxiv.org/abs/2612.41428v1"
   },
   {
     "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
     "author": "Aymen Fakhreddine",
     "year": "2026",
     "url": "http://arxiv.org/abs/2612.41276v1"
+  },
+  {
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "author": "Abdelrahman Elsayed et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.41432v1"
+  },
+  {
+    "title": "The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming",
+    "author": "Joung Min Choi et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40286v1"
+  },
+  {
+    "title": "Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement",
+    "author": "Yuxing Qin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.40531v1"
+  },
+  {
+    "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+    "author": "Filippo de Feo",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.41420v1"
   }
 ]
