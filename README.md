@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| False Witnesses: When Irrelevant Facts Change Transformer Answers | Xianquan Yan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47085v1) |
-| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
-| Toner: Improving Muon and AdamW with Input Geometry | Mohamad Amin Mohamadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47176v1) |
-| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
-| Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching | Khoi Tran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47173v1) |
-| Poisson Limits of Bernoulli Bandits | Wenjia Ba et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47167v1) |
-| Lightweight Deep Learning-Based Multi-Class Physical-Layer Interference Detection in LoRaWAN | Sainey Danso et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.44772v1) |
-| Selection Regret: Validating Automatic Evaluators for Robot Policies | Dongda Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47170v1) |
-| Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med | Deepti Gupta et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47157v1) |
+| GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing | Parikshit Singh Rathore et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.45225v1) |
+| uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting | Yohannis Kifle Telila et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47137v1) |
+| More Data Will Not Tell Them Apart: Packet Ambiguity Limits IoT Device Identification | Kahraman Kostas | 2026 | [📄 Read](http://arxiv.org/abs/2612.45653v1) |
+| Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration | Muzammil Behzad | 2026 | [📄 Read](http://arxiv.org/abs/2612.46468v1) |
+| Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability | Mian Wu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.46850v1) |
+| ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090 | Chafik Moucharaf et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47041v1) |
 | Trojan Workers in Decentralized LLM Inference | Niccolò Ronchetti | 2026 | [📄 Read](http://arxiv.org/abs/2612.47153v1) |
+| Benchmarking Neural Combinatorial Optimisation against Evolutionary and Local Search Methods for Multi-Objective Optimisation | Yinchu Feng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.46726v1) |
+| Before or After the Last Recurrent Update? Supervised Answer Interfaces on a Permutation Task | Mahesh Reddy Pagadala | 2026 | [📄 Read](http://arxiv.org/abs/2612.46838v1) |
+| Lightweight Deep Learning-Based Multi-Class Physical-Layer Interference Detection in LoRaWAN | Sainey Danso et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.44772v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 31 December 2026, 01:11 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 31 December 2026, 03:00 WIB</sub>
