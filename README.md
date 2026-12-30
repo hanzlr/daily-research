@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing | Parikshit Singh Rathore et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.45225v1) |
-| uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting | Yohannis Kifle Telila et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47137v1) |
+| ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation | Yumin Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.45318v1) |
+| Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods | Egor Surkov et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47169v1) |
+| An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study | Johannes Ringwald et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.45486v1) |
 | More Data Will Not Tell Them Apart: Packet Ambiguity Limits IoT Device Identification | Kahraman Kostas | 2026 | [📄 Read](http://arxiv.org/abs/2612.45653v1) |
+| GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing | Parikshit Singh Rathore et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.45225v1) |
 | Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration | Muzammil Behzad | 2026 | [📄 Read](http://arxiv.org/abs/2612.46468v1) |
-| Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability | Mian Wu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.46850v1) |
-| ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090 | Chafik Moucharaf et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47041v1) |
+| uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting | Yohannis Kifle Telila et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47137v1) |
+| HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes | Zhuowen Yin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.46049v1) |
 | Trojan Workers in Decentralized LLM Inference | Niccolò Ronchetti | 2026 | [📄 Read](http://arxiv.org/abs/2612.47153v1) |
-| Benchmarking Neural Combinatorial Optimisation against Evolutionary and Local Search Methods for Multi-Objective Optimisation | Yinchu Feng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.46726v1) |
-| Before or After the Last Recurrent Update? Supervised Answer Interfaces on a Permutation Task | Mahesh Reddy Pagadala | 2026 | [📄 Read](http://arxiv.org/abs/2612.46838v1) |
-| Lightweight Deep Learning-Based Multi-Class Physical-Layer Interference Detection in LoRaWAN | Sainey Danso et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.44772v1) |
+| Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture | Zida Liang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47086v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 31 December 2026, 03:00 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 31 December 2026, 04:03 WIB</sub>
