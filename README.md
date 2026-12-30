@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Wednesday, 30 December 2026
+## 🗓️ Thursday, 31 December 2026
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery | Jordan Dowdy et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37229v1) |
+| False Witnesses: When Irrelevant Facts Change Transformer Answers | Xianquan Yan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47085v1) |
+| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
+| Toner: Improving Muon and AdamW with Input Geometry | Mohamad Amin Mohamadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47176v1) |
+| Power Densities of Energy Harvesting Systems -- A Comprehensive Overview | Adrian Büning et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08951v1) |
+| Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching | Khoi Tran et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47173v1) |
+| Poisson Limits of Bernoulli Bandits | Wenjia Ba et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47167v1) |
 | Lightweight Deep Learning-Based Multi-Class Physical-Layer Interference Detection in LoRaWAN | Sainey Danso et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.44772v1) |
-| Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks | Alireza Mohammadi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.31686v1) |
-| Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle | Johannes Heeg et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33201v1) |
-| SteMy: Designing Agentic AI to Support Biology Lab Workflows | Enson Zheng et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.45214v1) |
-| LexA: Scaling Language Model Adaptation Beyond GPU Memory | Woomin Song et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.45385v1) |
-| Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells | Athanasios Zeris | 2026 | [📄 Read](http://arxiv.org/abs/2612.27499v1) |
-| RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction | Jeremias Shadbolt et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.45357v1) |
-| ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation | Yumin Liu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.45318v1) |
-| Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan | Francisco J. Parrado-García et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.37969v1) |
+| Selection Regret: Validating Automatic Evaluators for Robot Policies | Dongda Li et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47170v1) |
+| Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med | Deepti Gupta et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47157v1) |
+| Trojan Workers in Decentralized LLM Inference | Niccolò Ronchetti | 2026 | [📄 Read](http://arxiv.org/abs/2612.47153v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 30 December 2026, 01:26 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 31 December 2026, 01:11 WIB</sub>
