@@ -1,62 +1,62 @@
 [
   {
-    "title": "ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation",
-    "author": "Yumin Liu et al.",
+    "title": "Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector",
+    "author": "Remus Teodorescu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.45318v1"
+    "url": "http://arxiv.org/abs/2612.29564v1"
   },
   {
-    "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
-    "author": "Egor Surkov et al.",
+    "title": "What machine learning learns about topological phases: gauge structure and principles of explainability",
+    "author": "Nicolaus Linneu Holanda et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.47169v1"
+    "url": "http://arxiv.org/abs/2612.48781v1"
   },
   {
-    "title": "An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study",
-    "author": "Johannes Ringwald et al.",
+    "title": "Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle",
+    "author": "Johannes Heeg et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.45486v1"
+    "url": "http://arxiv.org/abs/2612.33201v1"
   },
   {
-    "title": "More Data Will Not Tell Them Apart: Packet Ambiguity Limits IoT Device Identification",
-    "author": "Kahraman Kostas",
+    "title": "Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers",
+    "author": "Vinam Arora et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.45653v1"
+    "url": "http://arxiv.org/abs/2612.48782v1"
   },
   {
-    "title": "GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing",
-    "author": "Parikshit Singh Rathore et al.",
+    "title": "PLL-Based Power Factor Correction in Grid-Following Inverters: P--Q Coupling and Performance Analysis",
+    "author": "Luiz Fernando M. Arruda et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.45225v1"
+    "url": "http://arxiv.org/abs/2612.41756v1"
   },
   {
-    "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
-    "author": "Muzammil Behzad",
+    "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
+    "author": "Elia Cereda et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.46468v1"
+    "url": "http://arxiv.org/abs/2612.28663v1"
   },
   {
-    "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
-    "author": "Yohannis Kifle Telila et al.",
+    "title": "Bus travel time prediction in mixed traffic: a multisource big data approach with multiple modelling strategies",
+    "author": "Yaiza Montero-Lamas et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.47137v1"
+    "url": "http://arxiv.org/abs/2612.48263v1"
   },
   {
-    "title": "HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes",
-    "author": "Zhuowen Yin et al.",
+    "title": "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
+    "author": "Qing Su et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.46049v1"
+    "url": "http://arxiv.org/abs/2612.47753v1"
   },
   {
-    "title": "Trojan Workers in Decentralized LLM Inference",
-    "author": "Niccolò Ronchetti",
+    "title": "Toward Resilient Network Security: A Deep Learning Approach to Predicting DDoS-Induced Server Downtime",
+    "author": "Md Toufiqur Rahman et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.47153v1"
+    "url": "http://arxiv.org/abs/2612.47364v1"
   },
   {
-    "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
-    "author": "Zida Liang et al.",
+    "title": "Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery",
+    "author": "Tim Redick et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.47086v1"
+    "url": "http://arxiv.org/abs/2612.26813v1"
   }
 ]
