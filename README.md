@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector | Remus Teodorescu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.29564v1) |
-| What machine learning learns about topological phases: gauge structure and principles of explainability | Nicolaus Linneu Holanda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.48781v1) |
-| Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle | Johannes Heeg et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.33201v1) |
-| Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers | Vinam Arora et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.48782v1) |
-| PLL-Based Power Factor Correction in Grid-Following Inverters: P--Q Coupling and Performance Analysis | Luiz Fernando M. Arruda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41756v1) |
+| Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective | Sheikh Waqas Akhtar | 2026 | [📄 Read](http://arxiv.org/abs/2612.49009v1) |
+| Fully asynchronous simulation of sparse spiking networks | Leo Nguyen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.48624v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
+| Weight-Space 3D Object Localization on Real-World NeRFs | Azeez Abdikarim et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.49149v1) |
+| StreamDNA: Zero-Retrain Scaling, Activity-Normalized Plasticity, and Event-Driven Metabolic Digital Phylogeny from a 1-KB Two-Cell Genome | Yaonan Qu | 2026 | [📄 Read](http://arxiv.org/abs/2612.47639v1) |
 | On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs | Elia Cereda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.28663v1) |
-| Bus travel time prediction in mixed traffic: a multisource big data approach with multiple modelling strategies | Yaiza Montero-Lamas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.48263v1) |
-| Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory | Qing Su et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47753v1) |
-| Toward Resilient Network Security: A Deep Learning Approach to Predicting DDoS-Induced Server Downtime | Md Toufiqur Rahman et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47364v1) |
-| Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery | Tim Redick et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26813v1) |
+| Quantum-Inspired Optimization for Heterogeneous Drone Swarm Allocation in Complex Mountainous Terrain | Anoop A et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.48063v1) |
+| PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations | Azalea Gui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.32031v1) |
+| Effect of genuine diversity-driven multiobjectivisation of individual-level operator selection in single-objective SHADE | Mădălina Andreea Mitran-Ene et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47740v1) |
+| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 31 December 2026, 11:48 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 31 December 2026, 14:42 WIB</sub>

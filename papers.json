@@ -1,33 +1,33 @@
 [
   {
-    "title": "Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector",
-    "author": "Remus Teodorescu et al.",
+    "title": "Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective",
+    "author": "Sheikh Waqas Akhtar",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.29564v1"
+    "url": "http://arxiv.org/abs/2612.49009v1"
   },
   {
-    "title": "What machine learning learns about topological phases: gauge structure and principles of explainability",
-    "author": "Nicolaus Linneu Holanda et al.",
+    "title": "Fully asynchronous simulation of sparse spiking networks",
+    "author": "Leo Nguyen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.48781v1"
+    "url": "http://arxiv.org/abs/2612.48624v1"
   },
   {
-    "title": "Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle",
-    "author": "Johannes Heeg et al.",
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.33201v1"
+    "url": "http://arxiv.org/abs/2612.08262v1"
   },
   {
-    "title": "Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers",
-    "author": "Vinam Arora et al.",
+    "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+    "author": "Azeez Abdikarim et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.48782v1"
+    "url": "http://arxiv.org/abs/2612.49149v1"
   },
   {
-    "title": "PLL-Based Power Factor Correction in Grid-Following Inverters: P--Q Coupling and Performance Analysis",
-    "author": "Luiz Fernando M. Arruda et al.",
+    "title": "StreamDNA: Zero-Retrain Scaling, Activity-Normalized Plasticity, and Event-Driven Metabolic Digital Phylogeny from a 1-KB Two-Cell Genome",
+    "author": "Yaonan Qu",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41756v1"
+    "url": "http://arxiv.org/abs/2612.47639v1"
   },
   {
     "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
@@ -36,27 +36,27 @@
     "url": "http://arxiv.org/abs/2612.28663v1"
   },
   {
-    "title": "Bus travel time prediction in mixed traffic: a multisource big data approach with multiple modelling strategies",
-    "author": "Yaiza Montero-Lamas et al.",
+    "title": "Quantum-Inspired Optimization for Heterogeneous Drone Swarm Allocation in Complex Mountainous Terrain",
+    "author": "Anoop A et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.48263v1"
+    "url": "http://arxiv.org/abs/2612.48063v1"
   },
   {
-    "title": "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
-    "author": "Qing Su et al.",
+    "title": "PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations",
+    "author": "Azalea Gui et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.47753v1"
+    "url": "http://arxiv.org/abs/2612.32031v1"
   },
   {
-    "title": "Toward Resilient Network Security: A Deep Learning Approach to Predicting DDoS-Induced Server Downtime",
-    "author": "Md Toufiqur Rahman et al.",
+    "title": "Effect of genuine diversity-driven multiobjectivisation of individual-level operator selection in single-objective SHADE",
+    "author": "Mădălina Andreea Mitran-Ene et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.47364v1"
+    "url": "http://arxiv.org/abs/2612.47740v1"
   },
   {
-    "title": "Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery",
-    "author": "Tim Redick et al.",
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "author": "Bert Pyck et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26813v1"
+    "url": "http://arxiv.org/abs/2612.26533v1"
   }
 ]
