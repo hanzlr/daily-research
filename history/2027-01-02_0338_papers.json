@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Trojan Workers in Decentralized LLM Inference",
+    "author": "Niccolò Ronchetti",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.47153v1"
+  },
+  {
+    "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
+    "author": "Muzammil Behzad",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.46468v1"
+  },
+  {
+    "title": "QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation",
+    "author": "Gal Versano et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.50035v1"
+  },
+  {
+    "title": "Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models",
+    "author": "Luca Oriolo et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.50892v1"
+  },
+  {
+    "title": "Pseudo-Label Reliability Is Not Supervision Value: Multi-Source Consistency and Decision-Boundary Effects in Graph Semi-Supervised Learning",
+    "author": "Long Wang",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.50765v1"
+  },
+  {
+    "title": "PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations",
+    "author": "Azalea Gui et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.32031v1"
+  },
+  {
+    "title": "Linear graph optimal transport: theoretical guarantees and applications to graph comparison",
+    "author": "Dai Hai Nguyen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.50630v1"
+  },
+  {
+    "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+    "author": "Tusher Bhomik et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.51004v1"
+  },
+  {
+    "title": "GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing",
+    "author": "Parikshit Singh Rathore et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.45225v1"
+  },
+  {
+    "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+    "author": "Qingxiang Zhu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.51095v1"
+  }
+]

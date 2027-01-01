@@ -1,51 +1,51 @@
 [
   {
-    "title": "Post-Quantum TLS 1.3 for IEC 60870-5-104 Telecontrol: Wire-Level Overhead, TCP Congestion Window Stalls, and Mitigation Analysis",
-    "author": "Ferran Bohigas-Daranas et al.",
+    "title": "Trojan Workers in Decentralized LLM Inference",
+    "author": "Niccolò Ronchetti",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.48965v1"
+    "url": "http://arxiv.org/abs/2612.47153v1"
   },
   {
-    "title": "More Data Will Not Tell Them Apart: Packet Ambiguity Limits IoT Device Identification",
-    "author": "Kahraman Kostas",
+    "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
+    "author": "Muzammil Behzad",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.45653v1"
+    "url": "http://arxiv.org/abs/2612.46468v1"
   },
   {
-    "title": "PLL-Based Power Factor Correction in Grid-Following Inverters: P--Q Coupling and Performance Analysis",
-    "author": "Luiz Fernando M. Arruda et al.",
+    "title": "QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation",
+    "author": "Gal Versano et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.41756v1"
+    "url": "http://arxiv.org/abs/2612.50035v1"
   },
   {
-    "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
-    "author": "Oliver Zahn",
+    "title": "Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models",
+    "author": "Luca Oriolo et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.51130v1"
+    "url": "http://arxiv.org/abs/2612.50892v1"
   },
   {
-    "title": "Test functions with controlled locality via heterogeneous fixed-depth recursive space-filling orderings for multiobjective structural bias",
-    "author": "Jakub Kůdela et al.",
+    "title": "Pseudo-Label Reliability Is Not Supervision Value: Multi-Source Consistency and Decision-Boundary Effects in Graph Semi-Supervised Learning",
+    "author": "Long Wang",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.51067v1"
+    "url": "http://arxiv.org/abs/2612.50765v1"
   },
   {
-    "title": "ReflexNN: A Neural Architecture for Editable Memory and Procedural Control",
-    "author": "Hailong Jiang",
+    "title": "PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations",
+    "author": "Azalea Gui et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.50852v1"
+    "url": "http://arxiv.org/abs/2612.32031v1"
   },
   {
-    "title": "Toward Resilient Network Security: A Deep Learning Approach to Predicting DDoS-Induced Server Downtime",
-    "author": "Md Toufiqur Rahman et al.",
+    "title": "Linear graph optimal transport: theoretical guarantees and applications to graph comparison",
+    "author": "Dai Hai Nguyen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.47364v1"
+    "url": "http://arxiv.org/abs/2612.50630v1"
   },
   {
-    "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
-    "author": "Zhenyu Wang et al.",
+    "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+    "author": "Tusher Bhomik et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.51084v1"
+    "url": "http://arxiv.org/abs/2612.51004v1"
   },
   {
     "title": "GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing",
@@ -54,9 +54,9 @@
     "url": "http://arxiv.org/abs/2612.45225v1"
   },
   {
-    "title": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
-    "author": "Yuxiang Wei et al.",
+    "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+    "author": "Qingxiang Zhu et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.50985v1"
+    "url": "http://arxiv.org/abs/2612.51095v1"
   }
 ]

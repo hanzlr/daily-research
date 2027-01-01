@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Post-Quantum TLS 1.3 for IEC 60870-5-104 Telecontrol: Wire-Level Overhead, TCP Congestion Window Stalls, and Mitigation Analysis | Ferran Bohigas-Daranas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.48965v1) |
-| More Data Will Not Tell Them Apart: Packet Ambiguity Limits IoT Device Identification | Kahraman Kostas | 2026 | [📄 Read](http://arxiv.org/abs/2612.45653v1) |
-| PLL-Based Power Factor Correction in Grid-Following Inverters: P--Q Coupling and Performance Analysis | Luiz Fernando M. Arruda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41756v1) |
-| Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning | Oliver Zahn | 2026 | [📄 Read](http://arxiv.org/abs/2612.51130v1) |
-| Test functions with controlled locality via heterogeneous fixed-depth recursive space-filling orderings for multiobjective structural bias | Jakub Kůdela et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51067v1) |
-| ReflexNN: A Neural Architecture for Editable Memory and Procedural Control | Hailong Jiang | 2026 | [📄 Read](http://arxiv.org/abs/2612.50852v1) |
-| Toward Resilient Network Security: A Deep Learning Approach to Predicting DDoS-Induced Server Downtime | Md Toufiqur Rahman et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47364v1) |
-| Understanding the Principles and Techniques of Efficient LLM Inference | Zhenyu Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51084v1) |
+| Trojan Workers in Decentralized LLM Inference | Niccolò Ronchetti | 2026 | [📄 Read](http://arxiv.org/abs/2612.47153v1) |
+| Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration | Muzammil Behzad | 2026 | [📄 Read](http://arxiv.org/abs/2612.46468v1) |
+| QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation | Gal Versano et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50035v1) |
+| Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models | Luca Oriolo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50892v1) |
+| Pseudo-Label Reliability Is Not Supervision Value: Multi-Source Consistency and Decision-Boundary Effects in Graph Semi-Supervised Learning | Long Wang | 2026 | [📄 Read](http://arxiv.org/abs/2612.50765v1) |
+| PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations | Azalea Gui et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.32031v1) |
+| Linear graph optimal transport: theoretical guarantees and applications to graph comparison | Dai Hai Nguyen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50630v1) |
+| When Does Prediction Help Planning? A Survey of World Models for Language Agents | Tusher Bhomik et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51004v1) |
 | GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing | Parikshit Singh Rathore et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.45225v1) |
-| Neural Space Programming: Compiling Natural Language into Biological Neural System | Yuxiang Wei et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50985v1) |
+| Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents | Qingxiang Zhu et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51095v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 02 January 2027, 01:40 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 02 January 2027, 03:38 WIB</sub>
