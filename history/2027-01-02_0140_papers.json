@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Post-Quantum TLS 1.3 for IEC 60870-5-104 Telecontrol: Wire-Level Overhead, TCP Congestion Window Stalls, and Mitigation Analysis",
+    "author": "Ferran Bohigas-Daranas et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.48965v1"
+  },
+  {
+    "title": "More Data Will Not Tell Them Apart: Packet Ambiguity Limits IoT Device Identification",
+    "author": "Kahraman Kostas",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.45653v1"
+  },
+  {
+    "title": "PLL-Based Power Factor Correction in Grid-Following Inverters: P--Q Coupling and Performance Analysis",
+    "author": "Luiz Fernando M. Arruda et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.41756v1"
+  },
+  {
+    "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+    "author": "Oliver Zahn",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.51130v1"
+  },
+  {
+    "title": "Test functions with controlled locality via heterogeneous fixed-depth recursive space-filling orderings for multiobjective structural bias",
+    "author": "Jakub Kůdela et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.51067v1"
+  },
+  {
+    "title": "ReflexNN: A Neural Architecture for Editable Memory and Procedural Control",
+    "author": "Hailong Jiang",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.50852v1"
+  },
+  {
+    "title": "Toward Resilient Network Security: A Deep Learning Approach to Predicting DDoS-Induced Server Downtime",
+    "author": "Md Toufiqur Rahman et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.47364v1"
+  },
+  {
+    "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+    "author": "Zhenyu Wang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.51084v1"
+  },
+  {
+    "title": "GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing",
+    "author": "Parikshit Singh Rathore et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.45225v1"
+  },
+  {
+    "title": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
+    "author": "Yuxiang Wei et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.50985v1"
+  }
+]

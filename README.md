@@ -14,20 +14,20 @@
 
 ---
 
-## 🗓️ Friday, 01 January 2027
+## 🗓️ Saturday, 02 January 2027
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Locating a lunar rover by the elevation profile of its own drive: how much must the sky contribute? | Ahmet Ertuğrul Arık | 2026 | [📄 Read](http://arxiv.org/abs/2612.48016v1) |
-| Loocas: a skillful small looped neural network for global weather forecasting | Zhanxiang Hua et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.49145v1) |
-| MonoEndoPos: Monocular Metric Position Estimation for Tendon-Driven Endoscopic Robots Using Vision-Hysteresis Fusion | Dong-Geol Lee et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.46093v1) |
-| In-context calibration enables universal motor decoding across individuals, tasks and species | Mu Nan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.49156v1) |
-| Signal-MPC: Entropy-Constrained Sampling MPC via Natural Gradients | Jianghan Zhang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47591v1) |
-| Steering and certified editing with nearest prototypes | Akshay Balsubramani | 2026 | [📄 Read](http://arxiv.org/abs/2612.49148v1) |
-| HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes | Zhuowen Yin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.46049v1) |
-| LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models | Chengen Xie et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.48061v1) |
-| Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective | Sheikh Waqas Akhtar | 2026 | [📄 Read](http://arxiv.org/abs/2612.49009v1) |
-| Weight-Space 3D Object Localization on Real-World NeRFs | Azeez Abdikarim et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.49149v1) |
+| Post-Quantum TLS 1.3 for IEC 60870-5-104 Telecontrol: Wire-Level Overhead, TCP Congestion Window Stalls, and Mitigation Analysis | Ferran Bohigas-Daranas et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.48965v1) |
+| More Data Will Not Tell Them Apart: Packet Ambiguity Limits IoT Device Identification | Kahraman Kostas | 2026 | [📄 Read](http://arxiv.org/abs/2612.45653v1) |
+| PLL-Based Power Factor Correction in Grid-Following Inverters: P--Q Coupling and Performance Analysis | Luiz Fernando M. Arruda et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.41756v1) |
+| Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning | Oliver Zahn | 2026 | [📄 Read](http://arxiv.org/abs/2612.51130v1) |
+| Test functions with controlled locality via heterogeneous fixed-depth recursive space-filling orderings for multiobjective structural bias | Jakub Kůdela et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51067v1) |
+| ReflexNN: A Neural Architecture for Editable Memory and Procedural Control | Hailong Jiang | 2026 | [📄 Read](http://arxiv.org/abs/2612.50852v1) |
+| Toward Resilient Network Security: A Deep Learning Approach to Predicting DDoS-Induced Server Downtime | Md Toufiqur Rahman et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47364v1) |
+| Understanding the Principles and Techniques of Efficient LLM Inference | Zhenyu Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51084v1) |
+| GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing | Parikshit Singh Rathore et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.45225v1) |
+| Neural Space Programming: Compiling Natural Language into Biological Neural System | Yuxiang Wei et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50985v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 01 January 2027, 03:21 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 02 January 2027, 01:40 WIB</sub>
