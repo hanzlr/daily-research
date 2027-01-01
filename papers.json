@@ -6,57 +6,57 @@
     "url": "http://arxiv.org/abs/2612.47153v1"
   },
   {
-    "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
-    "author": "Muzammil Behzad",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.46468v1"
-  },
-  {
-    "title": "QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation",
-    "author": "Gal Versano et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.50035v1"
-  },
-  {
-    "title": "Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models",
-    "author": "Luca Oriolo et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.50892v1"
-  },
-  {
     "title": "Pseudo-Label Reliability Is Not Supervision Value: Multi-Source Consistency and Decision-Boundary Effects in Graph Semi-Supervised Learning",
     "author": "Long Wang",
     "year": "2026",
     "url": "http://arxiv.org/abs/2612.50765v1"
   },
   {
-    "title": "PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations",
-    "author": "Azalea Gui et al.",
+    "title": "A NetFlow Benchmark House of Cards? Cumulative Feature Ablation in Intrusion Detection",
+    "author": "Lilia-Eliana Popescu-Apreutesei et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.32031v1"
+    "url": "http://arxiv.org/abs/2612.50347v1"
   },
   {
-    "title": "Linear graph optimal transport: theoretical guarantees and applications to graph comparison",
-    "author": "Dai Hai Nguyen et al.",
+    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
+    "author": "Chunyi Ma et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.50630v1"
+    "url": "http://arxiv.org/abs/2612.10973v1"
   },
   {
-    "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
-    "author": "Tusher Bhomik et al.",
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.51004v1"
+    "url": "http://arxiv.org/abs/2612.08262v1"
   },
   {
-    "title": "GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing",
-    "author": "Parikshit Singh Rathore et al.",
+    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
+    "author": "Aeshah Alsughayyir et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.45225v1"
+    "url": "http://arxiv.org/abs/2612.21325v1"
   },
   {
-    "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
-    "author": "Qingxiang Zhu et al.",
+    "title": "Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection",
+    "author": "Thi Thu Hang Nguyen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.51095v1"
+    "url": "http://arxiv.org/abs/2612.50930v1"
+  },
+  {
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "author": "Bert Pyck et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.26533v1"
+  },
+  {
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.00413v1"
+  },
+  {
+    "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+    "author": "Yohannis Kifle Telila et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.47137v1"
   }
 ]
