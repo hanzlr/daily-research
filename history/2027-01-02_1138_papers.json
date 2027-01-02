@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+    "author": "Shouvik Sur et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.51148v1"
+  },
+  {
+    "title": "Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting",
+    "author": "Vinh Pham et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.49340v1"
+  },
+  {
+    "title": "When More Entities Are Not More Data: Shared-Surprise Regression for Noisy Cross-Sections",
+    "author": "Zhiyan Wang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.49787v1"
+  },
+  {
+    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+    "author": "Saad Kabir Uddin et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.00413v1"
+  },
+  {
+    "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+    "author": "Yohannis Kifle Telila et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.47137v1"
+  },
+  {
+    "title": "Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure",
+    "author": "Ubaida Fatima",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.49263v1"
+  },
+  {
+    "title": "Trojan Workers in Decentralized LLM Inference",
+    "author": "Niccolò Ronchetti",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.47153v1"
+  },
+  {
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "author": "Bert Pyck et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.26533v1"
+  },
+  {
+    "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+    "author": "Zhenyu Wang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.51084v1"
+  },
+  {
+    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+    "author": "Ana Clara P. Gonçalves et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.08262v1"
+  }
+]

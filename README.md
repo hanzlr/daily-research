@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| Trojan Workers in Decentralized LLM Inference | Niccolò Ronchetti | 2026 | [📄 Read](http://arxiv.org/abs/2612.47153v1) |
-| Pseudo-Label Reliability Is Not Supervision Value: Multi-Source Consistency and Decision-Boundary Effects in Graph Semi-Supervised Learning | Long Wang | 2026 | [📄 Read](http://arxiv.org/abs/2612.50765v1) |
-| A NetFlow Benchmark House of Cards? Cumulative Feature Ablation in Intrusion Detection | Lilia-Eliana Popescu-Apreutesei et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50347v1) |
-| Performance Analysis of Space-Air-Ground Integrated MEC Networks | Chunyi Ma et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.10973v1) |
-| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
-| Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents | Aeshah Alsughayyir et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.21325v1) |
-| Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection | Thi Thu Hang Nguyen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50930v1) |
-| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
+| Supervised extrapolation of quantum many-body eigenstates with neural networks | Shouvik Sur et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51148v1) |
+| Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting | Vinh Pham et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.49340v1) |
+| When More Entities Are Not More Data: Shared-Surprise Regression for Noisy Cross-Sections | Zhiyan Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.49787v1) |
 | ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
 | uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting | Yohannis Kifle Telila et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47137v1) |
+| Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure | Ubaida Fatima | 2026 | [📄 Read](http://arxiv.org/abs/2612.49263v1) |
+| Trojan Workers in Decentralized LLM Inference | Niccolò Ronchetti | 2026 | [📄 Read](http://arxiv.org/abs/2612.47153v1) |
+| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
+| Understanding the Principles and Techniques of Efficient LLM Inference | Zhenyu Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51084v1) |
+| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 02 January 2027, 04:34 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 02 January 2027, 11:38 WIB</sub>
