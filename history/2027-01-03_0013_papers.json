@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Performance Analysis of Space-Air-Ground Integrated MEC Networks",
+    "author": "Chunyi Ma et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.10973v1"
+  },
+  {
+    "title": "Advanced BMS with soft short-circuit detection using a sensorless multi-timescale thermal DFN model and a GRU detector",
+    "author": "Remus Teodorescu et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.29564v1"
+  },
+  {
+    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
+    "author": "Bert Pyck et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.26533v1"
+  },
+  {
+    "title": "GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing",
+    "author": "Parikshit Singh Rathore et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.45225v1"
+  },
+  {
+    "title": "Test functions with controlled locality via heterogeneous fixed-depth recursive space-filling orderings for multiobjective structural bias",
+    "author": "Jakub Kůdela et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.51067v1"
+  },
+  {
+    "title": "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
+    "author": "Aeshah Alsughayyir et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.21325v1"
+  },
+  {
+    "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
+    "author": "Elia Cereda et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.28663v1"
+  },
+  {
+    "title": "Trojan Workers in Decentralized LLM Inference",
+    "author": "Niccolò Ronchetti",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.47153v1"
+  },
+  {
+    "title": "Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan",
+    "author": "Francisco J. Parrado-García et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.37969v1"
+  },
+  {
+    "title": "Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection",
+    "author": "Thi Thu Hang Nguyen et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.50930v1"
+  }
+]
