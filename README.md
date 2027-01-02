@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
+| ReflexNN: A Neural Architecture for Editable Memory and Procedural Control | Hailong Jiang | 2026 | [📄 Read](http://arxiv.org/abs/2612.50852v1) |
 | Supervised extrapolation of quantum many-body eigenstates with neural networks | Shouvik Sur et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51148v1) |
-| Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting | Vinh Pham et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.49340v1) |
-| When More Entities Are Not More Data: Shared-Surprise Regression for Noisy Cross-Sections | Zhiyan Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.49787v1) |
-| ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers | Saad Kabir Uddin et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.00413v1) |
-| uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting | Yohannis Kifle Telila et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47137v1) |
-| Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure | Ubaida Fatima | 2026 | [📄 Read](http://arxiv.org/abs/2612.49263v1) |
+| QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation | Gal Versano et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50035v1) |
 | Trojan Workers in Decentralized LLM Inference | Niccolò Ronchetti | 2026 | [📄 Read](http://arxiv.org/abs/2612.47153v1) |
-| A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN | Bert Pyck et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.26533v1) |
+| Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models | Luca Oriolo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50892v1) |
+| Test functions with controlled locality via heterogeneous fixed-depth recursive space-filling orderings for multiobjective structural bias | Jakub Kůdela et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51067v1) |
+| ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks | Eyüpcan Çelik et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51060v1) |
+| uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting | Yohannis Kifle Telila et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47137v1) |
 | Understanding the Principles and Techniques of Efficient LLM Inference | Zhenyu Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51084v1) |
-| Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption | Ana Clara P. Gonçalves et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.08262v1) |
+| A NetFlow Benchmark House of Cards? Cumulative Feature Ablation in Intrusion Detection | Lilia-Eliana Popescu-Apreutesei et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50347v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 02 January 2027, 11:38 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 02 January 2027, 14:30 WIB</sub>

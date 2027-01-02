@@ -1,0 +1,62 @@
+[
+  {
+    "title": "ReflexNN: A Neural Architecture for Editable Memory and Procedural Control",
+    "author": "Hailong Jiang",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.50852v1"
+  },
+  {
+    "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+    "author": "Shouvik Sur et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.51148v1"
+  },
+  {
+    "title": "QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation",
+    "author": "Gal Versano et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.50035v1"
+  },
+  {
+    "title": "Trojan Workers in Decentralized LLM Inference",
+    "author": "Niccolò Ronchetti",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.47153v1"
+  },
+  {
+    "title": "Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models",
+    "author": "Luca Oriolo et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.50892v1"
+  },
+  {
+    "title": "Test functions with controlled locality via heterogeneous fixed-depth recursive space-filling orderings for multiobjective structural bias",
+    "author": "Jakub Kůdela et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.51067v1"
+  },
+  {
+    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+    "author": "Eyüpcan Çelik et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.51060v1"
+  },
+  {
+    "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+    "author": "Yohannis Kifle Telila et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.47137v1"
+  },
+  {
+    "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+    "author": "Zhenyu Wang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.51084v1"
+  },
+  {
+    "title": "A NetFlow Benchmark House of Cards? Cumulative Feature Ablation in Intrusion Detection",
+    "author": "Lilia-Eliana Popescu-Apreutesei et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.50347v1"
+  }
+]

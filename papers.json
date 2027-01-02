@@ -1,39 +1,21 @@
 [
   {
+    "title": "ReflexNN: A Neural Architecture for Editable Memory and Procedural Control",
+    "author": "Hailong Jiang",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.50852v1"
+  },
+  {
     "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
     "author": "Shouvik Sur et al.",
     "year": "2026",
     "url": "http://arxiv.org/abs/2612.51148v1"
   },
   {
-    "title": "Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting",
-    "author": "Vinh Pham et al.",
+    "title": "QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation",
+    "author": "Gal Versano et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.49340v1"
-  },
-  {
-    "title": "When More Entities Are Not More Data: Shared-Surprise Regression for Noisy Cross-Sections",
-    "author": "Zhiyan Wang et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.49787v1"
-  },
-  {
-    "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
-    "author": "Saad Kabir Uddin et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.00413v1"
-  },
-  {
-    "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
-    "author": "Yohannis Kifle Telila et al.",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.47137v1"
-  },
-  {
-    "title": "Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure",
-    "author": "Ubaida Fatima",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.49263v1"
+    "url": "http://arxiv.org/abs/2612.50035v1"
   },
   {
     "title": "Trojan Workers in Decentralized LLM Inference",
@@ -42,10 +24,28 @@
     "url": "http://arxiv.org/abs/2612.47153v1"
   },
   {
-    "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
-    "author": "Bert Pyck et al.",
+    "title": "Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models",
+    "author": "Luca Oriolo et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.26533v1"
+    "url": "http://arxiv.org/abs/2612.50892v1"
+  },
+  {
+    "title": "Test functions with controlled locality via heterogeneous fixed-depth recursive space-filling orderings for multiobjective structural bias",
+    "author": "Jakub Kůdela et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.51067v1"
+  },
+  {
+    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+    "author": "Eyüpcan Çelik et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.51060v1"
+  },
+  {
+    "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+    "author": "Yohannis Kifle Telila et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.47137v1"
   },
   {
     "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
@@ -54,9 +54,9 @@
     "url": "http://arxiv.org/abs/2612.51084v1"
   },
   {
-    "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
-    "author": "Ana Clara P. Gonçalves et al.",
+    "title": "A NetFlow Benchmark House of Cards? Cumulative Feature Ablation in Intrusion Detection",
+    "author": "Lilia-Eliana Popescu-Apreutesei et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.08262v1"
+    "url": "http://arxiv.org/abs/2612.50347v1"
   }
 ]
