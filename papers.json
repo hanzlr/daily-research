@@ -1,27 +1,21 @@
 [
   {
-    "title": "ReflexNN: A Neural Architecture for Editable Memory and Procedural Control",
-    "author": "Hailong Jiang",
+    "title": "GRC-DM: Geometry-Robust Conflict-Aware Decision-Making for Unsignalized Intersections",
+    "author": "Ashraful Alam Khan et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.50852v1"
+    "url": "http://arxiv.org/abs/2612.50878v1"
   },
   {
-    "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
-    "author": "Shouvik Sur et al.",
+    "title": "Linear graph optimal transport: theoretical guarantees and applications to graph comparison",
+    "author": "Dai Hai Nguyen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.51148v1"
+    "url": "http://arxiv.org/abs/2612.50630v1"
   },
   {
-    "title": "QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation",
-    "author": "Gal Versano et al.",
+    "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+    "author": "Tusher Bhomik et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.50035v1"
-  },
-  {
-    "title": "Trojan Workers in Decentralized LLM Inference",
-    "author": "Niccolò Ronchetti",
-    "year": "2026",
-    "url": "http://arxiv.org/abs/2612.47153v1"
+    "url": "http://arxiv.org/abs/2612.51004v1"
   },
   {
     "title": "Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models",
@@ -30,33 +24,39 @@
     "url": "http://arxiv.org/abs/2612.50892v1"
   },
   {
-    "title": "Test functions with controlled locality via heterogeneous fixed-depth recursive space-filling orderings for multiobjective structural bias",
-    "author": "Jakub Kůdela et al.",
+    "title": "Many-Legged Morphology Enables Dynamic Robotic Climbing",
+    "author": "Massimiliano Iaschi et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.51067v1"
+    "url": "http://arxiv.org/abs/2612.48389v1"
   },
   {
-    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
-    "author": "Eyüpcan Çelik et al.",
+    "title": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
+    "author": "Rongkang Chen et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.51060v1"
+    "url": "http://arxiv.org/abs/2612.50057v1"
   },
   {
-    "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
-    "author": "Yohannis Kifle Telila et al.",
+    "title": "Gaia: Stress-Testing Programmatic Policies via Active Environment Shaping",
+    "author": "Jaymari Chua",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.47137v1"
+    "url": "http://arxiv.org/abs/2612.50346v1"
   },
   {
-    "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
-    "author": "Zhenyu Wang et al.",
+    "title": "When More Entities Are Not More Data: Shared-Surprise Regression for Noisy Cross-Sections",
+    "author": "Zhiyan Wang et al.",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.51084v1"
+    "url": "http://arxiv.org/abs/2612.49787v1"
   },
   {
-    "title": "A NetFlow Benchmark House of Cards? Cumulative Feature Ablation in Intrusion Detection",
-    "author": "Lilia-Eliana Popescu-Apreutesei et al.",
+    "title": "The geometry of an uncertain future sets the cost of common ground",
+    "author": "Mohammad Salahshour",
     "year": "2026",
-    "url": "http://arxiv.org/abs/2612.50347v1"
+    "url": "http://arxiv.org/abs/2612.50617v1"
+  },
+  {
+    "title": "I-Init: IMU-Only Initialization for Learning Inertial Odometry",
+    "author": "Weison Huang et al.",
+    "year": "2026",
+    "url": "http://arxiv.org/abs/2612.51123v1"
   }
 ]

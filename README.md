@@ -18,16 +18,16 @@
 
 | Title | Author | Year | Link |
 |:------|:-------|:----:|:----:|
-| ReflexNN: A Neural Architecture for Editable Memory and Procedural Control | Hailong Jiang | 2026 | [📄 Read](http://arxiv.org/abs/2612.50852v1) |
-| Supervised extrapolation of quantum many-body eigenstates with neural networks | Shouvik Sur et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51148v1) |
-| QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation | Gal Versano et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50035v1) |
-| Trojan Workers in Decentralized LLM Inference | Niccolò Ronchetti | 2026 | [📄 Read](http://arxiv.org/abs/2612.47153v1) |
+| GRC-DM: Geometry-Robust Conflict-Aware Decision-Making for Unsignalized Intersections | Ashraful Alam Khan et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50878v1) |
+| Linear graph optimal transport: theoretical guarantees and applications to graph comparison | Dai Hai Nguyen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50630v1) |
+| When Does Prediction Help Planning? A Survey of World Models for Language Agents | Tusher Bhomik et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51004v1) |
 | Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models | Luca Oriolo et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50892v1) |
-| Test functions with controlled locality via heterogeneous fixed-depth recursive space-filling orderings for multiobjective structural bias | Jakub Kůdela et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51067v1) |
-| ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks | Eyüpcan Çelik et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51060v1) |
-| uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting | Yohannis Kifle Telila et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.47137v1) |
-| Understanding the Principles and Techniques of Efficient LLM Inference | Zhenyu Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51084v1) |
-| A NetFlow Benchmark House of Cards? Cumulative Feature Ablation in Intrusion Detection | Lilia-Eliana Popescu-Apreutesei et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50347v1) |
+| Many-Legged Morphology Enables Dynamic Robotic Climbing | Massimiliano Iaschi et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.48389v1) |
+| RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula | Rongkang Chen et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.50057v1) |
+| Gaia: Stress-Testing Programmatic Policies via Active Environment Shaping | Jaymari Chua | 2026 | [📄 Read](http://arxiv.org/abs/2612.50346v1) |
+| When More Entities Are Not More Data: Shared-Surprise Regression for Noisy Cross-Sections | Zhiyan Wang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.49787v1) |
+| The geometry of an uncertain future sets the cost of common ground | Mohammad Salahshour | 2026 | [📄 Read](http://arxiv.org/abs/2612.50617v1) |
+| I-Init: IMU-Only Initialization for Learning Inertial Odometry | Weison Huang et al. | 2026 | [📄 Read](http://arxiv.org/abs/2612.51123v1) |
 
 ---
 
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 02 January 2027, 14:30 WIB</sub>
+<sub>⚙️ Automated by [GitHub Actions](../../actions) · Source: ArXiv API · Updated: 02 January 2027, 16:45 WIB</sub>
